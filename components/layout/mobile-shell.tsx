@@ -8,7 +8,6 @@ import { AppHeader } from "./app-header";
 import { BottomNavigation } from "./bottom-navigation";
 import type { LayoutState } from "./layout-state";
 import { Loading, Error as ErrorState, Empty, Disabled } from "./screen-states";
-import { DemoBanner } from "@/src/features/demo/demo-banner";
 import { UndoNotifications } from "@/src/features/sets/undo-notifications";
 
 export function MobileShell({ children, state = "Default" }: { children?: ReactNode; state?: LayoutState }) {
@@ -17,7 +16,6 @@ export function MobileShell({ children, state = "Default" }: { children?: ReactN
     <div className="mobile-shell relative mx-auto flex w-full max-w-[430px] flex-col overflow-hidden bg-slate-50 md:max-w-5xl md:border-x md:border-neutral-300" data-state={state}>
       <a href="#main-content" className="sr-only shrink-0 bg-white p-4 text-primary-700 focus:not-sr-only">{t("Skip to content")}</a>
       <AppHeader state={state} />
-      <DemoBanner />
       <Suspense fallback={null}><RouteScroll /></Suspense>
       <main id="main-content" tabIndex={-1} aria-busy={state === "Loading"} className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto overscroll-y-contain p-4 md:p-6">
         {state === "Default" && children}

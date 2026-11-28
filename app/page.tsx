@@ -44,7 +44,6 @@ export default function Home() {
       </article>}
       {drafts.error && <ErrorState description={drafts.error} onRetry={retryDrafts} />}
       <Button variant="secondary" disabled={!loaded || !!error || !drafts.loaded || !!drafts.error} onClick={createSet}>{t(drafts.value.editors["/sets"] ? "Continue draft" : "New Set")}</Button>
-      <ButtonLink href="/demo" variant="text">{t("Demo scenarios")}</ButtonLink>
     </section>
   );
 }
