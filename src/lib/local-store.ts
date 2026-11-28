@@ -40,7 +40,7 @@ export function createLocalStore<T>(key: string, empty: T, parse: (raw: string) 
         return false;
       }
       const raw = appStorage().getItem(key);
-      const current = raw === null ? snapshot.value : parse(raw);
+      const current = raw === null ? empty : parse(raw);
       validated = parse(JSON.stringify(updater(current)));
       appStorage().setItem(key, JSON.stringify(validated));
       snapshot = { loaded: true, value: validated, error: null };

@@ -11,9 +11,15 @@ export function updateCart(updater: Parameters<typeof store.update>[0]) {
   if (saved) toast.success("Quantity updated.", { id: "cart-quantity" });
   return saved;
 }
-export function saveCart(value: DemoCart) {
-  const saved = store.save(value);
-  if (saved) toast.success("Basket confirmed.", { id: "cart-saved" });
-  return saved;
+export function saveCart(value: DemoCart, expected: DemoCart | null) {
+  let changed = false;
+  const saved = store.update(current => {
+    changed = JSON.stringify(current) !== JSON.stringify(expected);
+    return changed ? current : value;
+  });
+  if (!saved) return "error";
+  if (changed) return "changed";
+  toast.success("Basket saved on this device.", { id: "cart-saved" });
+  return "saved";
 }
 export const retryCart = store.retry;

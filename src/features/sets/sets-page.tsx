@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { ArrowLeft, Copy, Pencil, Plus, Trash2 } from "lucide-react";
+import { Copy, Pencil, Plus, Trash2 } from "lucide-react";
 import { useSimulatedRequest } from "@/src/lib/use-simulated-request";
 import { useLocale } from "@/src/i18n/locale";
 import { Button, ButtonLink, EmptyState, ErrorState } from "@/src/components/ui";
@@ -69,16 +69,13 @@ export function SetsPage({ setId }: { setId?: string } = {}) {
     });
   }
   return (
-    <section className="flex min-w-0 flex-col gap-6" aria-labelledby={editor ? undefined : "sets-title"} aria-label={editor ? t(editor.kind === "item" ? "Add item" : "Edit") : undefined}>
+    <section className={`flex min-w-0 flex-col ${selectedSet ? "gap-4" : "gap-6"}`} aria-labelledby={editor ? undefined : "sets-title"} aria-label={editor ? t(editor.kind === "item" ? "Add item" : "Edit") : undefined}>
       {!editor && <header className="flex min-w-0 flex-col gap-2">
-        {setId && <ButtonLink href="/sets" variant="secondary" className="mb-2 self-start">
-          <ArrowLeft className="h-5 w-5" aria-hidden="true" />{t("Back to My Sets")}
-        </ButtonLink>}
-        <h1 tabIndex={-1} id="sets-title" className="break-words text-h1">{selectedSet?.name ?? t("My Sets")}</h1>
+        <h1 tabIndex={-1} id="sets-title" className={`break-words ${selectedSet ? "text-h2" : "text-h1"}`}>{selectedSet?.name ?? t("My Sets")}</h1>
         {selectedSet ? (
           <div className="flex flex-wrap gap-2">
-            <Button variant="secondary" disabled={!!error || busy} onClick={() => open({ kind: "set", setId: selectedSet.id })}><Pencil className="h-4 w-4" aria-hidden="true" />{t("Rename")}</Button>
-            <Button variant="secondary" loading={pending === "copy"} disabled={!!error || busy} onClick={() => copy(selectedSet.id)}><Copy className="h-4 w-4" aria-hidden="true" />{t("Copy")}</Button>
+            <Button variant="text" className="h-11 px-2 text-body-sm" disabled={!!error || busy} onClick={() => open({ kind: "set", setId: selectedSet.id })}><Pencil className="h-4 w-4" aria-hidden="true" />{t("Rename")}</Button>
+            <Button variant="text" className="h-11 px-2 text-body-sm" loading={pending === "copy"} disabled={!!error || busy} onClick={() => copy(selectedSet.id)}><Copy className="h-4 w-4" aria-hidden="true" />{t("Copy")}</Button>
           </div>
         ) : <p className="text-body-sm text-neutral-600">{t("Your routine, ready for the next shop. Saved on this device.")}</p>}
       </header>}
@@ -109,16 +106,16 @@ export function SetsPage({ setId }: { setId?: string } = {}) {
             <p className="text-body-sm text-neutral-600">{t("{count} products", { count: selectedSet.items.length })}</p>
           </div>
           {selectedSet.items.length ? <ul className="flex min-w-0 flex-col divide-y divide-neutral-300">
-            {selectedSet.items.map(item => <li key={item.id} className="flex min-w-0 items-center gap-3 py-3">
-              <ProductImage name={itemName(item)} productId={productForItem(item)?.id} />
+            {selectedSet.items.map(item => <li key={item.id} className="flex min-w-0 flex-wrap items-center gap-2 py-2">
+              <ProductImage compact name={itemName(item)} productId={productForItem(item)?.id} />
               <div className="flex min-w-0 flex-1 flex-col gap-1">
                 <h3 className="break-words text-h6">{itemName(item)}</h3>
                 <p className="text-body-sm text-neutral-600">{number(item.quantity)} {t(item.unit)} × {money(item.unitPriceCents)}</p>
                 <output aria-label={t("{name} subtotal", { name: itemName(item) })} className="text-h6">{money(itemTotal(item))}</output>
               </div>
-              <div className="flex shrink-0 flex-col gap-1">
-                  <Button variant="text" aria-label={t("Edit {name}", { name: itemName(item) })} disabled={!!error || busy} onClick={() => open({ kind: "item", setId: selectedSet.id, itemId: item.id })}><Pencil className="h-6 w-6" aria-hidden="true" /></Button>
-                  <Button variant="text" aria-label={t("Delete item {name}", { name: itemName(item) })} disabled={!!error || busy} loading={pending === `item:${item.id}`} onClick={() => run(`item:${item.id}`, () => { updateSets(current => deleteItem(current, selectedSet.id, item.id, crypto.randomUUID())); })}><Trash2 className="h-6 w-6" aria-hidden="true" /></Button>
+              <div className="flex shrink-0">
+                  <Button variant="text" className="h-11 px-2" aria-label={t("Edit {name}", { name: itemName(item) })} disabled={!!error || busy} onClick={() => open({ kind: "item", setId: selectedSet.id, itemId: item.id })}><Pencil className="h-5 w-5" aria-hidden="true" /></Button>
+                  <Button variant="text" className="h-11 px-2" aria-label={t("Delete item {name}", { name: itemName(item) })} disabled={!!error || busy} loading={pending === `item:${item.id}`} onClick={() => run(`item:${item.id}`, () => { updateSets(current => deleteItem(current, selectedSet.id, item.id, crypto.randomUUID())); })}><Trash2 className="h-5 w-5" aria-hidden="true" /></Button>
               </div>
             </li>)}
           </ul> : <p className="text-body-sm text-neutral-600">{t("No items yet. Add your first grocery below.")}</p>}
@@ -129,8 +126,8 @@ export function SetsPage({ setId }: { setId?: string } = {}) {
         <Trash2 className="h-5 w-5" aria-hidden="true" />{t("Delete set")}
       </Button>}
       {!!selectedSet && <ActionBar>
-        <div className="flex w-full min-w-0 items-center justify-between gap-2"><span className="text-body-sm text-neutral-600">{t("Estimated total")}</span><output className="text-h4">{money(setTotal(selectedSet))}</output></div>
-        <Button className="flex-1" variant="secondary" disabled={!!error || busy} onClick={() => open({ kind: "item", setId: selectedSet.id })} aria-label={t("Add item to {name}", { name: selectedSet.name })}><Plus className="h-6 w-6" aria-hidden="true" />{t("Add")}</Button>
+        {!!selectedSet.items.length && <div className="flex w-full min-w-0 flex-wrap items-center justify-between gap-2"><span className="text-body-sm text-neutral-600">{t("Estimated total")}</span><output className="text-h4">{money(setTotal(selectedSet))}</output></div>}
+        <Button className="flex-1" variant={selectedSet.items.length ? "secondary" : "primary"} disabled={!!error || busy} onClick={() => open({ kind: "item", setId: selectedSet.id })} aria-label={t("Add item to {name}", { name: selectedSet.name })}><Plus className="h-5 w-5" aria-hidden="true" />{t(selectedSet.items.length ? "Add" : "Add item")}</Button>
         {!!selectedSet.items.length && (pending ? <Button className="flex-1" disabled>{t("Compare prices")}</Button> : <ButtonLink className="flex-1" href={`/compare?set=${encodeURIComponent(selectedSet.id)}`}>{t("Compare prices")}</ButtonLink>)}
       </ActionBar>}
       </>}

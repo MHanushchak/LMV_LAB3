@@ -69,6 +69,9 @@ export function ItemForm({ draft, onChange, set, item, onClose, onSaved }: Props
     setSubmitted(false);
     requestAnimationFrame(() => formRef.current?.querySelector<HTMLInputElement>('input[name="quantity"]')?.focus());
   }
+  function enterManually() {
+    onChange({ ...draft, mode: "manual", catalogId: null });
+  }
   const showFields = mode === "manual" || !!selected;
   return (
     <form id={formId} ref={formRef} onSubmit={submit} noValidate className="flex min-w-0 flex-col gap-4" aria-label={item ? t("Edit item") : t("Add item")}>
@@ -78,9 +81,10 @@ export function ItemForm({ draft, onChange, set, item, onClose, onSaved }: Props
       </header>
       <fieldset disabled={!!pending} className="flex flex-wrap gap-2" aria-label={t("Item entry method")}>
         <Button variant={mode === "catalog" ? "primary" : "secondary"} aria-pressed={mode === "catalog"} onClick={() => onChange({ ...draft, mode: "catalog", catalogId: null })}>{t("Search catalog")}</Button>
-        <Button variant={mode === "manual" ? "primary" : "secondary"} aria-pressed={mode === "manual"} onClick={() => onChange({ ...draft, mode: "manual", catalogId: null })}>{t("Manual entry")}</Button>
+        <Button variant={mode === "manual" ? "primary" : "secondary"} aria-pressed={mode === "manual"} onClick={enterManually}>{t("Manual entry")}</Button>
       </fieldset>
-      {mode === "catalog" && !selected && <CatalogSearch onReset={() => onChange({ ...draft, query: "", store: "all" })} queryValue={draft.query} storeValue={draft.store} onQueryChange={query => onChange({ ...draft, query })} onStoreChange={store => onChange({ ...draft, store })} onSelect={chooseProduct} state={storageError ? "Disabled" : "Default"} />}
+      {mode === "catalog" && !selected && <CatalogSearch onReset={() => onChange({ ...draft, query: "", store: "all" })} queryValue={draft.query} storeValue={draft.store} onQueryChange={query => onChange({ ...draft, query })} onStoreChange={store => onChange({ ...draft, store })} onSelect={chooseProduct} onManualEntry={enterManually} state={storageError ? "Disabled" : "Default"} />}
+      {mode === "manual" && <p className="rounded-[10px] bg-primary-100 p-3 text-body-sm">{t("Manual items show as unmatched when you compare stores.")}</p>}
       {selected && <Button variant="text" disabled={!!pending} onClick={() => onChange({ ...draft, catalogId: null })}>{t("Back to products")}</Button>}
       {selected && <ProductImage name={productName(selected)} productId={selected.id} />}
       {selected && <p className="rounded-[10px] bg-primary-100 p-3 text-body-sm">{t(selected.packLabel)} · {t("Catalog matched. Store comparison uses whole-pack prices.")}</p>}

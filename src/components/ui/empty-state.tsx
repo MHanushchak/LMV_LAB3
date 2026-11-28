@@ -7,8 +7,8 @@ import { Button, ButtonLink } from "./button";
 import { panelStyles, type UIState } from "./styles";
 
 type Action = { label: string; href: string; onClick?: never } | { label: string; onClick: () => void; href?: never };
-export type EmptyStateProps = { title: string; description: string; action: Action; icon?: LucideIcon; state?: UIState };
-export function EmptyState({ title, description, action, icon: Icon = ListChecks, state = "Default" }: EmptyStateProps) {
+export type EmptyStateProps = { title: string; description: string; action: Action; secondaryAction?: { label: string; onClick: () => void }; icon?: LucideIcon; state?: UIState };
+export function EmptyState({ title, description, action, secondaryAction, icon: Icon = ListChecks, state = "Default" }: EmptyStateProps) {
   const { t } = useLocale();
   return (
     <section className={`${panelStyles} items-center text-center`} aria-busy={state === "Loading"}>
@@ -16,6 +16,7 @@ export function EmptyState({ title, description, action, icon: Icon = ListChecks
       <h2 className="max-w-full break-words text-h4">{t(title)}</h2>
       <p className="text-body text-neutral-600">{t(description)}</p>
       {action.href && state !== "Loading" && state !== "Disabled" ? <ButtonLink href={action.href} className="w-full">{action.label}</ButtonLink> : <Button onClick={action.onClick} loading={state === "Loading"} disabled={state === "Disabled"} className="w-full">{action.label}</Button>}
+      {secondaryAction && <Button variant="secondary" disabled={state === "Loading" || state === "Disabled"} onClick={secondaryAction.onClick} className="w-full">{secondaryAction.label}</Button>}
     </section>
   );
 }

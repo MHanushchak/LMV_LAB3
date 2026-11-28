@@ -24,12 +24,12 @@ export function CartQuantity({ cart, line }: { cart: DemoCart; line: BasketLine 
   }
   return (
     <div className="flex min-w-0 flex-col gap-2">
-      <Input label={t("Quantity for {name}", { name })} inputMode="decimal" value={raw} disabled={!drafts.loaded || !!savedCart.error} onChange={event => {
+      <Input label={t("{name} quantity ({unit})", { name, unit: t(line.item.unit) })} inputMode="decimal" value={raw} disabled={!drafts.loaded || !!savedCart.error} onChange={event => {
         const value = event.target.value;
         putQuantity(key, value);
         const parsed = parseQuantity(value);
         if (parsed !== null) apply(parsed);
-      }} onBlur={() => { if (quantity !== null && quantity === line.item.quantity) putQuantity(key, null); }} error={quantity === null ? t("Enter a quantity above 0, up to 1,000,000, with at most 3 decimal places.") : undefined} helperText={t("Quantity in {unit}. Valid changes save automatically.", { unit: t(line.item.unit) })} />
+      }} onBlur={() => { if (quantity !== null && quantity === line.item.quantity) putQuantity(key, null); }} error={quantity === null ? t("Enter a quantity above 0, up to 1,000,000, with at most 3 decimal places.") : undefined} />
       {quantity !== null && quantity !== line.item.quantity && <Button variant="secondary" disabled={!!savedCart.error} onClick={() => apply(quantity)}>{t("Apply quantity")}</Button>}
     </div>
   );

@@ -2,11 +2,11 @@
 
 import { useLocale } from "@/src/i18n/locale";
 
-import { useId, type InputHTMLAttributes } from "react";
+import { useId, type InputHTMLAttributes, type Ref } from "react";
 import { CircleAlert } from "lucide-react";
 import { fieldStyles } from "./styles";
 
-export type InputProps = InputHTMLAttributes<HTMLInputElement> & { label: string; helperText?: string; error?: string };
+export type InputProps = InputHTMLAttributes<HTMLInputElement> & { label: string; helperText?: string; error?: string; ref?: Ref<HTMLInputElement> };
 export function Input({ label, helperText, error, id, className = "", ...props }: InputProps) {
   const { t } = useLocale();
   const generatedId = useId();

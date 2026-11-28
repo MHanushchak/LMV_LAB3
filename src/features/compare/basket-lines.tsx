@@ -14,9 +14,14 @@ export function BasketLines({ lines, renderQuantity }: { lines: BasketLine[]; re
   return (
     <ul className="flex min-w-0 flex-col divide-y divide-neutral-300">
       {lines.map(line => <li key={line.item.id} className="flex min-w-0 flex-col gap-2 py-3">
-        <div className="flex min-w-0 items-start gap-3"><ProductImage name={line.product ? productName(line.product) : itemName(line.item)} productId={line.product?.id ?? productForItem(line.item)?.id} /><h3 className="min-w-0 flex-1 break-words text-h6">{line.product ? productName(line.product) : itemName(line.item)}</h3></div>
-        {line.substituted && <p className="break-words text-body-sm text-neutral-600">{t("Substitute for {name}", { name: itemName(line.item) })}</p>}
-        <p className="text-body-sm text-neutral-600">{t("Requested: {quantity} {unit}", { quantity: number(line.item.quantity), unit: t(line.item.unit) })}</p>
+        <div className="flex min-w-0 items-start gap-3">
+          <ProductImage compact name={line.product ? productName(line.product) : itemName(line.item)} productId={line.product?.id ?? productForItem(line.item)?.id} />
+          <div className="flex min-w-0 flex-1 flex-col gap-1">
+            <h3 className="break-words text-h6">{line.product ? productName(line.product) : itemName(line.item)}</h3>
+            {line.substituted && <p className="break-words text-body-sm text-neutral-600">{t("Substitute for {name}", { name: itemName(line.item) })}</p>}
+            {(!renderQuantity || line.status !== "available") && <p className="text-body-sm text-neutral-600">{t("Requested: {quantity} {unit}", { quantity: number(line.item.quantity), unit: t(line.item.unit) })}</p>}
+          </div>
+        </div>
         {line.status === "available" && renderQuantity?.(line)}
         {line.status === "available" ? <>
           <p className="text-body-sm">{line.sharedPacks && line.packs === 0 ? t("Included in shared packs above") : `${line.sharedPacks ? t("Shared packs: ") : ""}${line.packs} × ${t(line.product!.packLabel)} · ${money(line.totalCents)}`}</p>
