@@ -1,6 +1,7 @@
 "use client";
 
 import { useLocale } from "@/src/i18n/locale";
+import { useSimulatedRead } from "@/src/lib/use-simulated-request";
 
 import { useState } from "react";
 import { Plus, Search } from "lucide-react";
@@ -17,12 +18,13 @@ export function CatalogSearch({ queryValue, storeValue, onQueryChange, onStoreCh
   const [localStore, setLocalStore] = useState<StoreId | "all">("all");
   const query = queryValue ?? localQuery;
   const store = storeValue ?? localStore;
+  const loadingResults = useSimulatedRead(JSON.stringify([query, store]));
   const setQuery = onQueryChange ?? setLocalQuery;
   const setStore = onStoreChange ?? setLocalStore;
   function reset() { if (onReset) onReset(); else { setQuery(""); setStore("all"); } }
   if (state === "Loading") return <Loading />;
   if (state === "Error") return <ErrorState description={t("The catalog could not be displayed.")} onRetry={reset} />;
-  const products = state === "Empty" ? [] : searchCatalog(query, store);
+  const products = loadingResults || state === "Empty" ? [] : searchCatalog(query, store);
   return (
     <section className="flex min-w-0 flex-col gap-4" aria-label={t("Product catalog")}>
       <div className="catalog-toolbar">
@@ -34,6 +36,7 @@ export function CatalogSearch({ queryValue, storeValue, onQueryChange, onStoreCh
         </div>
       </fieldset>
       </div>
+      {loadingResults ? <Loading label="Searching catalog…" /> : <>
       <p role="status" className="text-body-sm text-neutral-600">{t(products.length === 1 ? "{count} product found" : "{count} products found", { count: products.length })}</p>
       {!products.length ? <EmptyState icon={Search} title={t("No products found")} description={t("Try another product name or reset your store filter.")} action={{ label: t("Reset Filters"), onClick: reset }} /> : (
         <ul className="flex min-w-0 flex-col gap-3">
@@ -48,6 +51,7 @@ export function CatalogSearch({ queryValue, storeValue, onQueryChange, onStoreCh
           </li>)}
         </ul>
       )}
+      </>}
     </section>
   );
 }

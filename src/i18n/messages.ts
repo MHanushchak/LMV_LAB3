@@ -53,6 +53,9 @@ export const ukrainian: Record<string, string> = {
 
   "Change store or set": "Змінити магазин або набір", "Your basket is empty": "Ваш кошик порожній", "Compare a saved set and confirm a store to review your basket here.": "Порівняйте збережений набір і підтвердьте магазин, щоб переглянути кошик тут.", "Compare My Sets": "Порівняти мої набори",
   "Deletion notifications": "Сповіщення про видалення", "Undo": "Відновити", "Dismiss": "Видалити остаточно",
+  "Searching catalog…": "Пошук товарів…", "Comparing prices…": "Порівнюємо ціни…",
+  "Saving preferences…": "Зберігаємо налаштування…", "Removing item…": "Видаляємо товар…",
+  "Updating set…": "Оновлюємо набір…", "Delete set": "Видалити набір",
   "Loading": "Завантаження", "Loading…": "Завантаження…", "Loading your basket…": "Завантаження кошика…", "Connection error": "Помилка з’єднання",
   "Currently unavailable": "Наразі недоступно", "This action is not available yet.": "Ця дія поки недоступна.", "Unavailable": "Недоступно", "No action available": "Немає доступних дій",
   "Unable to load this screen": "Не вдалося завантажити сторінку", "Check your connection and try again.": "Перевірте з’єднання та спробуйте ще раз.", "Your reusable shopping sets will appear here.": "Тут з’являться ваші збережені набори продуктів.",
@@ -212,4 +215,20 @@ Object.assign(ukrainian, {
   "Compare prices": "Порівняти ціни",
   "Estimated total": "Орієнтовна вартість",
   "{count} products": "Продуктів: {count}",
+});
+
+Object.assign(ukrainian, {
+  "Notifications": "Сповіщення",
+  "Dismiss notification": "Закрити сповіщення",
+  "Set created.": "Набір створено.",
+  "Set copied.": "Копію набору створено.",
+  "Check the highlighted fields.": "Перевірте виділені поля.",
+  "Preferences saved.": "Налаштування збережено.",
+  "Quantity updated.": "Кількість оновлено.",
+  "Basket confirmed.": "Кошик підтверджено.",
+  "Deletion undone.": "Видалення скасовано.",
+  "Starting scenario…": "Завантажуємо сценарій…",
+  "Change name": "Назва",
+  "Make copy": "Копія",
+  "Retry: {title}": "Спробувати ще: {title}",
 });

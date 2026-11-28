@@ -1,0 +1,933 @@
+{
+  "date": "2026-11-27",
+  "fileKey": "K9H9c4FOZBzi3KgMQGYYMT",
+  "pageId": "0:1",
+  "method": "Accumulated Figma editor UI evidence. Original 27 November audit retained; latest follow-up is scoped in followupPass. No Figma API or Scripter execution.",
+  "componentSets": 37,
+  "variants": 238,
+  "activeIconComponents": 25,
+  "iconCountScope": "Direct named Icon/* components in section 07; archives excluded.",
+  "componentInventory": [
+    {
+      "name": "Popup notification",
+      "id": "227:7635",
+      "variants": 4,
+      "axes": {
+        "Tone": [
+          "Success",
+          "Error",
+          "Loading",
+          "Info"
+        ]
+      }
+    },
+    {
+      "name": "Set action",
+      "id": "227:9247",
+      "variants": 18,
+      "axes": {
+        "Action": [
+          "Rename",
+          "Copy",
+          "Delete"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Focus",
+          "Disabled",
+          "Loading"
+        ]
+      }
+    },
+    {
+      "name": "Icon button",
+      "id": "212:3099",
+      "variants": 6,
+      "axes": {
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Focus",
+          "Disabled",
+          "Loading"
+        ]
+      }
+    },
+    {
+      "name": "Button/M",
+      "id": "212:3069",
+      "variants": 18,
+      "axes": {
+        "Type": [
+          "Primary",
+          "Secondary",
+          "Text"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Focus",
+          "Disabled",
+          "Loading"
+        ]
+      }
+    },
+    {
+      "name": "Button/S",
+      "id": "212:3023",
+      "variants": 18,
+      "axes": {
+        "Type": [
+          "Primary",
+          "Secondary",
+          "Text"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Focus",
+          "Disabled",
+          "Loading"
+        ]
+      }
+    },
+    {
+      "name": "Search",
+      "id": "212:3507",
+      "variants": 8,
+      "axes": {
+        "State": [
+          "Default",
+          "Focus",
+          "Loading",
+          "Error",
+          "Empty",
+          "Hover",
+          "Pressed",
+          "Disabled"
+        ]
+      }
+    },
+    {
+      "name": "Quantity stepper",
+      "id": "212:3440",
+      "variants": 8,
+      "axes": {
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Focus",
+          "Disabled",
+          "Error",
+          "Loading",
+          "Empty"
+        ]
+      }
+    },
+    {
+      "name": "Tag",
+      "id": "212:3319",
+      "variants": 10,
+      "axes": {
+        "Selected": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Focus",
+          "Disabled"
+        ]
+      }
+    },
+    {
+      "name": "Switch",
+      "id": "212:3250",
+      "variants": 10,
+      "axes": {
+        "Selected": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Focus",
+          "Disabled"
+        ]
+      }
+    },
+    {
+      "name": "Checkbox",
+      "id": "212:3199",
+      "variants": 10,
+      "axes": {
+        "Selected": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Focus",
+          "Disabled"
+        ]
+      }
+    },
+    {
+      "name": "Input",
+      "id": "212:3143",
+      "variants": 8,
+      "axes": {
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Focus",
+          "Disabled",
+          "Error",
+          "Loading",
+          "Empty"
+        ]
+      }
+    },
+    {
+      "name": "Snackbar",
+      "id": "212:3739",
+      "variants": 2,
+      "axes": {
+        "State": [
+          "Default",
+          "Error"
+        ]
+      }
+    },
+    {
+      "name": "Alert",
+      "id": "212:3730",
+      "variants": 4,
+      "axes": {
+        "Tone": [
+          "Success",
+          "Error",
+          "Warning",
+          "Info"
+        ]
+      }
+    },
+    {
+      "name": "Badge",
+      "id": "212:3283",
+      "variants": 5,
+      "axes": {
+        "Tone": [
+          "Success",
+          "Error",
+          "Warning",
+          "Info",
+          "Best"
+        ]
+      }
+    },
+    {
+      "name": "List",
+      "id": "212:3693",
+      "variants": 4,
+      "axes": {
+        "State": [
+          "Default",
+          "Loading",
+          "Error",
+          "Empty"
+        ]
+      }
+    },
+    {
+      "name": "Store card",
+      "id": "212:3654",
+      "variants": 4,
+      "axes": {
+        "State": [
+          "Complete",
+          "Incomplete",
+          "Loading",
+          "Error"
+        ]
+      }
+    },
+    {
+      "name": "Set card",
+      "id": "212:3593",
+      "variants": 5,
+      "axes": {
+        "State": [
+          "Default",
+          "Loading",
+          "Error",
+          "Empty",
+          "MenuOpen"
+        ]
+      }
+    },
+    {
+      "name": "Product row",
+      "id": "212:3540",
+      "variants": 4,
+      "axes": {
+        "State": [
+          "Default",
+          "Loading",
+          "Error",
+          "Empty"
+        ]
+      }
+    },
+    {
+      "name": "Bottom navigation",
+      "id": "212:4139",
+      "variants": 5,
+      "axes": {
+        "Active": [
+          "Home",
+          "Sets",
+          "Compare",
+          "Cart",
+          "Settings"
+        ]
+      }
+    },
+    {
+      "name": "Nav item",
+      "id": "212:3883",
+      "variants": 10,
+      "axes": {
+        "Selected": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Focus",
+          "Disabled"
+        ]
+      }
+    },
+    {
+      "name": "Header",
+      "id": "212:3770",
+      "variants": 5,
+      "axes": {
+        "Mode": [
+          "List",
+          "Detail",
+          "Search",
+          "Cart",
+          "Settings"
+        ]
+      }
+    },
+    {
+      "name": "Review basket",
+      "id": "212:4483",
+      "variants": 4,
+      "axes": {
+        "State": [
+          "Complete",
+          "Incomplete",
+          "Loading",
+          "Error"
+        ]
+      }
+    },
+    {
+      "name": "Modal",
+      "id": "212:4419",
+      "variants": 4,
+      "axes": {
+        "State": [
+          "Default",
+          "Loading",
+          "Error",
+          "Empty"
+        ]
+      }
+    },
+    {
+      "name": "Product form",
+      "id": "212:4367",
+      "variants": 4,
+      "axes": {
+        "State": [
+          "Default",
+          "Loading",
+          "Error",
+          "Empty"
+        ]
+      }
+    },
+    {
+      "name": "Set form",
+      "id": "212:4262",
+      "variants": 4,
+      "axes": {
+        "State": [
+          "Default",
+          "Loading",
+          "Error",
+          "Empty"
+        ]
+      }
+    },
+    {
+      "name": "Settings panel",
+      "id": "215:4316",
+      "variants": 3,
+      "axes": {
+        "Section": [
+          "Language",
+          "City",
+          "Stores"
+        ]
+      }
+    },
+    {
+      "name": "Status bar",
+      "id": "215:4276",
+      "variants": 1,
+      "axes": {
+        "Mode": [
+          "Default"
+        ]
+      }
+    },
+    {
+      "name": "Empty state",
+      "id": "215:4259",
+      "variants": 3,
+      "axes": {
+        "State": [
+          "Empty",
+          "Error",
+          "Loading"
+        ]
+      }
+    },
+    {
+      "name": "Menu",
+      "id": "215:4231",
+      "variants": 4,
+      "axes": {
+        "State": [
+          "Default",
+          "Loading",
+          "Error",
+          "Empty"
+        ]
+      }
+    },
+    {
+      "name": "Menu item",
+      "id": "215:4192",
+      "variants": 5,
+      "axes": {
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Focus",
+          "Disabled"
+        ]
+      }
+    },
+    {
+      "name": "Basket row",
+      "id": "215:4052",
+      "variants": 6,
+      "axes": {
+        "State": [
+          "Default",
+          "Focus",
+          "Error",
+          "Loading",
+          "Empty",
+          "Disabled"
+        ]
+      },
+      "latestEvidence": "Live component-set panel and Assets: six variants; newly created Disabled and nested disabled control verified."
+    },
+    {
+      "name": "Catalog card",
+      "id": "215:4159",
+      "variants": 8,
+      "axes": {
+        "State": [
+          "Default",
+          "Selected",
+          "Disabled",
+          "Loading",
+          "Error",
+          "Hover",
+          "Pressed",
+          "Focus"
+        ]
+      }
+    },
+    {
+      "name": "Summary",
+      "id": "215:4083",
+      "variants": 4,
+      "axes": {
+        "Tone": [
+          "Default",
+          "Success",
+          "Error",
+          "Compact"
+        ]
+      }
+    },
+    {
+      "name": "Page intro",
+      "id": "215:4070",
+      "variants": 1,
+      "axes": {
+        "State": [
+          "Default"
+        ]
+      }
+    },
+    {
+      "name": "Product image",
+      "id": "215:3956",
+      "variants": 3,
+      "axes": {
+        "State": [
+          "Default",
+          "Loading",
+          "Error"
+        ]
+      }
+    },
+    {
+      "name": "Inline quantity",
+      "id": "215:3975",
+      "variants": 8,
+      "axes": {
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Focus",
+          "Disabled",
+          "Error",
+          "Loading",
+          "Empty"
+        ]
+      }
+    },
+    {
+      "name": "Text",
+      "id": "215:3915",
+      "variants": 10,
+      "axes": {
+        "Style": [
+          "H1",
+          "H2",
+          "H3",
+          "H4",
+          "H5",
+          "H6",
+          "Body",
+          "Body S",
+          "Caption",
+          "Button"
+        ]
+      }
+    }
+  ],
+  "keyScreens": [
+    {
+      "id": "215:4906",
+      "name": "01 · Головна",
+      "width": 430,
+      "height": 884
+    },
+    {
+      "id": "215:4975",
+      "name": "02 · Мої набори",
+      "width": 430,
+      "height": 884
+    },
+    {
+      "id": "215:5084",
+      "name": "03 · Деталі набору",
+      "width": 430,
+      "height": 884
+    },
+    {
+      "id": "215:5211",
+      "name": "04 · Додати продукт",
+      "width": 430,
+      "height": 884
+    },
+    {
+      "id": "215:5330",
+      "name": "05 · Порівняння магазинів",
+      "width": 430,
+      "height": 884
+    },
+    {
+      "id": "215:5423",
+      "name": "06 · Кошик",
+      "width": 430,
+      "height": 884
+    },
+    {
+      "id": "215:5544",
+      "name": "07 · Налаштування",
+      "width": 430,
+      "height": 884
+    },
+    {
+      "id": "227:6130",
+      "name": "04b · Кількість продукту",
+      "width": 430,
+      "height": 884
+    },
+    {
+      "id": "227:9266",
+      "name": "02b · Новий набір",
+      "width": 430,
+      "height": 884
+    }
+  ],
+  "createdVariants": [
+    {
+      "set": "Search",
+      "state": "Hover",
+      "id": "257:5182"
+    },
+    {
+      "set": "Search",
+      "state": "Pressed",
+      "id": "257:5190"
+    },
+    {
+      "set": "Search",
+      "state": "Disabled",
+      "id": "257:5198"
+    },
+    {
+      "set": "Catalog card",
+      "state": "Hover",
+      "id": "257:5346"
+    },
+    {
+      "set": "Catalog card",
+      "state": "Pressed",
+      "id": "257:5362"
+    },
+    {
+      "set": "Catalog card",
+      "state": "Focus",
+      "id": "257:5378"
+    },
+    {
+      "set": "Basket row",
+      "state": "Disabled",
+      "id": "265:3948",
+      "pass": "followup"
+    }
+  ],
+  "examples": [
+    {
+      "id": "257:5223",
+      "name": "26 · 3.3 Search — приклади станів у каталозі",
+      "instances": 8,
+      "x": 4300,
+      "y": 5000,
+      "width": 414,
+      "height": 1200,
+      "layout": "VERTICAL",
+      "padding": 32,
+      "gap": 24,
+      "backgroundVariable": "neutral-50",
+      "visibleStateLabels": true
+    },
+    {
+      "id": "257:5427",
+      "name": "27 · 3.3 Catalog card — вибір продукту",
+      "instances": 3,
+      "states": [
+        "Hover",
+        "Pressed",
+        "Focus"
+      ],
+      "x": 4800,
+      "y": 5000,
+      "width": 416,
+      "height": 506,
+      "layout": "VERTICAL",
+      "padding": 32,
+      "gap": 24,
+      "backgroundVariable": "neutral-50",
+      "visibleStateLabels": true
+    },
+    {
+      "id": "265:4017",
+      "name": "28 · 3.3 Basket row — Disabled під час збереження",
+      "instances": 1,
+      "instanceId": "265:3984",
+      "states": [
+        "Disabled"
+      ],
+      "x": 5290,
+      "y": 4990,
+      "width": 414,
+      "height": 246,
+      "layout": "VERTICAL",
+      "paddingVariable": "spacing/32",
+      "gapVariable": "spacing/24",
+      "backgroundVariable": "neutral-50",
+      "visibleStateLabels": true,
+      "pass": "followup"
+    }
+  ],
+  "visualChanges": {
+    "Search/Hover": "primary-100 background; original border",
+    "Search/Pressed": "primary-100 background, primary-700 2 px border",
+    "Search/Disabled": "neutral-300 background",
+    "Catalog card/Hover": "primary-100 background",
+    "Catalog card/Pressed": "primary-100 background, primary-700 2 px border",
+    "Catalog card/Focus": "white background, primary-700 2 px border",
+    "Basket row/Disabled": "50% component opacity; nested Inline quantity 265:3956 switched to native State=Disabled. Existing token bindings retained."
+  },
+  "canvasLayoutFixes": [
+    {
+      "id": "215:6031",
+      "section": "22 · UI-патерни — візуальні приклади",
+      "x": 4300,
+      "beforeY": 2600,
+      "afterY": 3400,
+      "width": 1386,
+      "height": 1226,
+      "reason": "Overlapped 20 key screens (height 3172)."
+    },
+    {
+      "id": "215:6177",
+      "section": "23 · Діалоги",
+      "x": 6800,
+      "beforeY": 1300,
+      "afterY": 2400,
+      "width": 1434,
+      "height": 1840,
+      "reason": "Overlapped 21 screen states (height 2150)."
+    },
+    {
+      "id": "227:9247",
+      "section": "01 · Кнопки",
+      "beforeX": 1100,
+      "afterX": 2600,
+      "y": 32,
+      "width": 900,
+      "height": 288,
+      "reason": "Set action overlapped Button/M; visual section overview confirms separation.",
+      "pass": "followup"
+    }
+  ],
+  "dataCorrections": [
+    {
+      "context": "05 · Порівняння магазинів",
+      "change": "Silpo badge text: Найвигідніше -> Повний кошик. Varus retains Найвигідніше."
+    },
+    {
+      "context": "06 · Кошик",
+      "change": "Milk input 2 and unit л; egg input 10 and unit шт. Oats 1.5 kg and total 238 грн preserved."
+    },
+    {
+      "context": "Overlay · Перегляд кошика (227:7984)",
+      "change": "Milk input 2/unit л; egg input 10/unit шт. Egg input verified through text selection and clipboard copy."
+    },
+    {
+      "context": "Overlay · Неповний кошик",
+      "change": "Egg input 10/unit шт; total 143 грн and unavailable confirmation retained."
+    }
+  ],
+  "previewChecks": [
+    {
+      "scenario": "Головна → Порівняти магазини → Varus → Переглянути кошик → Підтвердити",
+      "result": "Cart with 238,00 грн and Кошик підтверджено.",
+      "status": "passed_by_agent"
+    },
+    {
+      "scenario": "Мої набори → Новий набір → Скасувати → Новий набір → Створити",
+      "result": "Cancel returns to list; create shows Набір створено.",
+      "status": "passed_by_agent"
+    }
+  ],
+  "verificationLimits": [
+    "The two Preview paths were exercised before the final text/quantity overrides; no transition definitions were edited.",
+    "No fresh global scan of variable bindings, missing fonts, image fills, all contrast pairs or every alternate prototype screen.",
+    "37 sets and 237 variants exclude archived sections and standalone icons.",
+    "25 icons is a current UI inventory, not the historical 26-icon claim.",
+    "No new npm/ESLint run: application source was unchanged; prior 36/36 is historical.",
+    "No user testing, instructor approval, presentation or video recording claimed."
+  ],
+  "otherRequirementsObserved": [
+    "Two moodboards, two style tiles and rationale visible on page 01. Exact image-fill count was not re-audited.",
+    "Grid/spacing, typography/palette, contrast table and before/after examples visible on page 02.",
+    "Existing component captions visible under the nine key screens."
+  ],
+  "preservation": "Existing component sets, main components and screen frames retained. New variants cloned from existing components; existing prototype transition definitions were not edited. New example labels are instance overrides.",
+  "historicalEvidence": "figma-audit-2026-11-21.json",
+  "countsProvenance": {
+    "componentSets": "37 from preceding audit, not globally recounted in follow-up",
+    "variants": "237 preceding audit + 1 new Basket row Disabled",
+    "iconsAndScreens": "preceding audit; not recounted or remeasured in follow-up"
+  },
+  "followupPass": {
+    "date": "2026-11-27",
+    "methodologyRead": "All 11 pages of local Lab 3 PDF read via native Chrome PDF accessibility text. Initial Python extraction unavailable; package installation failed, then native PDF read succeeded.",
+    "tools": "Figma plugin installed but no Figma API tools exposed; edits via normal Figma UI. No Scripter code run.",
+    "freshChecks": [
+      "Search State axis has eight values; existing Search and Catalog card example boards visibly present",
+      "Input: eight native variants; visual error/focus/loading/disabled differences",
+      "Basket row before: five states; after: six native variants including Disabled",
+      "New sample instance has Disabled, custom Title/Meta/Unit overrides; main component identity retained",
+      "Sample frame persists after reopening; neutral-50 fill and spacing/32 padding plus spacing/24 gap bindings confirmed",
+      "Set action: Action Rename/Copy/Delete; State Default/Hover/Pressed/Focus/Disabled/Loading; eighteen variants retained",
+      "Page 01 visual overview: moodboards, two style tiles, rationale B",
+      "Page 02 visual overview: grid/spacing, typography/palette, contrast table",
+      "Home frame 215:4906 current panel: 430x884, four-column layout guide, bound zero spacing/radius and neutral-50 fill",
+      "After all design changes: Home -> compare -> Varus review -> confirm -> cart 238.00 UAH and success popup",
+      "After all design changes: My sets -> New set -> Cancel -> list -> New set -> Create -> Set created popup"
+    ],
+    "newVariant": "265:3948",
+    "nestedDisabledInstance": "265:3956",
+    "newExampleFrame": "265:4017",
+    "newExampleInstance": "265:3984",
+    "componentDescriptionUpdated": "215:4052",
+    "setBoundsAfterResizeToFit": {
+      "id": "215:4052",
+      "x": 68,
+      "y": 744,
+      "width": 1512,
+      "height": 406,
+      "scope": "relative to existing section; child geometry retained"
+    },
+    "recovery": "Temporary pasted State7 duplicate was immediately undone. Six final Basket row variants confirmed in Assets and component-set panel. Accidental 1px set movement was immediately undone before edits.",
+    "limits": [
+      "No fresh global count of all sets/icons/instances; only Home 430x884 remeasured, not all nine frames",
+      "No full binding, font, image-fill or contrast audit",
+      "Two Figma Preview paths exercised after final edits; no fresh web input, persistence, validation or user testing",
+      "Application code and prototype transition definitions unchanged; npm tests and ESLint not rerun",
+      "No presentation, final report, conclusion or video produced; no user-testing results or contribution percentages claimed"
+    ],
+    "previewChecksAfterEdits": [
+      {
+        "scenario": "Home -> compare -> Varus review -> confirm",
+        "result": "Cart 238.00 UAH with success popup; milk 2 L and eggs 10 visible in review",
+        "status": "passed_by_agent"
+      },
+      {
+        "scenario": "My sets -> New set -> Cancel -> list -> New set -> Create",
+        "result": "Cancel returned to list; Create showed Set created popup and New set card",
+        "status": "passed_by_agent",
+        "limit": "Uses prefilled Figma form; no text entry or validation tested"
+      }
+    ]
+  },
+  "previewChecksProvenance": "Earlier 27 November pass, not rerun during followupPass.",
+  "statesShowcaseSection": {
+    "date": "2026-11-27",
+    "id": "273:4046",
+    "name": "29 · 3.3 Стани компонентів",
+    "url": "https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=273-4046",
+    "x": 19997,
+    "y": 93,
+    "width": 2000,
+    "height": 1500,
+    "fillVariable": "white",
+    "instanceCount": 30,
+    "columns": [
+      {
+        "frameId": "273:3971",
+        "component": "Search",
+        "instances": 8,
+        "states": [
+          "Default",
+          "Pressed",
+          "Disabled",
+          "Focus",
+          "Loading",
+          "Error",
+          "Empty",
+          "Hover"
+        ]
+      },
+      {
+        "frameId": "273:4123",
+        "component": "Input",
+        "instances": 8,
+        "states": [
+          "Default",
+          "Pressed",
+          "Disabled",
+          "Focus",
+          "Loading",
+          "Error",
+          "Empty",
+          "Hover"
+        ]
+      },
+      {
+        "frameId": "273:4233",
+        "component": "Quantity stepper",
+        "instances": 8,
+        "states": [
+          "Default",
+          "Pressed",
+          "Disabled",
+          "Focus",
+          "Loading",
+          "Error",
+          "Empty",
+          "Hover"
+        ]
+      },
+      {
+        "frameId": "273:4381",
+        "component": "Button/M",
+        "instances": 6,
+        "states": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Focus",
+          "Disabled",
+          "Loading"
+        ]
+      }
+    ],
+    "titleNode": "273:4443",
+    "legendNode": "273:4444",
+    "typography": {
+      "title": "SmartBasket/ЛР3/Typography/H1",
+      "legendAndColumnHeadings": "SmartBasket/ЛР3/Typography/Body"
+    },
+    "textColorVariable": "neutral-900",
+    "verification": "Created through Figma editor UI; eight states covered by existing native component variants. Input and Quantity preserve State on instance swap; Button states explicitly selected. Visible labels, section geometry and white binding checked. Reload confirmed persistence; existing main components and prototype transition definitions untouched.",
+    "limits": "No new main components or variants created in this pass; 37/238 totals remain preceding inventory. UI section guide, not an interactive validation test."
+  }
+}

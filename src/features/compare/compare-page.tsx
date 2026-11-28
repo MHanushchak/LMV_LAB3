@@ -1,6 +1,7 @@
 "use client";
 
 import { useLocale } from "@/src/i18n/locale";
+import { useSimulatedRead } from "@/src/lib/use-simulated-request";
 
 import { useSearchParams } from "next/navigation";
 import { useId, useState } from "react";
@@ -26,11 +27,12 @@ export function ComparePage({ state = "Default" }: { state?: UIState }) {
   const [review, setReview] = useState<{ source: MealSet; storeId: StoreId } | null>(null);
   const selectId = useId();
   const selected = data.sets.find(set => set.id === (setId || search.get("set"))) ?? data.sets[0];
+  const loadingResults = useSimulatedRead(JSON.stringify([selected, preferences.value.city, effectiveStores(preferences.value)]));
   if (!loaded || !preferences.loaded || state === "Loading") return <Loading />;
   const problem = state === "Error" ? "Your saved sets could not be loaded." : error;
   const empty = !data.sets.length || state === "Empty";
   const storeIds = effectiveStores(preferences.value);
-  const baskets = selected ? compareStores(selected, storeIds) : [];
+  const baskets = selected && !loadingResults ? compareStores(selected, storeIds) : [];
   const recommended = baskets.find(basket => basket.bestValue);
   const nextComplete = baskets.find(basket => basket.complete && basket.totalCents > (recommended?.totalCents ?? 0));
   return (
@@ -45,7 +47,7 @@ export function ComparePage({ state = "Default" }: { state?: UIState }) {
           <label htmlFor={selectId} className="text-h6">{t("Choose a set")}</label>
           <select id={selectId} value={selected.id} onChange={event => setSetId(event.target.value)} disabled={state === "Disabled"} className={fieldStyles}>{data.sets.map(set => <option key={set.id} value={set.id}>{set.name}</option>)}</select>
         </div>
-        {!storeIds.length ? <EmptyState title={t("No stores selected")} description={t("Choose a city and at least one store in Settings.")} action={{ label: t("Settings"), href: "/settings" }} /> : !selected.items.length ? <EmptyState title={t("This set has no items")} description={t("Add products to your set before comparing stores.")} action={{ label: t("Add Items in My Sets"), href: `/sets/${encodeURIComponent(selected.id)}` }} /> : <>
+        {!storeIds.length ? <EmptyState title={t("No stores selected")} description={t("Choose a city and at least one store in Settings.")} action={{ label: t("Settings"), href: "/settings" }} /> : !selected.items.length ? <EmptyState title={t("This set has no items")} description={t("Add products to your set before comparing stores.")} action={{ label: t("Add Items in My Sets"), href: `/sets/${encodeURIComponent(selected.id)}` }} /> : loadingResults ? <Loading label="Comparing prices…" /> : <>
           {!baskets.some(basket => basket.complete) && <p className="flex items-start gap-2 text-body-sm text-status-warning"><CircleAlert className="h-6 w-6 shrink-0" aria-hidden="true" />{t("No store has the full set. Resolve missing items before continuing.")}</p>}
           {recommended && <aside role="status" className="flex flex-col gap-1 rounded-2xl border border-secondary-700 bg-white p-4">
             <p className="text-h6 text-secondary-700">{t("{store}: full set for {price}", { store: recommended.storeName, price: money(recommended.totalCents) })}</p>

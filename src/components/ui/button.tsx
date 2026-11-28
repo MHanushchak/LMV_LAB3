@@ -14,7 +14,7 @@ const variants = {
 };
 export type ButtonVariant = keyof typeof variants;
 export function buttonStyles(variant: ButtonVariant = "primary", className = "") {
-  return `inline-flex h-12 min-w-11 shrink-0 select-none items-center justify-center gap-2 rounded-[10px] px-3 text-button transition-colors disabled:pointer-events-none disabled:cursor-not-allowed disabled:border-neutral-300 disabled:bg-neutral-300 disabled:text-neutral-600 ${focusRing} ${variants[variant]} ${className}`;
+  return `inline-flex h-12 min-w-11 shrink-0 select-none items-center justify-center gap-2 rounded-[10px] px-3 text-button transition-[color,background-color,border-color,transform] duration-150 ease-out active:translate-y-px motion-reduce:transition-none disabled:pointer-events-none disabled:cursor-not-allowed disabled:active:translate-y-0 disabled:border-neutral-300 disabled:bg-neutral-300 disabled:text-neutral-600 ${focusRing} ${variants[variant]} ${className}`;
 }
 export type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & { variant?: ButtonVariant; loading?: boolean; ref?: Ref<HTMLButtonElement> };
 export function Button({ children, variant = "primary", loading = false, disabled, className, type = "button", ...props }: ButtonProps) {

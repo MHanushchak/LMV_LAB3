@@ -8,6 +8,7 @@ import { AppHeader } from "./app-header";
 import { BottomNavigation } from "./bottom-navigation";
 import type { LayoutState } from "./layout-state";
 import { Loading, Error as ErrorState, Empty, Disabled } from "./screen-states";
+import { Toaster } from "@/src/features/notifications/toaster";
 import { UndoNotifications } from "@/src/features/sets/undo-notifications";
 
 export function MobileShell({ children, state = "Default" }: { children?: ReactNode; state?: LayoutState }) {
@@ -26,6 +27,7 @@ export function MobileShell({ children, state = "Default" }: { children?: ReactN
       </main>
       <div id="screen-actions" className="shrink-0" />
       <UndoNotifications />
+      <Toaster />
       <BottomNavigation state={state} />
     </div>
   );

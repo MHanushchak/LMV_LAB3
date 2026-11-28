@@ -1,0 +1,6316 @@
+{
+  "sections": [
+    {
+      "id": "215:6177",
+      "name": "23 · Діалоги",
+      "type": "SECTION",
+      "w": 1434,
+      "h": 922,
+      "children": [
+        {
+          "id": "215:5853",
+          "name": "Overlay · Перегляд кошика",
+          "type": "INSTANCE",
+          "w": 382,
+          "h": 734,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "I215:5853;215:4761",
+              "name": "Text / Кошик у Varus",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 28,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:5853;215:4761;215:3902",
+                  "name": "Content",
+                  "type": "TEXT",
+                  "w": 350,
+                  "h": 28,
+                  "text": "Кошик у Varus"
+                }
+              ]
+            },
+            {
+              "id": "I215:5853;215:4765",
+              "name": "Basket row",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 134,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:5853;215:4765;215:3991",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 316,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:5853;215:4765;215:4002",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 316,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "I215:5853;215:4782",
+              "name": "Basket row",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 134,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:5853;215:4782;215:3991",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 316,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:5853;215:4782;215:4002",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 316,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "I215:5853;215:4799",
+              "name": "Basket row",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 134,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:5853;215:4799;215:3991",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 316,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:5853;215:4799;215:4002",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 316,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "I215:5853;215:4816",
+              "name": "Summary",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 126,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:5853;215:4816;215:4076",
+                  "name": "Title",
+                  "type": "TEXT",
+                  "w": 316,
+                  "h": 24,
+                  "text": "Разом"
+                },
+                {
+                  "id": "I215:5853;215:4816;215:4077",
+                  "name": "Amount",
+                  "type": "TEXT",
+                  "w": 316,
+                  "h": 32,
+                  "text": "238 грн"
+                },
+                {
+                  "id": "I215:5853;215:4816;215:4078",
+                  "name": "Meta",
+                  "type": "TEXT",
+                  "w": 316,
+                  "h": 20,
+                  "text": "Усі 3 продукти є в наявності"
+                }
+              ]
+            },
+            {
+              "id": "I215:5853;215:4820",
+              "name": "Button/M",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5853;215:4820;212:3025",
+                  "name": "Label",
+                  "type": "TEXT",
+                  "w": 158,
+                  "h": 24,
+                  "text": "Підтвердити кошик"
+                }
+              ]
+            },
+            {
+              "id": "I215:5853;215:4822",
+              "name": "Button/M",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5853;215:4822;212:3055",
+                  "name": "Label",
+                  "type": "TEXT",
+                  "w": 116,
+                  "h": 24,
+                  "text": "До порівняння"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:5917",
+          "name": "Overlay · Неповний кошик",
+          "type": "INSTANCE",
+          "w": 382,
+          "h": 726,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "I215:5917;215:4824",
+              "name": "Text / Кошик у ATB",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 28,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:5917;215:4824;215:3902",
+                  "name": "Content",
+                  "type": "TEXT",
+                  "w": 350,
+                  "h": 28,
+                  "text": "Кошик у ATB"
+                }
+              ]
+            },
+            {
+              "id": "I215:5917;215:4828",
+              "name": "Alert",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 126,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:5917;215:4828;212:3713",
+                  "name": "Auto Layout",
+                  "type": "FRAME",
+                  "w": 312,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:5917;215:4828;212:3720",
+                  "name": "Text / Зміни враховано в поточному кошику.",
+                  "type": "TEXT",
+                  "w": 318,
+                  "h": 40,
+                  "text": "Немає молока. Оберіть заміну або поверніться до порівняння."
+                }
+              ]
+            },
+            {
+              "id": "I215:5917;215:4837",
+              "name": "Basket row",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 134,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:5917;215:4837;215:3991",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 316,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:5917;215:4837;215:4002",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 316,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "I215:5917;215:4854",
+              "name": "Basket row",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 134,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:5917;215:4854;215:3991",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 316,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:5917;215:4854;215:4002",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 316,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "I215:5917;215:4871",
+              "name": "Summary",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 126,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:5917;215:4871;215:4080",
+                  "name": "Title",
+                  "type": "TEXT",
+                  "w": 316,
+                  "h": 24,
+                  "text": "Разом"
+                },
+                {
+                  "id": "I215:5917;215:4871;215:4081",
+                  "name": "Amount",
+                  "type": "TEXT",
+                  "w": 316,
+                  "h": 32,
+                  "text": "143 грн"
+                },
+                {
+                  "id": "I215:5917;215:4871;215:4082",
+                  "name": "Meta",
+                  "type": "TEXT",
+                  "w": 316,
+                  "h": 20,
+                  "text": "Неповний кошик: молоко відсутнє"
+                }
+              ]
+            },
+            {
+              "id": "I215:5917;215:4875",
+              "name": "Button/M",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5917;215:4875;212:3033",
+                  "name": "Label",
+                  "type": "TEXT",
+                  "w": 158,
+                  "h": 24,
+                  "text": "Підтвердити кошик"
+                }
+              ]
+            },
+            {
+              "id": "I215:5917;215:4877",
+              "name": "Button/M",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5917;215:4877;212:3055",
+                  "name": "Label",
+                  "type": "TEXT",
+                  "w": 116,
+                  "h": 24,
+                  "text": "До порівняння"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:5973",
+          "name": "Overlay · Новий набір",
+          "type": "INSTANCE",
+          "w": 414,
+          "h": 342,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "I215:5973;212:4408",
+              "name": "Set form",
+              "type": "INSTANCE",
+              "w": 382,
+              "h": 308,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:5973;212:4408;212:4252",
+                  "name": "Text / Зберегти набір",
+                  "type": "TEXT",
+                  "w": 152,
+                  "h": 28,
+                  "text": "Зберегти набір"
+                },
+                {
+                  "id": "I215:5973;212:4408;212:4253",
+                  "name": "Input",
+                  "type": "INSTANCE",
+                  "w": 350,
+                  "h": 104,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5973;212:4408;212:4258",
+                  "name": "Button/M",
+                  "type": "INSTANCE",
+                  "w": 192,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:5973;212:4408;212:4260",
+                  "name": "Button/M",
+                  "type": "INSTANCE",
+                  "w": 192,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "215:6031",
+      "name": "22 · UI-патерни — візуальні приклади",
+      "type": "SECTION",
+      "w": 1386,
+      "h": 1226,
+      "children": [
+        {
+          "id": "215:6032",
+          "name": "01 · Пошук і фільтрація",
+          "type": "FRAME",
+          "w": 1196,
+          "h": 184,
+          "layout": "HORIZONTAL",
+          "children": [
+            {
+              "id": "215:6234",
+              "name": "Search + filters",
+              "type": "FRAME",
+              "w": 350,
+              "h": 144,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "215:6033",
+                  "name": "Search",
+                  "type": "INSTANCE",
+                  "w": 350,
+                  "h": 88,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:6235",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 344,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:6041",
+              "name": "Icon",
+              "type": "INSTANCE",
+              "w": 24,
+              "h": 24,
+              "layout": "NONE",
+              "children": [
+                {
+                  "id": "I215:6041;212:2922",
+                  "name": "Frame",
+                  "type": "FRAME",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE"
+                }
+              ]
+            },
+            {
+              "id": "215:6045",
+              "name": "Catalog card",
+              "type": "INSTANCE",
+              "w": 352,
+              "h": 98,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:6045;215:4101",
+                  "name": "Product image",
+                  "type": "INSTANCE",
+                  "w": 64,
+                  "h": 64,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:6045;215:4108",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 186,
+                  "h": 48,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:6045;215:4111",
+                  "name": "Icon button",
+                  "type": "INSTANCE",
+                  "w": 44,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:6060",
+              "name": "Icon",
+              "type": "INSTANCE",
+              "w": 24,
+              "h": 24,
+              "layout": "NONE",
+              "children": [
+                {
+                  "id": "I215:6060;212:2922",
+                  "name": "Frame",
+                  "type": "FRAME",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE"
+                }
+              ]
+            },
+            {
+              "id": "215:6064",
+              "name": "Search",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 184,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:6064;212:3497",
+                  "name": "Text / Пошук продуктів",
+                  "type": "TEXT",
+                  "w": 138,
+                  "h": 24,
+                  "text": "Пошук продуктів"
+                },
+                {
+                  "id": "I215:6064;212:3498",
+                  "name": "Auto Layout",
+                  "type": "FRAME",
+                  "w": 350,
+                  "h": 52,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:6064;212:3504",
+                  "name": "Text / Нічого не знайдено",
+                  "type": "TEXT",
+                  "w": 350,
+                  "h": 24,
+                  "text": "Нічого не знайдено"
+                },
+                {
+                  "id": "I215:6064;212:3505",
+                  "name": "Button/M",
+                  "type": "INSTANCE",
+                  "w": 350,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:6075",
+          "name": "02 · Валідація та зворотний зв’язок",
+          "type": "FRAME",
+          "w": 1258,
+          "h": 432,
+          "layout": "HORIZONTAL",
+          "children": [
+            {
+              "id": "215:6076",
+              "name": "Product form",
+              "type": "INSTANCE",
+              "w": 382,
+              "h": 432,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:6076;212:4317",
+                  "name": "Text / Додати продукт",
+                  "type": "TEXT",
+                  "w": 164,
+                  "h": 28,
+                  "text": "Додати продукт"
+                },
+                {
+                  "id": "I215:6076;212:4318",
+                  "name": "Input",
+                  "type": "INSTANCE",
+                  "w": 350,
+                  "h": 104,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:6076;212:4323",
+                  "name": "Quantity stepper",
+                  "type": "INSTANCE",
+                  "w": 350,
+                  "h": 108,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:6076;212:4338",
+                  "name": "Button/M",
+                  "type": "INSTANCE",
+                  "w": 350,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:6076;212:4340",
+                  "name": "Button/M",
+                  "type": "INSTANCE",
+                  "w": 350,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:6102",
+              "name": "Icon",
+              "type": "INSTANCE",
+              "w": 24,
+              "h": 24,
+              "layout": "NONE",
+              "children": [
+                {
+                  "id": "I215:6102;212:2922",
+                  "name": "Frame",
+                  "type": "FRAME",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE"
+                }
+              ]
+            },
+            {
+              "id": "215:6106",
+              "name": "Product form",
+              "type": "INSTANCE",
+              "w": 382,
+              "h": 404,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:6106;212:4264",
+                  "name": "Text / Додати продукт",
+                  "type": "TEXT",
+                  "w": 164,
+                  "h": 28,
+                  "text": "Додати продукт"
+                },
+                {
+                  "id": "I215:6106;212:4265",
+                  "name": "Input",
+                  "type": "INSTANCE",
+                  "w": 350,
+                  "h": 104,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:6106;212:4270",
+                  "name": "Quantity stepper",
+                  "type": "INSTANCE",
+                  "w": 350,
+                  "h": 80,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:6106;212:4284",
+                  "name": "Button/M",
+                  "type": "INSTANCE",
+                  "w": 350,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:6106;212:4286",
+                  "name": "Button/M",
+                  "type": "INSTANCE",
+                  "w": 350,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:6131",
+              "name": "Icon",
+              "type": "INSTANCE",
+              "w": 24,
+              "h": 24,
+              "layout": "NONE",
+              "children": [
+                {
+                  "id": "I215:6131;212:2922",
+                  "name": "Frame",
+                  "type": "FRAME",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE"
+                }
+              ]
+            },
+            {
+              "id": "215:6135",
+              "name": "Snackbar",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 110,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:6135;212:3732",
+                  "name": "Text / Продукт видалено",
+                  "type": "TEXT",
+                  "w": 318,
+                  "h": 24,
+                  "text": "Продукт додано"
+                },
+                {
+                  "id": "I215:6135;212:3733",
+                  "name": "Button/S",
+                  "type": "INSTANCE",
+                  "w": 192,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:6139",
+          "name": "03 · Порівняння кошиків",
+          "type": "FRAME",
+          "w": 1194,
+          "h": 194,
+          "layout": "HORIZONTAL",
+          "children": [
+            {
+              "id": "215:6140",
+              "name": "Store card",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 178,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:6140;215:4734",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 316,
+                  "h": 24,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:6140;215:4741",
+                  "name": "Amount",
+                  "type": "TEXT",
+                  "w": 318,
+                  "h": 32,
+                  "text": "143 грн"
+                },
+                {
+                  "id": "I215:6140;215:4742",
+                  "name": "Meta",
+                  "type": "TEXT",
+                  "w": 318,
+                  "h": 20,
+                  "text": "2 із 3 · немає молока · сума неповна"
+                },
+                {
+                  "id": "I215:6140;215:4743",
+                  "name": "Button/S",
+                  "type": "INSTANCE",
+                  "w": 318,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:6152",
+              "name": "Icon",
+              "type": "INSTANCE",
+              "w": 24,
+              "h": 24,
+              "layout": "NONE",
+              "children": [
+                {
+                  "id": "I215:6152;212:2922",
+                  "name": "Frame",
+                  "type": "FRAME",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE"
+                }
+              ]
+            },
+            {
+              "id": "215:6156",
+              "name": "Store card",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 194,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:6156;215:4722",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 316,
+                  "h": 40,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:6156;215:4730",
+                  "name": "Amount",
+                  "type": "TEXT",
+                  "w": 318,
+                  "h": 32,
+                  "text": "238 грн"
+                },
+                {
+                  "id": "I215:6156;215:4731",
+                  "name": "Meta",
+                  "type": "TEXT",
+                  "w": 318,
+                  "h": 20,
+                  "text": "3 із 3 продуктів у наявності"
+                },
+                {
+                  "id": "I215:6156;215:4732",
+                  "name": "Button/S",
+                  "type": "INSTANCE",
+                  "w": 318,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:6169",
+              "name": "Icon",
+              "type": "INSTANCE",
+              "w": 24,
+              "h": 24,
+              "layout": "NONE",
+              "children": [
+                {
+                  "id": "I215:6169;212:2922",
+                  "name": "Frame",
+                  "type": "FRAME",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE"
+                }
+              ]
+            },
+            {
+              "id": "215:6173",
+              "name": "Summary",
+              "type": "INSTANCE",
+              "w": 350,
+              "h": 126,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "I215:6173;215:4076",
+                  "name": "Title",
+                  "type": "TEXT",
+                  "w": 316,
+                  "h": 24,
+                  "text": "Разом"
+                },
+                {
+                  "id": "I215:6173;215:4077",
+                  "name": "Amount",
+                  "type": "TEXT",
+                  "w": 316,
+                  "h": 32,
+                  "text": "238 грн"
+                },
+                {
+                  "id": "I215:6173;215:4078",
+                  "name": "Meta",
+                  "type": "TEXT",
+                  "w": 316,
+                  "h": 20,
+                  "text": "Усі 3 продукти є в наявності"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "215:4645",
+      "name": "21 · Стани екранів",
+      "type": "SECTION",
+      "w": 2104,
+      "h": 1064,
+      "children": [
+        {
+          "id": "215:5643",
+          "name": "Набори · Empty",
+          "type": "FRAME",
+          "w": 430,
+          "h": 936,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "215:5644",
+              "name": "Status bar",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5644;215:4261",
+                  "name": "Content",
+                  "type": "TEXT",
+                  "w": 34,
+                  "h": 24,
+                  "text": "9:41"
+                },
+                {
+                  "id": "I215:5644;215:4262",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 56,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5660",
+              "name": "Header",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 72,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5660;212:3741",
+                  "name": "Title",
+                  "type": "TEXT",
+                  "w": 382,
+                  "h": 28,
+                  "text": "Набори · Empty"
+                }
+              ]
+            },
+            {
+              "id": "215:5662",
+              "name": "Content / Scroll",
+              "type": "FRAME",
+              "w": 430,
+              "h": 734,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "215:5701",
+                  "name": "Page intro",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 68,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5704",
+                  "name": "Empty state",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 246,
+                  "layout": "VERTICAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5663",
+              "name": "Bottom navigation",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 80,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5663;212:3936",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5663;212:3946",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5663;212:3956",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5663;212:3966",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5663;212:3976",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:5715",
+          "name": "Набори · Error",
+          "type": "FRAME",
+          "w": 430,
+          "h": 936,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "215:5716",
+              "name": "Status bar",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5716;215:4261",
+                  "name": "Content",
+                  "type": "TEXT",
+                  "w": 34,
+                  "h": 24,
+                  "text": "9:41"
+                },
+                {
+                  "id": "I215:5716;215:4262",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 56,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5732",
+              "name": "Header",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 72,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5732;212:3741",
+                  "name": "Title",
+                  "type": "TEXT",
+                  "w": 382,
+                  "h": 28,
+                  "text": "Набори · Error"
+                }
+              ]
+            },
+            {
+              "id": "215:5734",
+              "name": "Content / Scroll",
+              "type": "FRAME",
+              "w": 430,
+              "h": 734,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "215:5773",
+                  "name": "Page intro",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 68,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5776",
+                  "name": "Empty state",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 246,
+                  "layout": "VERTICAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5735",
+              "name": "Bottom navigation",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 80,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5735;212:3936",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5735;212:3946",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5735;212:3956",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5735;212:3966",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5735;212:3976",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:5786",
+          "name": "Набори · Loading",
+          "type": "FRAME",
+          "w": 430,
+          "h": 936,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "215:5787",
+              "name": "Status bar",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5787;215:4261",
+                  "name": "Content",
+                  "type": "TEXT",
+                  "w": 34,
+                  "h": 24,
+                  "text": "9:41"
+                },
+                {
+                  "id": "I215:5787;215:4262",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 56,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5803",
+              "name": "Header",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 72,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5803;212:3741",
+                  "name": "Title",
+                  "type": "TEXT",
+                  "w": 382,
+                  "h": 28,
+                  "text": "Набори · Loading"
+                }
+              ]
+            },
+            {
+              "id": "215:5805",
+              "name": "Content / Scroll",
+              "type": "FRAME",
+              "w": 430,
+              "h": 734,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "215:5844",
+                  "name": "Page intro",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 68,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5847",
+                  "name": "Empty state",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 158,
+                  "layout": "VERTICAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5806",
+              "name": "Bottom navigation",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 80,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5806;212:3936",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5806;212:3946",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5806;212:3956",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5806;212:3966",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5806;212:3976",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "220:6300",
+          "name": "Набори · Меню дій",
+          "type": "FRAME",
+          "w": 430,
+          "h": 936,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "220:6301",
+              "name": "Status bar",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I220:6301;215:4261",
+                  "name": "Content",
+                  "type": "TEXT",
+                  "w": 34,
+                  "h": 24,
+                  "text": "9:41"
+                },
+                {
+                  "id": "I220:6301;215:4262",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 56,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "220:6302",
+              "name": "Header",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 72,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I220:6302;212:3741",
+                  "name": "Title",
+                  "type": "TEXT",
+                  "w": 382,
+                  "h": 28,
+                  "text": "Мої набори"
+                }
+              ]
+            },
+            {
+              "id": "220:6303",
+              "name": "Content / Scroll",
+              "type": "FRAME",
+              "w": 430,
+              "h": 734,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "220:6304",
+                  "name": "Page intro",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 68,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "220:6305",
+                  "name": "Button/M",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "220:6306",
+                  "name": "Set card",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 122,
+                  "layout": "VERTICAL"
+                }
+              ]
+            },
+            {
+              "id": "220:6308",
+              "name": "Bottom navigation",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 80,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I220:6308;212:3936",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I220:6308;212:3946",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I220:6308;212:3956",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I220:6308;212:3966",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I220:6308;212:3976",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "215:4644",
+      "name": "20 · Ключові екрани — з бібліотеки",
+      "type": "SECTION",
+      "w": 2136,
+      "h": 2160,
+      "children": [
+        {
+          "id": "215:4906",
+          "name": "01 · Головна",
+          "type": "FRAME",
+          "w": 430,
+          "h": 936,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "215:4907",
+              "name": "Status bar",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:4907;215:4261",
+                  "name": "Content",
+                  "type": "TEXT",
+                  "w": 34,
+                  "h": 24,
+                  "text": "9:41"
+                },
+                {
+                  "id": "I215:4907;215:4262",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 56,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:4923",
+              "name": "Header",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 72,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:4923;212:3741",
+                  "name": "Title",
+                  "type": "TEXT",
+                  "w": 382,
+                  "h": 28,
+                  "text": "Головна"
+                }
+              ]
+            },
+            {
+              "id": "215:4925",
+              "name": "Content / Scroll",
+              "type": "FRAME",
+              "w": 430,
+              "h": 734,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "215:4964",
+                  "name": "Page intro",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 128,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:4967",
+                  "name": "Summary",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 126,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:4971",
+                  "name": "Button/M",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:4926",
+              "name": "Bottom navigation",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 80,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:4926;212:3885",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:4926;212:3895",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:4926;212:3905",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:4926;212:3915",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:4926;212:3925",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:4975",
+          "name": "02 · Мої набори",
+          "type": "FRAME",
+          "w": 430,
+          "h": 936,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "215:4976",
+              "name": "Status bar",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:4976;215:4261",
+                  "name": "Content",
+                  "type": "TEXT",
+                  "w": 34,
+                  "h": 24,
+                  "text": "9:41"
+                },
+                {
+                  "id": "I215:4976;215:4262",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 56,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:4992",
+              "name": "Header",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 72,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:4992;212:3741",
+                  "name": "Title",
+                  "type": "TEXT",
+                  "w": 382,
+                  "h": 28,
+                  "text": "Мої набори"
+                }
+              ]
+            },
+            {
+              "id": "215:4994",
+              "name": "Content / Scroll",
+              "type": "FRAME",
+              "w": 430,
+              "h": 734,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "215:5033",
+                  "name": "Page intro",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 68,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5036",
+                  "name": "Button/M",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "215:5038",
+                  "name": "Set card",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 122,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5061",
+                  "name": "Set card",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 122,
+                  "layout": "VERTICAL"
+                }
+              ]
+            },
+            {
+              "id": "215:4995",
+              "name": "Bottom navigation",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 80,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:4995;212:3936",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:4995;212:3946",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:4995;212:3956",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:4995;212:3966",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:4995;212:3976",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:5084",
+          "name": "03 · Деталі набору",
+          "type": "FRAME",
+          "w": 430,
+          "h": 936,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "215:5085",
+              "name": "Status bar",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5085;215:4261",
+                  "name": "Content",
+                  "type": "TEXT",
+                  "w": 34,
+                  "h": 24,
+                  "text": "9:41"
+                },
+                {
+                  "id": "I215:5085;215:4262",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 56,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5101",
+              "name": "Header",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 72,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5101;212:3743",
+                  "name": "Icon button",
+                  "type": "INSTANCE",
+                  "w": 44,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:5101;212:3748",
+                  "name": "Title",
+                  "type": "TEXT",
+                  "w": 326,
+                  "h": 28,
+                  "text": "Деталі набору"
+                }
+              ]
+            },
+            {
+              "id": "215:5108",
+              "name": "Content / Scroll",
+              "type": "FRAME",
+              "w": 430,
+              "h": 734,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "215:5147",
+                  "name": "Page intro",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 68,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5150",
+                  "name": "Product row",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 114,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5169",
+                  "name": "Product row",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 114,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5188",
+                  "name": "Product row",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 114,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5207",
+                  "name": "Button/M",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "215:5209",
+                  "name": "Button/M",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5109",
+              "name": "Bottom navigation",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 80,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5109;212:3936",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5109;212:3946",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5109;212:3956",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5109;212:3966",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5109;212:3976",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:5211",
+          "name": "04 · Додати продукт",
+          "type": "FRAME",
+          "w": 430,
+          "h": 936,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "215:5212",
+              "name": "Status bar",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5212;215:4261",
+                  "name": "Content",
+                  "type": "TEXT",
+                  "w": 34,
+                  "h": 24,
+                  "text": "9:41"
+                },
+                {
+                  "id": "I215:5212;215:4262",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 56,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5228",
+              "name": "Header",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 72,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5228;212:3750",
+                  "name": "Icon button",
+                  "type": "INSTANCE",
+                  "w": 44,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:5228;212:3755",
+                  "name": "Title",
+                  "type": "TEXT",
+                  "w": 326,
+                  "h": 28,
+                  "text": "Додати продукт"
+                }
+              ]
+            },
+            {
+              "id": "215:5235",
+              "name": "Content / Scroll",
+              "type": "FRAME",
+              "w": 430,
+              "h": 734,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "215:5274",
+                  "name": "Page intro",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 68,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5277",
+                  "name": "Search",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 88,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5285",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 376,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "215:5297",
+                  "name": "Catalog card",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 98,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "215:5312",
+                  "name": "Quantity stepper",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 80,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5326",
+                  "name": "Button/M",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "215:5328",
+                  "name": "Button/M",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5236",
+              "name": "Bottom navigation",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 80,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5236;212:3936",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5236;212:3946",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5236;212:3956",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5236;212:3966",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5236;212:3976",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:5330",
+          "name": "05 · Порівняння магазинів",
+          "type": "FRAME",
+          "w": 430,
+          "h": 936,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "215:5331",
+              "name": "Status bar",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5331;215:4261",
+                  "name": "Content",
+                  "type": "TEXT",
+                  "w": 34,
+                  "h": 24,
+                  "text": "9:41"
+                },
+                {
+                  "id": "I215:5331;215:4262",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 56,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5347",
+              "name": "Header",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 72,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5347;212:3757",
+                  "name": "Icon button",
+                  "type": "INSTANCE",
+                  "w": 44,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:5347;212:3762",
+                  "name": "Title",
+                  "type": "TEXT",
+                  "w": 326,
+                  "h": 28,
+                  "text": "Порівняння магазинів"
+                }
+              ]
+            },
+            {
+              "id": "215:5354",
+              "name": "Content / Scroll",
+              "type": "FRAME",
+              "w": 430,
+              "h": 734,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "215:5393",
+                  "name": "Page intro",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 68,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5398",
+                  "name": "Store card",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 178,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5410",
+                  "name": "Store card",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 194,
+                  "layout": "VERTICAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5355",
+              "name": "Bottom navigation",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 80,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5355;212:3987",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5355;212:3997",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5355;212:4007",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5355;212:4017",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5355;212:4027",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:5423",
+          "name": "06 · Кошик",
+          "type": "FRAME",
+          "w": 430,
+          "h": 936,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "215:5424",
+              "name": "Status bar",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5424;215:4261",
+                  "name": "Content",
+                  "type": "TEXT",
+                  "w": 34,
+                  "h": 24,
+                  "text": "9:41"
+                },
+                {
+                  "id": "I215:5424;215:4262",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 56,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5440",
+              "name": "Header",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 72,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5440;212:3757",
+                  "name": "Icon button",
+                  "type": "INSTANCE",
+                  "w": 44,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:5440;212:3762",
+                  "name": "Title",
+                  "type": "TEXT",
+                  "w": 326,
+                  "h": 28,
+                  "text": "Кошик"
+                }
+              ]
+            },
+            {
+              "id": "215:5447",
+              "name": "Content / Scroll",
+              "type": "FRAME",
+              "w": 430,
+              "h": 734,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "215:5486",
+                  "name": "Page intro",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 40,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5489",
+                  "name": "Basket row",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 134,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5506",
+                  "name": "Basket row",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 134,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5523",
+                  "name": "Basket row",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 134,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5540",
+                  "name": "Summary",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 126,
+                  "layout": "VERTICAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5448",
+              "name": "Bottom navigation",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 80,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5448;212:4038",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5448;212:4048",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5448;212:4058",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5448;212:4068",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5448;212:4078",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:5544",
+          "name": "07 · Налаштування",
+          "type": "FRAME",
+          "w": 430,
+          "h": 936,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "215:5545",
+              "name": "Status bar",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5545;215:4261",
+                  "name": "Content",
+                  "type": "TEXT",
+                  "w": 34,
+                  "h": 24,
+                  "text": "9:41"
+                },
+                {
+                  "id": "I215:5545;215:4262",
+                  "name": "Layout",
+                  "type": "FRAME",
+                  "w": 56,
+                  "h": 48,
+                  "layout": "HORIZONTAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5561",
+              "name": "Header",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 72,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5561;212:3764",
+                  "name": "Icon button",
+                  "type": "INSTANCE",
+                  "w": 44,
+                  "h": 44,
+                  "layout": "HORIZONTAL"
+                },
+                {
+                  "id": "I215:5561;212:3769",
+                  "name": "Title",
+                  "type": "TEXT",
+                  "w": 326,
+                  "h": 28,
+                  "text": "Налаштування"
+                }
+              ]
+            },
+            {
+              "id": "215:5568",
+              "name": "Content / Scroll",
+              "type": "FRAME",
+              "w": 430,
+              "h": 734,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "215:5607",
+                  "name": "Settings panel",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 150,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5615",
+                  "name": "Settings panel",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 154,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "215:5622",
+                  "name": "Settings panel",
+                  "type": "INSTANCE",
+                  "w": 382,
+                  "h": 274,
+                  "layout": "VERTICAL"
+                }
+              ]
+            },
+            {
+              "id": "215:5569",
+              "name": "Bottom navigation",
+              "type": "INSTANCE",
+              "w": 430,
+              "h": 80,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:5569;212:4089",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5569;212:4099",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5569;212:4109",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.5999984741211,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5569;212:4119",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                },
+                {
+                  "id": "I215:5569;212:4129",
+                  "name": "Nav item",
+                  "type": "INSTANCE",
+                  "w": 79.59999084472656,
+                  "h": 64,
+                  "layout": "VERTICAL"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "families": [
+    {
+      "id": "215:3915",
+      "name": "SmartBasket / ЛР3 / Text",
+      "props": {
+        "Content#215:86": {
+          "type": "TEXT",
+          "defaultValue": "Текст"
+        },
+        "Style": {
+          "type": "VARIANT",
+          "defaultValue": "H1",
+          "variantOptions": [
+            "H1",
+            "H2",
+            "H3",
+            "H4",
+            "H5",
+            "H6",
+            "Body",
+            "Body S",
+            "Caption",
+            "Button"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "215:3895",
+          "props": {
+            "Style": "H1"
+          },
+          "w": 350,
+          "h": 40
+        },
+        {
+          "id": "215:3897",
+          "props": {
+            "Style": "H2"
+          },
+          "w": 350,
+          "h": 36
+        },
+        {
+          "id": "215:3899",
+          "props": {
+            "Style": "H3"
+          },
+          "w": 350,
+          "h": 32
+        },
+        {
+          "id": "215:3901",
+          "props": {
+            "Style": "H4"
+          },
+          "w": 350,
+          "h": 28
+        },
+        {
+          "id": "215:3903",
+          "props": {
+            "Style": "H5"
+          },
+          "w": 350,
+          "h": 24
+        },
+        {
+          "id": "215:3905",
+          "props": {
+            "Style": "H6"
+          },
+          "w": 350,
+          "h": 24
+        },
+        {
+          "id": "215:3907",
+          "props": {
+            "Style": "Body"
+          },
+          "w": 350,
+          "h": 24
+        },
+        {
+          "id": "215:3909",
+          "props": {
+            "Style": "Body S"
+          },
+          "w": 350,
+          "h": 20
+        },
+        {
+          "id": "215:3911",
+          "props": {
+            "Style": "Caption"
+          },
+          "w": 350,
+          "h": 16
+        },
+        {
+          "id": "215:3913",
+          "props": {
+            "Style": "Button"
+          },
+          "w": 350,
+          "h": 24
+        }
+      ]
+    },
+    {
+      "id": "215:3975",
+      "name": "SmartBasket / ЛР3 / Inline quantity",
+      "props": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Pressed",
+            "Focus",
+            "Disabled",
+            "Error",
+            "Loading",
+            "Empty"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "215:3957",
+          "props": {
+            "State": "Default"
+          },
+          "w": 88,
+          "h": 44
+        },
+        {
+          "id": "215:3959",
+          "props": {
+            "State": "Hover"
+          },
+          "w": 88,
+          "h": 44
+        },
+        {
+          "id": "215:3961",
+          "props": {
+            "State": "Pressed"
+          },
+          "w": 88,
+          "h": 44
+        },
+        {
+          "id": "215:3963",
+          "props": {
+            "State": "Focus"
+          },
+          "w": 88,
+          "h": 44
+        },
+        {
+          "id": "215:3965",
+          "props": {
+            "State": "Disabled"
+          },
+          "w": 88,
+          "h": 44
+        },
+        {
+          "id": "215:3967",
+          "props": {
+            "State": "Error"
+          },
+          "w": 88,
+          "h": 44
+        },
+        {
+          "id": "215:3969",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 88,
+          "h": 44
+        },
+        {
+          "id": "215:3973",
+          "props": {
+            "State": "Empty"
+          },
+          "w": 88,
+          "h": 44
+        }
+      ]
+    },
+    {
+      "id": "215:3956",
+      "name": "SmartBasket / ЛР3 / Product image",
+      "props": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Loading",
+            "Error"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "215:3939",
+          "props": {
+            "State": "Default"
+          },
+          "w": 64,
+          "h": 64
+        },
+        {
+          "id": "215:3946",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 64,
+          "h": 64
+        },
+        {
+          "id": "215:3950",
+          "props": {
+            "State": "Error"
+          },
+          "w": 64,
+          "h": 64
+        }
+      ]
+    },
+    {
+      "id": "215:4070",
+      "name": "SmartBasket / ЛР3 / Page intro",
+      "props": {
+        "Title#215:130": {
+          "type": "TEXT",
+          "defaultValue": "Мої набори"
+        },
+        "Subtitle#215:132": {
+          "type": "TEXT",
+          "defaultValue": "Ваші покупки на тиждень в одному місці."
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "215:4067",
+          "props": {
+            "State": "Default"
+          },
+          "w": 382,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "id": "215:4083",
+      "name": "SmartBasket / ЛР3 / Summary",
+      "props": {
+        "Title#215:134": {
+          "type": "TEXT",
+          "defaultValue": "Разом"
+        },
+        "Amount#215:138": {
+          "type": "TEXT",
+          "defaultValue": "238 грн"
+        },
+        "Meta#215:142": {
+          "type": "TEXT",
+          "defaultValue": "Усі 3 продукти є в наявності"
+        },
+        "Tone": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Success",
+            "Error"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "215:4071",
+          "props": {
+            "Tone": "Default"
+          },
+          "w": 350,
+          "h": 126
+        },
+        {
+          "id": "215:4075",
+          "props": {
+            "Tone": "Success"
+          },
+          "w": 350,
+          "h": 126
+        },
+        {
+          "id": "215:4079",
+          "props": {
+            "Tone": "Error"
+          },
+          "w": 350,
+          "h": 126
+        }
+      ]
+    },
+    {
+      "id": "215:4159",
+      "name": "SmartBasket / ЛР3 / Catalog card",
+      "props": {
+        "Title#215:146": {
+          "type": "TEXT",
+          "defaultValue": "Рис довгозернистий"
+        },
+        "Meta#215:152": {
+          "type": "TEXT",
+          "defaultValue": "1 кг · від 54 грн"
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Selected",
+            "Disabled",
+            "Loading",
+            "Error"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "215:4084",
+          "props": {
+            "State": "Default"
+          },
+          "w": 352,
+          "h": 98
+        },
+        {
+          "id": "215:4100",
+          "props": {
+            "State": "Selected"
+          },
+          "w": 352,
+          "h": 98
+        },
+        {
+          "id": "215:4116",
+          "props": {
+            "State": "Disabled"
+          },
+          "w": 352,
+          "h": 98
+        },
+        {
+          "id": "215:4132",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 352,
+          "h": 98
+        },
+        {
+          "id": "215:4144",
+          "props": {
+            "State": "Error"
+          },
+          "w": 352,
+          "h": 98
+        }
+      ]
+    },
+    {
+      "id": "215:4052",
+      "name": "SmartBasket / ЛР3 / Basket row",
+      "props": {
+        "Title#215:106": {
+          "type": "TEXT",
+          "defaultValue": "Вівсяні пластівці"
+        },
+        "Meta#215:112": {
+          "type": "TEXT",
+          "defaultValue": "3 × 500 г · 28 грн / уп."
+        },
+        "Amount#215:118": {
+          "type": "TEXT",
+          "defaultValue": "84 грн"
+        },
+        "Unit#215:124": {
+          "type": "TEXT",
+          "defaultValue": "Кількість, кг"
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Focus",
+            "Error",
+            "Loading",
+            "Empty"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "215:3990",
+          "props": {
+            "State": "Default"
+          },
+          "w": 350,
+          "h": 134
+        },
+        {
+          "id": "215:4007",
+          "props": {
+            "State": "Focus"
+          },
+          "w": 350,
+          "h": 134
+        },
+        {
+          "id": "215:4024",
+          "props": {
+            "State": "Error"
+          },
+          "w": 350,
+          "h": 162
+        },
+        {
+          "id": "215:4042",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 350,
+          "h": 130
+        },
+        {
+          "id": "215:4048",
+          "props": {
+            "State": "Empty"
+          },
+          "w": 350,
+          "h": 114
+        }
+      ]
+    },
+    {
+      "id": "215:4192",
+      "name": "SmartBasket / ЛР3 / Menu item",
+      "props": {
+        "Label#215:158": {
+          "type": "TEXT",
+          "defaultValue": "Редагувати"
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Pressed",
+            "Focus",
+            "Disabled"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "215:4162",
+          "props": {
+            "State": "Default"
+          },
+          "w": 151,
+          "h": 48
+        },
+        {
+          "id": "215:4168",
+          "props": {
+            "State": "Hover"
+          },
+          "w": 151,
+          "h": 48
+        },
+        {
+          "id": "215:4174",
+          "props": {
+            "State": "Pressed"
+          },
+          "w": 155,
+          "h": 48
+        },
+        {
+          "id": "215:4180",
+          "props": {
+            "State": "Focus"
+          },
+          "w": 155,
+          "h": 48
+        },
+        {
+          "id": "215:4186",
+          "props": {
+            "State": "Disabled"
+          },
+          "w": 151,
+          "h": 48
+        }
+      ]
+    },
+    {
+      "id": "215:4231",
+      "name": "SmartBasket / ЛР3 / Menu",
+      "props": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Loading",
+            "Error",
+            "Empty"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "215:4193",
+          "props": {
+            "State": "Default"
+          },
+          "w": 224,
+          "h": 170
+        },
+        {
+          "id": "215:4212",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 224,
+          "h": 70
+        },
+        {
+          "id": "215:4217",
+          "props": {
+            "State": "Error"
+          },
+          "w": 224,
+          "h": 94
+        },
+        {
+          "id": "215:4224",
+          "props": {
+            "State": "Empty"
+          },
+          "w": 224,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "id": "215:4259",
+      "name": "SmartBasket / ЛР3 / Empty state",
+      "props": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Empty",
+          "variantOptions": [
+            "Empty",
+            "Error",
+            "Loading"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "215:4232",
+          "props": {
+            "State": "Empty"
+          },
+          "w": 350,
+          "h": 246
+        },
+        {
+          "id": "215:4243",
+          "props": {
+            "State": "Error"
+          },
+          "w": 350,
+          "h": 246
+        },
+        {
+          "id": "215:4253",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 350,
+          "h": 158
+        }
+      ]
+    },
+    {
+      "id": "215:4276",
+      "name": "SmartBasket / ЛР3 / Status bar",
+      "props": {
+        "Mode": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "215:4260",
+          "props": {
+            "Mode": "Default"
+          },
+          "w": 430,
+          "h": 48
+        }
+      ]
+    },
+    {
+      "id": "215:4316",
+      "name": "SmartBasket / ЛР3 / Settings panel",
+      "props": {
+        "Section": {
+          "type": "VARIANT",
+          "defaultValue": "Language",
+          "variantOptions": [
+            "Language",
+            "City",
+            "Stores"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "215:4277",
+          "props": {
+            "Section": "Language"
+          },
+          "w": 350,
+          "h": 150
+        },
+        {
+          "id": "215:4285",
+          "props": {
+            "Section": "City"
+          },
+          "w": 350,
+          "h": 154
+        },
+        {
+          "id": "215:4292",
+          "props": {
+            "Section": "Stores"
+          },
+          "w": 350,
+          "h": 274
+        }
+      ]
+    },
+    {
+      "id": "212:4262",
+      "name": "SmartBasket / ЛР3 / Set form",
+      "props": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Loading",
+            "Error",
+            "Empty"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:4215",
+          "props": {
+            "State": "Default"
+          },
+          "w": 382,
+          "h": 308
+        },
+        {
+          "id": "212:4226",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 382,
+          "h": 308
+        },
+        {
+          "id": "212:4240",
+          "props": {
+            "State": "Error"
+          },
+          "w": 382,
+          "h": 308
+        },
+        {
+          "id": "212:4251",
+          "props": {
+            "State": "Empty"
+          },
+          "w": 382,
+          "h": 308
+        }
+      ]
+    },
+    {
+      "id": "212:4367",
+      "name": "SmartBasket / ЛР3 / Product form",
+      "props": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Loading",
+            "Error",
+            "Empty"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:4263",
+          "props": {
+            "State": "Default"
+          },
+          "w": 382,
+          "h": 404
+        },
+        {
+          "id": "212:4288",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 382,
+          "h": 404
+        },
+        {
+          "id": "212:4316",
+          "props": {
+            "State": "Error"
+          },
+          "w": 382,
+          "h": 432
+        },
+        {
+          "id": "212:4342",
+          "props": {
+            "State": "Empty"
+          },
+          "w": 382,
+          "h": 404
+        }
+      ]
+    },
+    {
+      "id": "212:4419",
+      "name": "SmartBasket / ЛР3 / Modal",
+      "props": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Loading",
+            "Error",
+            "Empty"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:4368",
+          "props": {
+            "State": "Default"
+          },
+          "w": 414,
+          "h": 342
+        },
+        {
+          "id": "212:4380",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 414,
+          "h": 342
+        },
+        {
+          "id": "212:4395",
+          "props": {
+            "State": "Error"
+          },
+          "w": 414,
+          "h": 342
+        },
+        {
+          "id": "212:4407",
+          "props": {
+            "State": "Empty"
+          },
+          "w": 414,
+          "h": 342
+        }
+      ]
+    },
+    {
+      "id": "212:4483",
+      "name": "SmartBasket / ЛР3 / Review basket",
+      "props": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Complete",
+          "variantOptions": [
+            "Complete",
+            "Incomplete",
+            "Loading",
+            "Error"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:4420",
+          "props": {
+            "State": "Complete"
+          },
+          "w": 382,
+          "h": 734
+        },
+        {
+          "id": "212:4439",
+          "props": {
+            "State": "Incomplete"
+          },
+          "w": 382,
+          "h": 726
+        },
+        {
+          "id": "212:4459",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 382,
+          "h": 284
+        },
+        {
+          "id": "212:4469",
+          "props": {
+            "State": "Error"
+          },
+          "w": 382,
+          "h": 232
+        }
+      ]
+    },
+    {
+      "id": "212:3770",
+      "name": "SmartBasket / ЛР3 / Header",
+      "props": {
+        "Mode": {
+          "type": "VARIANT",
+          "defaultValue": "List",
+          "variantOptions": [
+            "List",
+            "Detail",
+            "Search",
+            "Cart",
+            "Settings"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3740",
+          "props": {
+            "Mode": "List"
+          },
+          "w": 161,
+          "h": 72
+        },
+        {
+          "id": "212:3742",
+          "props": {
+            "Mode": "Detail"
+          },
+          "w": 276,
+          "h": 72
+        },
+        {
+          "id": "212:3749",
+          "props": {
+            "Mode": "Search"
+          },
+          "w": 268,
+          "h": 72
+        },
+        {
+          "id": "212:3756",
+          "props": {
+            "Mode": "Cart"
+          },
+          "w": 170,
+          "h": 72
+        },
+        {
+          "id": "212:3763",
+          "props": {
+            "Mode": "Settings"
+          },
+          "w": 251,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "id": "212:3883",
+      "name": "SmartBasket / ЛР3 / Nav item",
+      "props": {
+        "Icon#212:45": {
+          "type": "INSTANCE_SWAP",
+          "defaultValue": "212:2905",
+          "preferredValues": []
+        },
+        "Selected": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Pressed",
+            "Focus",
+            "Disabled"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3783",
+          "props": {
+            "Selected": "False",
+            "State": "Default"
+          },
+          "w": 80,
+          "h": 64
+        },
+        {
+          "id": "212:3793",
+          "props": {
+            "Selected": "False",
+            "State": "Hover"
+          },
+          "w": 80,
+          "h": 64
+        },
+        {
+          "id": "212:3803",
+          "props": {
+            "Selected": "False",
+            "State": "Pressed"
+          },
+          "w": 80,
+          "h": 64
+        },
+        {
+          "id": "212:3813",
+          "props": {
+            "Selected": "False",
+            "State": "Focus"
+          },
+          "w": 80,
+          "h": 64
+        },
+        {
+          "id": "212:3823",
+          "props": {
+            "Selected": "False",
+            "State": "Disabled"
+          },
+          "w": 80,
+          "h": 64
+        },
+        {
+          "id": "212:3833",
+          "props": {
+            "Selected": "True",
+            "State": "Default"
+          },
+          "w": 80,
+          "h": 64
+        },
+        {
+          "id": "212:3843",
+          "props": {
+            "Selected": "True",
+            "State": "Hover"
+          },
+          "w": 80,
+          "h": 64
+        },
+        {
+          "id": "212:3853",
+          "props": {
+            "Selected": "True",
+            "State": "Pressed"
+          },
+          "w": 80,
+          "h": 64
+        },
+        {
+          "id": "212:3863",
+          "props": {
+            "Selected": "True",
+            "State": "Focus"
+          },
+          "w": 80,
+          "h": 64
+        },
+        {
+          "id": "212:3873",
+          "props": {
+            "Selected": "True",
+            "State": "Disabled"
+          },
+          "w": 80,
+          "h": 64
+        }
+      ]
+    },
+    {
+      "id": "212:4139",
+      "name": "SmartBasket / ЛР3 / Bottom navigation",
+      "props": {
+        "Active": {
+          "type": "VARIANT",
+          "defaultValue": "Home",
+          "variantOptions": [
+            "Home",
+            "Sets",
+            "Compare",
+            "Cart",
+            "Settings"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3884",
+          "props": {
+            "Active": "Home"
+          },
+          "w": 430,
+          "h": 80
+        },
+        {
+          "id": "212:3935",
+          "props": {
+            "Active": "Sets"
+          },
+          "w": 430,
+          "h": 80
+        },
+        {
+          "id": "212:3986",
+          "props": {
+            "Active": "Compare"
+          },
+          "w": 430,
+          "h": 80
+        },
+        {
+          "id": "212:4037",
+          "props": {
+            "Active": "Cart"
+          },
+          "w": 430,
+          "h": 80
+        },
+        {
+          "id": "212:4088",
+          "props": {
+            "Active": "Settings"
+          },
+          "w": 430,
+          "h": 80
+        }
+      ]
+    },
+    {
+      "id": "212:3540",
+      "name": "SmartBasket / ЛР3 / Product row",
+      "props": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Loading",
+            "Error",
+            "Empty"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3508",
+          "props": {
+            "State": "Default"
+          },
+          "w": 350,
+          "h": 114
+        },
+        {
+          "id": "212:3519",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 350,
+          "h": 130
+        },
+        {
+          "id": "212:3524",
+          "props": {
+            "State": "Error"
+          },
+          "w": 350,
+          "h": 194
+        },
+        {
+          "id": "212:3536",
+          "props": {
+            "State": "Empty"
+          },
+          "w": 350,
+          "h": 114
+        }
+      ]
+    },
+    {
+      "id": "212:3593",
+      "name": "SmartBasket / ЛР3 / Set card",
+      "props": {
+        "Title#215:15": {
+          "type": "TEXT",
+          "defaultValue": "Тижневий раціон"
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Loading",
+            "Error",
+            "Empty",
+            "MenuOpen"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3541",
+          "props": {
+            "State": "Default"
+          },
+          "w": 350,
+          "h": 122
+        },
+        {
+          "id": "212:3561",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 350,
+          "h": 122
+        },
+        {
+          "id": "212:3568",
+          "props": {
+            "State": "Error"
+          },
+          "w": 350,
+          "h": 154
+        },
+        {
+          "id": "212:3589",
+          "props": {
+            "State": "Empty"
+          },
+          "w": 350,
+          "h": 122
+        },
+        {
+          "id": "220:6247",
+          "props": {
+            "State": "MenuOpen"
+          },
+          "w": 350,
+          "h": 122
+        }
+      ]
+    },
+    {
+      "id": "212:3654",
+      "name": "SmartBasket / ЛР3 / Store card",
+      "props": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Complete",
+          "variantOptions": [
+            "Complete",
+            "Incomplete",
+            "Loading",
+            "Error"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3618",
+          "props": {
+            "State": "Complete"
+          },
+          "w": 350,
+          "h": 194
+        },
+        {
+          "id": "212:3630",
+          "props": {
+            "State": "Incomplete"
+          },
+          "w": 350,
+          "h": 178
+        },
+        {
+          "id": "212:3643",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 350,
+          "h": 90
+        },
+        {
+          "id": "212:3649",
+          "props": {
+            "State": "Error"
+          },
+          "w": 350,
+          "h": 142
+        }
+      ]
+    },
+    {
+      "id": "212:3693",
+      "name": "SmartBasket / ЛР3 / List",
+      "props": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Loading",
+            "Error",
+            "Empty"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3655",
+          "props": {
+            "State": "Default"
+          },
+          "w": 350,
+          "h": 240
+        },
+        {
+          "id": "212:3678",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 350,
+          "h": 130
+        },
+        {
+          "id": "212:3684",
+          "props": {
+            "State": "Error"
+          },
+          "w": 350,
+          "h": 84
+        },
+        {
+          "id": "212:3688",
+          "props": {
+            "State": "Empty"
+          },
+          "w": 350,
+          "h": 124
+        }
+      ]
+    },
+    {
+      "id": "212:3283",
+      "name": "SmartBasket / ЛР3 / Badge",
+      "props": {
+        "Tone": {
+          "type": "VARIANT",
+          "defaultValue": "Success",
+          "variantOptions": [
+            "Success",
+            "Error",
+            "Warning",
+            "Info",
+            "Best"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3251",
+          "props": {
+            "Tone": "Success"
+          },
+          "w": 142,
+          "h": 40
+        },
+        {
+          "id": "212:3257",
+          "props": {
+            "Tone": "Error"
+          },
+          "w": 177,
+          "h": 40
+        },
+        {
+          "id": "212:3264",
+          "props": {
+            "Tone": "Warning"
+          },
+          "w": 175,
+          "h": 40
+        },
+        {
+          "id": "212:3271",
+          "props": {
+            "Tone": "Info"
+          },
+          "w": 127,
+          "h": 40
+        },
+        {
+          "id": "212:3277",
+          "props": {
+            "Tone": "Best"
+          },
+          "w": 143,
+          "h": 40
+        }
+      ]
+    },
+    {
+      "id": "212:3730",
+      "name": "SmartBasket / ЛР3 / Alert",
+      "props": {
+        "Tone": {
+          "type": "VARIANT",
+          "defaultValue": "Success",
+          "variantOptions": [
+            "Success",
+            "Error",
+            "Warning",
+            "Info"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3694",
+          "props": {
+            "Tone": "Success"
+          },
+          "w": 350,
+          "h": 106
+        },
+        {
+          "id": "212:3703",
+          "props": {
+            "Tone": "Error"
+          },
+          "w": 350,
+          "h": 106
+        },
+        {
+          "id": "212:3712",
+          "props": {
+            "Tone": "Warning"
+          },
+          "w": 350,
+          "h": 106
+        },
+        {
+          "id": "212:3721",
+          "props": {
+            "Tone": "Info"
+          },
+          "w": 350,
+          "h": 106
+        }
+      ]
+    },
+    {
+      "id": "212:3739",
+      "name": "SmartBasket / ЛР3 / Snackbar",
+      "props": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Error"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3731",
+          "props": {
+            "State": "Default"
+          },
+          "w": 350,
+          "h": 110
+        },
+        {
+          "id": "212:3735",
+          "props": {
+            "State": "Error"
+          },
+          "w": 350,
+          "h": 110
+        }
+      ]
+    },
+    {
+      "id": "212:3143",
+      "name": "SmartBasket / ЛР3 / Input",
+      "props": {
+        "Label#215:20": {
+          "type": "TEXT",
+          "defaultValue": "Назва набору"
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Pressed",
+            "Focus",
+            "Disabled",
+            "Error",
+            "Loading",
+            "Empty"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3100",
+          "props": {
+            "State": "Default"
+          },
+          "w": 350,
+          "h": 104
+        },
+        {
+          "id": "212:3105",
+          "props": {
+            "State": "Hover"
+          },
+          "w": 350,
+          "h": 104
+        },
+        {
+          "id": "212:3110",
+          "props": {
+            "State": "Pressed"
+          },
+          "w": 350,
+          "h": 104
+        },
+        {
+          "id": "212:3115",
+          "props": {
+            "State": "Focus"
+          },
+          "w": 350,
+          "h": 104
+        },
+        {
+          "id": "212:3120",
+          "props": {
+            "State": "Disabled"
+          },
+          "w": 350,
+          "h": 104
+        },
+        {
+          "id": "212:3125",
+          "props": {
+            "State": "Error"
+          },
+          "w": 350,
+          "h": 104
+        },
+        {
+          "id": "212:3130",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 350,
+          "h": 104
+        },
+        {
+          "id": "212:3138",
+          "props": {
+            "State": "Empty"
+          },
+          "w": 350,
+          "h": 104
+        }
+      ]
+    },
+    {
+      "id": "212:3199",
+      "name": "SmartBasket / ЛР3 / Checkbox",
+      "props": {
+        "Label#215:47": {
+          "type": "TEXT",
+          "defaultValue": "Включити магазин"
+        },
+        "Selected": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Pressed",
+            "Focus",
+            "Disabled"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3144",
+          "props": {
+            "Selected": "False",
+            "State": "Default"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3148",
+          "props": {
+            "Selected": "False",
+            "State": "Hover"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3152",
+          "props": {
+            "Selected": "False",
+            "State": "Pressed"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3156",
+          "props": {
+            "Selected": "False",
+            "State": "Focus"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3160",
+          "props": {
+            "Selected": "False",
+            "State": "Disabled"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3164",
+          "props": {
+            "Selected": "True",
+            "State": "Default"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3171",
+          "props": {
+            "Selected": "True",
+            "State": "Hover"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3178",
+          "props": {
+            "Selected": "True",
+            "State": "Pressed"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3185",
+          "props": {
+            "Selected": "True",
+            "State": "Focus"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3192",
+          "props": {
+            "Selected": "True",
+            "State": "Disabled"
+          },
+          "w": 350,
+          "h": 48
+        }
+      ]
+    },
+    {
+      "id": "212:3250",
+      "name": "SmartBasket / ЛР3 / Switch",
+      "props": {
+        "Label#215:58": {
+          "type": "TEXT",
+          "defaultValue": "Зберігати вибір"
+        },
+        "Selected": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Pressed",
+            "Focus",
+            "Disabled"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3200",
+          "props": {
+            "Selected": "False",
+            "State": "Default"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3205",
+          "props": {
+            "Selected": "False",
+            "State": "Hover"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3210",
+          "props": {
+            "Selected": "False",
+            "State": "Pressed"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3215",
+          "props": {
+            "Selected": "False",
+            "State": "Focus"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3220",
+          "props": {
+            "Selected": "False",
+            "State": "Disabled"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3225",
+          "props": {
+            "Selected": "True",
+            "State": "Default"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3230",
+          "props": {
+            "Selected": "True",
+            "State": "Hover"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3235",
+          "props": {
+            "Selected": "True",
+            "State": "Pressed"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3240",
+          "props": {
+            "Selected": "True",
+            "State": "Focus"
+          },
+          "w": 350,
+          "h": 48
+        },
+        {
+          "id": "212:3245",
+          "props": {
+            "Selected": "True",
+            "State": "Disabled"
+          },
+          "w": 350,
+          "h": 48
+        }
+      ]
+    },
+    {
+      "id": "212:3319",
+      "name": "SmartBasket / ЛР3 / Tag",
+      "props": {
+        "Label#215:69": {
+          "type": "TEXT",
+          "defaultValue": "Varus"
+        },
+        "Selected": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Pressed",
+            "Focus",
+            "Disabled"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3284",
+          "props": {
+            "Selected": "False",
+            "State": "Default"
+          },
+          "w": 120,
+          "h": 44
+        },
+        {
+          "id": "212:3286",
+          "props": {
+            "Selected": "False",
+            "State": "Hover"
+          },
+          "w": 120,
+          "h": 44
+        },
+        {
+          "id": "212:3288",
+          "props": {
+            "Selected": "False",
+            "State": "Pressed"
+          },
+          "w": 120,
+          "h": 44
+        },
+        {
+          "id": "212:3290",
+          "props": {
+            "Selected": "False",
+            "State": "Focus"
+          },
+          "w": 120,
+          "h": 44
+        },
+        {
+          "id": "212:3292",
+          "props": {
+            "Selected": "False",
+            "State": "Disabled"
+          },
+          "w": 120,
+          "h": 44
+        },
+        {
+          "id": "212:3294",
+          "props": {
+            "Selected": "True",
+            "State": "Default"
+          },
+          "w": 120,
+          "h": 44
+        },
+        {
+          "id": "212:3299",
+          "props": {
+            "Selected": "True",
+            "State": "Hover"
+          },
+          "w": 120,
+          "h": 44
+        },
+        {
+          "id": "212:3304",
+          "props": {
+            "Selected": "True",
+            "State": "Pressed"
+          },
+          "w": 120,
+          "h": 44
+        },
+        {
+          "id": "212:3309",
+          "props": {
+            "Selected": "True",
+            "State": "Focus"
+          },
+          "w": 120,
+          "h": 44
+        },
+        {
+          "id": "212:3314",
+          "props": {
+            "Selected": "True",
+            "State": "Disabled"
+          },
+          "w": 120,
+          "h": 44
+        }
+      ]
+    },
+    {
+      "id": "212:3440",
+      "name": "SmartBasket / ЛР3 / Quantity stepper",
+      "props": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Pressed",
+            "Focus",
+            "Disabled",
+            "Error",
+            "Loading",
+            "Empty"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3320",
+          "props": {
+            "State": "Default"
+          },
+          "w": 350,
+          "h": 80
+        },
+        {
+          "id": "212:3335",
+          "props": {
+            "State": "Hover"
+          },
+          "w": 350,
+          "h": 80
+        },
+        {
+          "id": "212:3350",
+          "props": {
+            "State": "Pressed"
+          },
+          "w": 350,
+          "h": 80
+        },
+        {
+          "id": "212:3365",
+          "props": {
+            "State": "Focus"
+          },
+          "w": 350,
+          "h": 80
+        },
+        {
+          "id": "212:3380",
+          "props": {
+            "State": "Disabled"
+          },
+          "w": 350,
+          "h": 80
+        },
+        {
+          "id": "212:3395",
+          "props": {
+            "State": "Error"
+          },
+          "w": 350,
+          "h": 108
+        },
+        {
+          "id": "212:3411",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 350,
+          "h": 80
+        },
+        {
+          "id": "212:3425",
+          "props": {
+            "State": "Empty"
+          },
+          "w": 350,
+          "h": 80
+        }
+      ]
+    },
+    {
+      "id": "212:3507",
+      "name": "SmartBasket / ЛР3 / Search",
+      "props": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Focus",
+            "Loading",
+            "Error",
+            "Empty"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3457",
+          "props": {
+            "State": "Default"
+          },
+          "w": 350,
+          "h": 88
+        },
+        {
+          "id": "212:3465",
+          "props": {
+            "State": "Focus"
+          },
+          "w": 350,
+          "h": 88
+        },
+        {
+          "id": "212:3473",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 350,
+          "h": 160
+        },
+        {
+          "id": "212:3485",
+          "props": {
+            "State": "Error"
+          },
+          "w": 350,
+          "h": 184
+        },
+        {
+          "id": "212:3496",
+          "props": {
+            "State": "Empty"
+          },
+          "w": 350,
+          "h": 184
+        }
+      ]
+    },
+    {
+      "id": "212:3023",
+      "name": "SmartBasket / ЛР3 / Button/S",
+      "props": {
+        "Label#212:0": {
+          "type": "TEXT",
+          "defaultValue": "Зберегти"
+        },
+        "Type": {
+          "type": "VARIANT",
+          "defaultValue": "Primary",
+          "variantOptions": [
+            "Primary",
+            "Secondary",
+            "Text"
+          ]
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Pressed",
+            "Focus",
+            "Disabled",
+            "Loading"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:2978",
+          "props": {
+            "Type": "Primary",
+            "State": "Default"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:2980",
+          "props": {
+            "Type": "Primary",
+            "State": "Hover"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:2982",
+          "props": {
+            "Type": "Primary",
+            "State": "Pressed"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:2984",
+          "props": {
+            "Type": "Primary",
+            "State": "Focus"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:2986",
+          "props": {
+            "Type": "Primary",
+            "State": "Disabled"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:2988",
+          "props": {
+            "Type": "Primary",
+            "State": "Loading"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:2993",
+          "props": {
+            "Type": "Secondary",
+            "State": "Default"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:2995",
+          "props": {
+            "Type": "Secondary",
+            "State": "Hover"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:2997",
+          "props": {
+            "Type": "Secondary",
+            "State": "Pressed"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:2999",
+          "props": {
+            "Type": "Secondary",
+            "State": "Focus"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:3001",
+          "props": {
+            "Type": "Secondary",
+            "State": "Disabled"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:3003",
+          "props": {
+            "Type": "Secondary",
+            "State": "Loading"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:3008",
+          "props": {
+            "Type": "Text",
+            "State": "Default"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:3010",
+          "props": {
+            "Type": "Text",
+            "State": "Hover"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:3012",
+          "props": {
+            "Type": "Text",
+            "State": "Pressed"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:3014",
+          "props": {
+            "Type": "Text",
+            "State": "Focus"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:3016",
+          "props": {
+            "Type": "Text",
+            "State": "Disabled"
+          },
+          "w": 192,
+          "h": 44
+        },
+        {
+          "id": "212:3018",
+          "props": {
+            "Type": "Text",
+            "State": "Loading"
+          },
+          "w": 192,
+          "h": 44
+        }
+      ]
+    },
+    {
+      "id": "212:3069",
+      "name": "SmartBasket / ЛР3 / Button/M",
+      "props": {
+        "Label#212:19": {
+          "type": "TEXT",
+          "defaultValue": "Зберегти"
+        },
+        "Type": {
+          "type": "VARIANT",
+          "defaultValue": "Primary",
+          "variantOptions": [
+            "Primary",
+            "Secondary",
+            "Text"
+          ]
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Pressed",
+            "Focus",
+            "Disabled",
+            "Loading"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3024",
+          "props": {
+            "Type": "Primary",
+            "State": "Default"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3026",
+          "props": {
+            "Type": "Primary",
+            "State": "Hover"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3028",
+          "props": {
+            "Type": "Primary",
+            "State": "Pressed"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3030",
+          "props": {
+            "Type": "Primary",
+            "State": "Focus"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3032",
+          "props": {
+            "Type": "Primary",
+            "State": "Disabled"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3034",
+          "props": {
+            "Type": "Primary",
+            "State": "Loading"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3039",
+          "props": {
+            "Type": "Secondary",
+            "State": "Default"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3041",
+          "props": {
+            "Type": "Secondary",
+            "State": "Hover"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3043",
+          "props": {
+            "Type": "Secondary",
+            "State": "Pressed"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3045",
+          "props": {
+            "Type": "Secondary",
+            "State": "Focus"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3047",
+          "props": {
+            "Type": "Secondary",
+            "State": "Disabled"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3049",
+          "props": {
+            "Type": "Secondary",
+            "State": "Loading"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3054",
+          "props": {
+            "Type": "Text",
+            "State": "Default"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3056",
+          "props": {
+            "Type": "Text",
+            "State": "Hover"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3058",
+          "props": {
+            "Type": "Text",
+            "State": "Pressed"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3060",
+          "props": {
+            "Type": "Text",
+            "State": "Focus"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3062",
+          "props": {
+            "Type": "Text",
+            "State": "Disabled"
+          },
+          "w": 192,
+          "h": 48
+        },
+        {
+          "id": "212:3064",
+          "props": {
+            "Type": "Text",
+            "State": "Loading"
+          },
+          "w": 192,
+          "h": 48
+        }
+      ]
+    },
+    {
+      "id": "212:3099",
+      "name": "SmartBasket / ЛР3 / Icon button",
+      "props": {
+        "Icon#212:38": {
+          "type": "INSTANCE_SWAP",
+          "defaultValue": "212:2892",
+          "preferredValues": []
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Pressed",
+            "Focus",
+            "Disabled",
+            "Loading"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "212:3070",
+          "props": {
+            "State": "Default"
+          },
+          "w": 44,
+          "h": 44
+        },
+        {
+          "id": "212:3075",
+          "props": {
+            "State": "Hover"
+          },
+          "w": 44,
+          "h": 44
+        },
+        {
+          "id": "212:3080",
+          "props": {
+            "State": "Pressed"
+          },
+          "w": 44,
+          "h": 44
+        },
+        {
+          "id": "212:3085",
+          "props": {
+            "State": "Focus"
+          },
+          "w": 44,
+          "h": 44
+        },
+        {
+          "id": "212:3090",
+          "props": {
+            "State": "Disabled"
+          },
+          "w": 44,
+          "h": 44
+        },
+        {
+          "id": "212:3095",
+          "props": {
+            "State": "Loading"
+          },
+          "w": 44,
+          "h": 44
+        }
+      ]
+    }
+  ],
+  "styles": [
+    {
+      "id": "S:47e14716fcf050561ac9e11d720a68330f44814e,",
+      "name": "Архів / Імпорт / lmv-lab-3.vercel.app/Inter/Regular",
+      "font": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "size": 12
+    },
+    {
+      "id": "S:2b007402f4c370845ba733fd4938f3e57fdf7b35,",
+      "name": "Архів / Імпорт / lmv-lab-3.vercel.app/Inter/Regular",
+      "font": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "size": 14
+    },
+    {
+      "id": "S:2c7f11ac2ec7170f70c3b63a7c60c90264c6ad5a,",
+      "name": "Архів / Імпорт / lmv-lab-3.vercel.app/Inter/Regular",
+      "font": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "size": 16
+    },
+    {
+      "id": "S:8c3da91a3a2b550a3dd45f457b31859d9659261c,",
+      "name": "Архів / Імпорт / lmv-lab-3.vercel.app/Inter/Regular",
+      "font": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "size": 16
+    },
+    {
+      "id": "S:e16d3d71f7d402afc4f6004c3b39e0e6b37001f4,",
+      "name": "Архів / Імпорт / lmv-lab-3.vercel.app/Inter/Semi Bold",
+      "font": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "size": 12
+    },
+    {
+      "id": "S:044bec8de970d43602ebe93030543587ecabc2df,",
+      "name": "Архів / Імпорт / lmv-lab-3.vercel.app/Inter/Semi Bold",
+      "font": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "size": 14
+    },
+    {
+      "id": "S:b7cdcd2dbb0bf09d15d1c4e87371cda32256552f,",
+      "name": "Архів / Імпорт / lmv-lab-3.vercel.app/Inter/Semi Bold",
+      "font": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "size": 16
+    },
+    {
+      "id": "S:787c9a78c5ce9e348bd79a88347760b14359098e,",
+      "name": "Архів / Імпорт / lmv-lab-3.vercel.app/Inter/Semi Bold",
+      "font": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "size": 20
+    },
+    {
+      "id": "S:bf3f90f40f5e7879de7e9328b547712d7946aebe,",
+      "name": "Архів / Імпорт / lmv-lab-3.vercel.app/Inter/Semi Bold",
+      "font": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "size": 24
+    },
+    {
+      "id": "S:d45c2da09b89418ff7a2d2bcfcb8e83aebd147c8,",
+      "name": "Архів / Імпорт / lmv-lab-3.vercel.app/Semantic/Heading 1",
+      "font": {
+        "family": "Inter",
+        "style": "Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 700
+        }
+      },
+      "size": 32
+    },
+    {
+      "id": "S:5b38ebecdbacec60cef316914b50f543109280a4,",
+      "name": "Архів / Імпорт / lmv-lab-3.vercel.app/Semantic/Heading 2",
+      "font": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "size": 20
+    },
+    {
+      "id": "S:52622f7a6e0f926f5b824ad8354c0f95d182e0b1,",
+      "name": "Архів / Inter / 14 / Bold",
+      "font": {
+        "family": "Inter",
+        "style": "Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 700
+        }
+      },
+      "size": 14
+    },
+    {
+      "id": "S:29a1ec08d6284a25871abba8577407931b23da07,",
+      "name": "Архів / Inter / 16 / Bold",
+      "font": {
+        "family": "Inter",
+        "style": "Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 700
+        }
+      },
+      "size": 16
+    },
+    {
+      "id": "S:19553efca67060ce595365474f7480a7fdb66c3d,",
+      "name": "Архів / Inter / 16 / Regular",
+      "font": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "size": 16
+    },
+    {
+      "id": "S:477fb66a3ece7ea2ec39cb4bf768e02cb72f5947,",
+      "name": "Архів / Inter / 20 / Bold",
+      "font": {
+        "family": "Inter",
+        "style": "Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 700
+        }
+      },
+      "size": 20
+    },
+    {
+      "id": "S:2c580eb6e21826db8055b1a6db9fa550125a905b,",
+      "name": "Архів / Inter / 24 / Bold",
+      "font": {
+        "family": "Inter",
+        "style": "Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 700
+        }
+      },
+      "size": 24
+    },
+    {
+      "id": "S:395a9e772273500f1b3afe9da3d6c5d92eaaa306,",
+      "name": "Архів / Inter / 28 / Bold",
+      "font": {
+        "family": "Inter",
+        "style": "Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 700
+        }
+      },
+      "size": 28
+    },
+    {
+      "id": "S:79d668e4a05cd717977457714acc848ee1f88eaa,",
+      "name": "Архів / Inter / 18 / Semi Bold",
+      "font": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "size": 18
+    },
+    {
+      "id": "S:921bb013979c805014cd02b0c3504bc14fc8db39,",
+      "name": "SmartBasket / ЛР3 / Typography/H1",
+      "font": {
+        "family": "Inter",
+        "style": "Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 700
+        }
+      },
+      "size": 32
+    },
+    {
+      "id": "S:f488fe8103704f50841c19009b79632df767d705,",
+      "name": "SmartBasket / ЛР3 / Typography/H2",
+      "font": {
+        "family": "Inter",
+        "style": "Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 700
+        }
+      },
+      "size": 28
+    },
+    {
+      "id": "S:01e83219d92b0a31bc8eaa7947aa4825d536a343,",
+      "name": "SmartBasket / ЛР3 / Typography/H3",
+      "font": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "size": 24
+    },
+    {
+      "id": "S:f390429ed2a0533133d132f0613116a8a3153b38,",
+      "name": "SmartBasket / ЛР3 / Typography/H4",
+      "font": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "size": 20
+    },
+    {
+      "id": "S:4febb127107beef7296f46dff45e6d12d5a16fad,",
+      "name": "SmartBasket / ЛР3 / Typography/H5",
+      "font": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "size": 18
+    },
+    {
+      "id": "S:c0b1f4d11e7dee04554275b39120d0a4488d9735,",
+      "name": "SmartBasket / ЛР3 / Typography/H6",
+      "font": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "size": 16
+    },
+    {
+      "id": "S:1fb03181db913676201926ba443db66fc3093315,",
+      "name": "SmartBasket / ЛР3 / Typography/Body",
+      "font": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "size": 16
+    },
+    {
+      "id": "S:951b9932115cf6ca20b090f5d16a73b3d0005a9c,",
+      "name": "SmartBasket / ЛР3 / Typography/Body S",
+      "font": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "size": 14
+    },
+    {
+      "id": "S:8a7da21707177c350050b4c78a11ff13de8de005,",
+      "name": "SmartBasket / ЛР3 / Typography/Caption",
+      "font": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "size": 12
+    },
+    {
+      "id": "S:32b7457ef7a9aea220e9b10341d829b5982036b5,",
+      "name": "SmartBasket / ЛР3 / Typography/Button",
+      "font": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "size": 16
+    }
+  ],
+  "variables": [
+    {
+      "id": "VariableID:92:225",
+      "name": "primary-700",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:92:226",
+      "name": "primary-100",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:92:227",
+      "name": "secondary-700",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:92:228",
+      "name": "neutral-900",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:92:229",
+      "name": "neutral-600",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:92:230",
+      "name": "neutral-500",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:92:231",
+      "name": "neutral-300",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:92:232",
+      "name": "neutral-50",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:92:233",
+      "name": "white",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:92:234",
+      "name": "success",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:92:235",
+      "name": "error",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:92:236",
+      "name": "warning",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:92:237",
+      "name": "info",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:92:238",
+      "name": "spacing/0",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:239",
+      "name": "spacing/4",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:240",
+      "name": "spacing/8",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:241",
+      "name": "spacing/12",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:242",
+      "name": "spacing/16",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:243",
+      "name": "spacing/20",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:244",
+      "name": "spacing/24",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:245",
+      "name": "spacing/32",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:246",
+      "name": "spacing/40",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:247",
+      "name": "spacing/48",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:248",
+      "name": "spacing/56",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:249",
+      "name": "radius/0",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:250",
+      "name": "radius/8",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:251",
+      "name": "radius/10",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:252",
+      "name": "radius/12",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:253",
+      "name": "radius/14",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:254",
+      "name": "radius/16",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:255",
+      "name": "radius/9999",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:256",
+      "name": "font/family",
+      "type": "STRING"
+    },
+    {
+      "id": "VariableID:92:257",
+      "name": "font-size/12",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:258",
+      "name": "font-size/14",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:259",
+      "name": "font-size/16",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:260",
+      "name": "font-size/18",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:261",
+      "name": "font-size/20",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:262",
+      "name": "font-size/24",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:263",
+      "name": "font-size/28",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:264",
+      "name": "font-size/32",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:265",
+      "name": "line-height/16",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:266",
+      "name": "line-height/20",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:267",
+      "name": "line-height/24",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:268",
+      "name": "line-height/28",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:269",
+      "name": "line-height/32",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:270",
+      "name": "line-height/36",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:271",
+      "name": "line-height/40",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:272",
+      "name": "control-height/S",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:273",
+      "name": "control-height/M",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:92:274",
+      "name": "control-height/L",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1754",
+      "name": "color/blue-700",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:1755",
+      "name": "color/blue-800",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:1756",
+      "name": "color/slate-50",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:1757",
+      "name": "color/slate-300",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:1758",
+      "name": "color/slate-800",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:1759",
+      "name": "color/slate-900",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:1760",
+      "name": "color/white",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:1761",
+      "name": "spacing",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1762",
+      "name": "font/weight-semibold",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1763",
+      "name": "font/weight-bold",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1764",
+      "name": "radius/xl",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1765",
+      "name": "radius/2xl",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1766",
+      "name": "default/transition-duration",
+      "type": "TIMING"
+    },
+    {
+      "id": "VariableID:198:1767",
+      "name": "default/transition-timing-function",
+      "type": "EASING"
+    },
+    {
+      "id": "VariableID:198:1768",
+      "name": "tw/font-weight",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1775",
+      "name": "stroke weight/2",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1776",
+      "name": "opacity/100",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1777",
+      "name": "color/azure/11",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:1793",
+      "name": "color/azure/48",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:1827",
+      "name": "color/azure/35",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:1860",
+      "name": "item spacing/8",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1861",
+      "name": "corner radius/10",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1862",
+      "name": "width/44",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1863",
+      "name": "color/azure/48 95%",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:1866",
+      "name": "font family/Font 1",
+      "type": "STRING"
+    },
+    {
+      "id": "VariableID:198:1867",
+      "name": "line height/24",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1878",
+      "name": "color/grey/93",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:1890",
+      "name": "font size/20",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1891",
+      "name": "line height/28",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1905",
+      "name": "height/64",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1913",
+      "name": "width/76_41",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1915",
+      "name": "font weight/400",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:1932",
+      "name": "width/76_39",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2024",
+      "name": "corner radius/48",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2025",
+      "name": "width/430",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2026",
+      "name": "height/320",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2030",
+      "name": "item spacing/87",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2033",
+      "name": "font size/14",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2036",
+      "name": "corner radius/33554400",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2052",
+      "name": "item spacing/m",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2059",
+      "name": "line height/40",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2065",
+      "name": "stroke weight/1",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2066",
+      "name": "color/azure/84",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:2112",
+      "name": "height/80",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2160",
+      "name": "tw/divide-y-reverse",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2208",
+      "name": "color/azure/47",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:2409",
+      "name": "width/73_19",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2425",
+      "name": "width/73_2",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2545",
+      "name": "stroke weight/8",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2547",
+      "name": "item spacing/79",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2550",
+      "name": "line height/20",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2567",
+      "name": "item spacing/s+",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2571",
+      "name": "font size/32",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2637",
+      "name": "item spacing/130_83",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2704",
+      "name": "item spacing/132_09",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2810",
+      "name": "stroke weight/2",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2811",
+      "name": "opacity/100",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2812",
+      "name": "color/azure/11",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:2824",
+      "name": "color/white/solid",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:2833",
+      "name": "color/azure/48",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:2862",
+      "name": "color/azure/35",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:2915",
+      "name": "color/azure/47",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:2940",
+      "name": "corner radius/10",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2941",
+      "name": "width/44",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2942",
+      "name": "color/azure/48 95%",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:2946",
+      "name": "font family/Font 1",
+      "type": "STRING"
+    },
+    {
+      "id": "VariableID:198:2947",
+      "name": "font size/16",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2948",
+      "name": "font weight/600",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2949",
+      "name": "line height/24",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2955",
+      "name": "stroke weight/1",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:2956",
+      "name": "color/grey/93",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:2983",
+      "name": "item spacing/xs",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3058",
+      "name": "color/azure/84",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:3179",
+      "name": "font size/20",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3180",
+      "name": "line height/28",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3193",
+      "name": "item spacing/xxs",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3194",
+      "name": "height/64",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3199",
+      "name": "width/76_39",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3201",
+      "name": "font size/12",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3202",
+      "name": "font weight/400",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3217",
+      "name": "width/76_41",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3373",
+      "name": "corner radius/48",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3374",
+      "name": "width/430",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3375",
+      "name": "height/884",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3376",
+      "name": "color/grey/98",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:3377",
+      "name": "color/azure/18",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:3379",
+      "name": "item spacing/87",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3382",
+      "name": "font size/14",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3384",
+      "name": "corner radius/33554400",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3403",
+      "name": "font size/32",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3404",
+      "name": "font weight/700",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3405",
+      "name": "line height/40",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3511",
+      "name": "color/azure/84 2",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:198:3534",
+      "name": "height/80",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3660",
+      "name": "item spacing/154_78",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:198:3727",
+      "name": "item spacing/156_05",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:200:3328",
+      "name": "color/red/42",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:200:3336",
+      "name": "color/cyan/26",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:200:3583",
+      "name": "font size/24",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:200:3584",
+      "name": "line height/32",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:200:3597",
+      "name": "item spacing/5_6",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:200:4352",
+      "name": "height/48",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:200:4354",
+      "name": "corner radius/2_5",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:205:2948",
+      "name": "item spacing/xl",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:205:2950",
+      "name": "item spacing/m",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:205:2951",
+      "name": "corner radius/16",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:205:2955",
+      "name": "line height/20",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:205:2961",
+      "name": "item spacing/s+",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:205:3114",
+      "name": "font size/28",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:205:3115",
+      "name": "line height/36",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:205:3144",
+      "name": "font size/18",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:205:3215",
+      "name": "color/cyan/26",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:205:3258",
+      "name": "color/spring green/29",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:205:3266",
+      "name": "color/red/42",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:205:3273",
+      "name": "color/orange/37",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:205:3281",
+      "name": "color/azure/32",
+      "type": "COLOR"
+    },
+    {
+      "id": "VariableID:205:3670",
+      "name": "height/48",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:205:3699",
+      "name": "item spacing/s",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:205:3710",
+      "name": "font size/24",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:205:3711",
+      "name": "line height/32",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:205:3716",
+      "name": "item spacing/-0_5",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:212:2868",
+      "name": "control/44",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:212:2869",
+      "name": "control/48",
+      "type": "FLOAT"
+    },
+    {
+      "id": "VariableID:212:2870",
+      "name": "control/52",
+      "type": "FLOAT"
+    }
+  ]
+}

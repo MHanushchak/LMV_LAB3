@@ -1,17 +1,17 @@
 # SmartBasket — матеріал для розділу 3 звіту ЛР3
 
-Дата: 15.11.2026. Документацію винесено з Figma; у файлі залишено редаговану бібліотеку, візуальні патерни та екрани.
+Актуалізовано 27.11.2026 за поточним інтерфейсом Figma. Цей текст доповнює описи компонентів і аркуші документації у макеті. Історичні перевірки 15.11 відокремлено нижче.
 
 Figma: https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-4644
 
 ## 3.1. Атомарні елементи
 
-Основою є наявна колекція **SmartBasket · Foundations**: 53 змінні для кольорів, відступів, радіусів і розмірів контролів. Типографіка використовує десять спільних стилів Inter з підтримкою кирилиці. Нових незалежних палітр для екранів не створювали.
+Основою є наявна колекція **SmartBasket · Foundations**: змінні для кольорів, відступів, радіусів і розмірів контролів (повний підрахунок Variables у цій сесії не повторювався). Типографіка використовує десять спільних стилів Inter з підтримкою кирилиці. Нових незалежних палітр для екранів не створювали.
 
 - Кнопки S — 44 px, M — 48 px; типи Primary, Secondary та Text.
 - Input із постійним label, значенням і helper/error text; Inline quantity для редагування кількості.
 - Checkbox та Switch: обраний/необраний варіант і стани взаємодії.
-- 26 редагованих векторних іконок Lucide, сітка 24×24 px, stroke 2; Icon button має область 44×44 px.
+- 25 окремих компонентів Icon/* в активному розділі іконок за інвентаризацією 27.11; іконки Lucide, сітка 24×24 px, stroke 2; Icon button має область 44×44 px.
 - Badge передає статус через іконку, текст і колір; Tag використовується для вибору фільтра.
 - Text — типографічний атом для повторного використання текстових стилів.
 
@@ -23,47 +23,51 @@ Figma: https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-
 
 Product row показує назву, кількість, ціну, підсумок та іконкову дію. Store card відокремлює повну пропозицію від неповної. Basket row містить одиницю виміру, поле кількості та суму. Settings panel має варіанти для мови, міста й магазинів.
 
-### Інвентар бібліотеки
+### Інвентар бібліотеки — перевірено 27.11.2026
+
+Кількість variants пораховано через вибір безпосередніх дочірніх компонентів кожного набору в поточному редакторі. Осі прочитано у Properties. Архіви не враховано.
 
 | Набір | Variants | Осі та значення |
 |---|---:|---|
-| Text | 10 | Style: H1, H2, H3, H4, H5, H6, Body, Body S, Caption, Button |
-| Inline quantity | 8 | State: Default, Hover, Pressed, Focus, Disabled, Error, Loading, Empty |
-| Product image | 3 | State: Default, Loading, Error |
-| Page intro | 1 | State: Default |
-| Summary | 3 | Tone: Default, Success, Error |
-| Catalog card | 5 | State: Default, Selected, Disabled, Loading, Error |
-| Basket row | 5 | State: Default, Focus, Error, Loading, Empty |
-| Menu item | 5 | State: Default, Hover, Pressed, Focus, Disabled |
-| Menu | 4 | State: Default, Loading, Error, Empty |
-| Empty state | 3 | State: Empty, Error, Loading |
-| Status bar | 1 | Mode: Default |
-| Settings panel | 3 | Section: Language, City, Stores |
-| Set form | 4 | State: Default, Loading, Error, Empty |
-| Product form | 4 | State: Default, Loading, Error, Empty |
-| Modal | 4 | State: Default, Loading, Error, Empty |
-| Review basket | 4 | State: Complete, Incomplete, Loading, Error |
-| Header | 5 | Mode: List, Detail, Search, Cart, Settings |
-| Nav item | 10 | Selected: False, True; State: Default, Hover, Pressed, Focus, Disabled |
-| Bottom navigation | 5 | Active: Home, Sets, Compare, Cart, Settings |
-| Product row | 4 | State: Default, Loading, Error, Empty |
-| Set card | 5 | State: Default, Loading, Error, Empty, MenuOpen |
-| Store card | 4 | State: Complete, Incomplete, Loading, Error |
-| List | 4 | State: Default, Loading, Error, Empty |
-| Badge | 5 | Tone: Success, Error, Warning, Info, Best |
-| Alert | 4 | Tone: Success, Error, Warning, Info |
-| Snackbar | 2 | State: Default, Error |
-| Input | 8 | State: Default, Hover, Pressed, Focus, Disabled, Error, Loading, Empty |
-| Checkbox | 10 | Selected: False, True; State: Default, Hover, Pressed, Focus, Disabled |
-| Switch | 10 | Selected: False, True; State: Default, Hover, Pressed, Focus, Disabled |
-| Tag | 10 | Selected: False, True; State: Default, Hover, Pressed, Focus, Disabled |
-| Quantity stepper | 8 | State: Default, Hover, Pressed, Focus, Disabled, Error, Loading, Empty |
-| Search | 5 | State: Default, Focus, Loading, Error, Empty |
-| Button/S | 18 | Type: Primary, Secondary, Text; State: Default, Hover, Pressed, Focus, Disabled, Loading |
-| Button/M | 18 | Type: Primary, Secondary, Text; State: Default, Hover, Pressed, Focus, Disabled, Loading |
+| Popup notification | 4 | Tone: Success, Error, Loading, Info |
+| Set action | 18 | Action: Rename, Copy, Delete; State: Default, Hover, Pressed, Focus, Disabled, Loading |
 | Icon button | 6 | State: Default, Hover, Pressed, Focus, Disabled, Loading |
+| Button/M | 18 | Type: Primary, Secondary, Text; State: Default, Hover, Pressed, Focus, Disabled, Loading |
+| Button/S | 18 | Type: Primary, Secondary, Text; State: Default, Hover, Pressed, Focus, Disabled, Loading |
+| Search | 8 | State: Default, Focus, Loading, Error, Empty, Hover, Pressed, Disabled |
+| Quantity stepper | 8 | State: Default, Hover, Pressed, Focus, Disabled, Error, Loading, Empty |
+| Tag | 10 | Selected: False, True; State: Default, Hover, Pressed, Focus, Disabled |
+| Switch | 10 | Selected: False, True; State: Default, Hover, Pressed, Focus, Disabled |
+| Checkbox | 10 | Selected: False, True; State: Default, Hover, Pressed, Focus, Disabled |
+| Input | 8 | State: Default, Hover, Pressed, Focus, Disabled, Error, Loading, Empty |
+| Snackbar | 2 | State: Default, Error |
+| Alert | 4 | Tone: Success, Error, Warning, Info |
+| Badge | 5 | Tone: Success, Error, Warning, Info, Best |
+| List | 4 | State: Default, Loading, Error, Empty |
+| Store card | 4 | State: Complete, Incomplete, Loading, Error |
+| Set card | 5 | State: Default, Loading, Error, Empty, MenuOpen |
+| Product row | 4 | State: Default, Loading, Error, Empty |
+| Bottom navigation | 5 | Active: Home, Sets, Compare, Cart, Settings |
+| Nav item | 10 | Selected: False, True; State: Default, Hover, Pressed, Focus, Disabled |
+| Header | 5 | Mode: List, Detail, Search, Cart, Settings |
+| Review basket | 4 | State: Complete, Incomplete, Loading, Error |
+| Modal | 4 | State: Default, Loading, Error, Empty |
+| Product form | 4 | State: Default, Loading, Error, Empty |
+| Set form | 4 | State: Default, Loading, Error, Empty |
+| Settings panel | 3 | Section: Language, City, Stores |
+| Status bar | 1 | Mode: Default |
+| Empty state | 3 | State: Empty, Error, Loading |
+| Menu | 4 | State: Default, Loading, Error, Empty |
+| Menu item | 5 | State: Default, Hover, Pressed, Focus, Disabled |
+| Basket row | 6 | State: Default, Focus, Error, Loading, Empty, Disabled |
+| Catalog card | 8 | State: Default, Selected, Disabled, Loading, Error, Hover, Pressed, Focus |
+| Summary | 4 | Tone: Default, Success, Error, Compact |
+| Page intro | 1 | State: Default |
+| Product image | 3 | State: Default, Loading, Error |
+| Inline quantity | 8 | State: Default, Hover, Pressed, Focus, Disabled, Error, Loading, Empty |
+| Text | 10 | Style: H1, H2, H3, H4, H5, H6, Body, Body S, Caption, Button |
 
-**Разом: 35 component sets, 208 variants і 26 окремих компонентів іконок.**
+**Обліковий підсумок після доопрацювання: 37 component sets і 238 variants.** Це попередній інвентар 37 / 237 плюс один перевірений новий Basket row / Disabled; повний перерахунок усіх наборів під час останнього проходу не повторювали. У попередньому аудиті розділу 07 окремо нараховано 25 компонентів іконок. Старі числа 35 / 208 та 26 іконок стосуються попереднього етапу.
 
 ## 3.3. Стани
 
@@ -73,12 +77,25 @@ Product row показує назву, кількість, ціну, підсу�
 | Hover | Зміна фону/межі; primary-кнопка темнішає за допомогою шарів на існуючих токенах | Button, Input, Tag, Menu item |
 | Pressed | Сильніший акцент фону або обводки | Button, Icon button, Inline quantity |
 | Focus | Помітна синя обводка | Input, Button, Checkbox, Switch |
-| Disabled | Сірий фон/текст і недоступна дія | Button, Input, Checkbox, Switch |
+| Disabled | Сірий фон/текст і недоступна дія | Button, Input, Checkbox, Switch, Basket row |
 | Error | Червона обводка та повідомлення; наприклад, кількість 0 | Input, Quantity stepper, Product form, Basket row |
 | Loading | Спінер і повідомлення очікування | Button, Search, List, форми, діалог |
 | Empty | Пояснення відсутності даних і наступний крок | List, Search, Set card, Empty state |
 
 Стани оформлено як native variants. Для неінтерактивних елементів (Text, Badge, інформаційний підсумок) не створювали штучних hover/error-станів без змісту. Контейнери мають потрібні стани даних, а вкладені кнопки та поля — власні стани взаємодії. Focus у Figma є візуальним варіантом; реальне клавіатурне керування, введення даних і обертання спінера забезпечує застосунок.
+
+### Доповнення пункту 3.3 від 27.11.2026
+
+| Набір | Додані native variants | Помітна відмінність |
+|---|---|---|
+| Search | Hover, Pressed, Disabled | Hover: primary-100; Pressed: primary-100 та primary-700 2 px; Disabled: neutral-300 |
+| Catalog card | Hover, Pressed, Focus | Hover: primary-100; Pressed: primary-100 та primary-700 2 px; Focus: white та primary-700 2 px |
+
+Створено [8 підписаних instances Search](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=257-5223) і [3 підписані instances Catalog card](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=257-5427). Це приклади пошуку «Рис», очікування, відсутності результатів, повторної спроби та вибору товару. Обидва стенди використовують вертикальний Auto Layout, фон neutral-50, padding 32 і gap 24. Label overrides не відривають instances від компонентів.
+
+Search тепер має всі вісім станів. Catalog card має сім доречних станів і Selected; Empty показують Search/List, коли карток немає. Для Button, Set action, Checkbox, Switch, Tag, Nav item та Menu item наявні власні стани взаємодії. Error/Empty для дій без введення чи набору даних не додавали. Basket row, Header, Store card та форми використовують стани вкладених контролів; їх не дублювали механічно на всіх контейнерах. Це правило застосовності, а не заява, що кожен із 37 наборів має всі вісім значень State.
+
+Оновлено описи двох компонентів у Figma: стани, контекст, do/don’t, довгий текст, помилка та недоступна дія. Кольори нових варіантів прив’язані до наявних Variables; типографіку, відступи, радіуси та дочірні instances успадковано від оригіналів. Існуючі компоненти та визначення переходів не замінювали.
 
 ## 3.4. UI-патерни
 
@@ -121,16 +138,18 @@ Product row показує назву, кількість, ціну, підсу�
 ## 3.6. Ключові екрани з компонентів
 
 | Екран | Основні компоненти бібліотеки |
-|---|---|---|
-| [01 · Головна](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-4906) | Status bar, Header, Page intro, Summary, Button/M, Text, Bottom navigation |
-| [02 · Мої набори](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-4975) | Status bar, Header, Page intro, Button/M, Set card ×2, Bottom navigation |
-| [03 · Деталі набору](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-5084) | Status bar, Header, Page intro, Product row ×3, Button/M, Bottom navigation |
-| [04 · Додати продукт](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-5211) | Status bar, Header, Page intro, Search, Tag ×4, Catalog card, Quantity stepper, Button/M, Bottom navigation |
-| [05 · Порівняння магазинів](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-5330) | Status bar, Header, Page intro, Text, Store card ×2, Badge, Bottom navigation |
-| [06 · Кошик](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-5423) | Status bar, Header, Page intro, Basket row ×3, Inline quantity, Summary, Bottom navigation |
-| [07 · Налаштування](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-5544) | Status bar, Header, Settings panel ×3, Input, Checkbox, Button/S, Bottom navigation |
+|---|---|
+| [01 · Головна](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-4906) | Header, Page intro, Summary, Button/M, Bottom navigation |
+| [02 · Мої набори](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-4975) | Header, Page intro, Button/M, Set card, Bottom navigation |
+| [03 · Деталі набору](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-5084) | Header, Page intro, Product row, Summary, Button/M, Bottom navigation |
+| [04 · Додати продукт](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-5211) | Header, Search, Tag, Catalog card, Bottom navigation |
+| [05 · Порівняння магазинів](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-5330) | Header, Input, Summary, Store card, Badge, Bottom navigation |
+| [06 · Кошик](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-5423) | Header, Basket row, Product image, Inline quantity, Summary, Bottom navigation |
+| [07 · Налаштування](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-5544) | Header, Settings panel, Input, Checkbox, Button, Bottom navigation |
+| [04b · Кількість продукту](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=227-6130) | Header, Product form, Inline quantity, Summary, Button/M, Bottom navigation |
+| [02b · Новий набір](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=227-9266) | Header, Set form, Input, Button/M, Bottom navigation |
 
-Додатково показано три альтернативні екрани наборів: Empty, Error, Loading. Основні екрани — 430×936 px; шапка й навігація відокремлені від вертикально прокручуваного вмісту. На екрані додавання продукту активним лишається розділ «Набори», оскільки дія виконується всередині набору.
+**Усі дев’ять основних фреймів: 430×884 px**, підтверджено у поточних панелях розмірів 27.11.2026. 430×936 — попередня версія. Під екранами зберігаються підписи використаних компонентів. Кількість усіх вкладених instances на екранах у цій сесії не перераховували.
 
 ### Узгоджені демонстраційні суми
 
@@ -142,7 +161,37 @@ Product row показує назву, кількість, ціну, підсу�
 
 Ціни взято з демонстраційних даних готового застосунку, а не з актуальних прайсів магазинів.
 
-## Перевірка реалізації
+## Попередній прохід перевірки 27.11.2026
+
+- Перераховано 37 наборів / 237 variants; звірено осі станів усіх наборів і розміри дев’яти екранів.
+- Візуально перевірено нові variants, обидва стенди прикладів, форму нового набору, порівняння, кошик і діалоги. Після повторного відкриття макета стенди збереглися.
+- Усунено перекриття розділів: UI-патерни перенесено з y=2600 на y=3400, діалоги — з y=1300 на y=2400. Вузли та їхні зв’язки збережено.
+- У порівнянні Silpo має «Повний кошик», Varus — «Найвигідніше». У головному кошику та діалозі Varus молоко має поле 2 л, яйця — 10 шт; у неповному ATB яйця — 10 шт. Суми 238 і 143 грн збережено.
+- Агент вручну пройшов у Figma Preview: головна → порівняння → Varus → перегляд → підтвердження → «Кошик підтверджено»; набори → новий набір → скасування → повернення → створення → «Набір створено».
+- Проходження виконано перед фінальними текстовими overrides; визначення переходів не змінювали. Це перевірка агентом, а не користувацьке дослідження або перевірка викладачем.
+
+Докази та межі: `current-figma-audit.json`. Повний повторний аудит усіх Variables, шрифтів, пар контрасту, зображень і альтернативних екранів не заявляється. Код вебзастосунку не змінено; попередні 36/36 та ESLint не видаються за новий запуск.
+
+## Додатковий прохід 27.11.2026 — Basket row / Disabled
+
+Цей запис описує окреме продовження роботи, а не повторює результати попереднього проходу.
+
+- Прочитано AGENTS.md, AI guideline, дизайн-систему та всі 11 сторінок локальної методички через PDF-переглядач. API Figma недоступний; роботу виконано стандартним інтерфейсом редактора, без запуску Scripter.
+- У поточній панелі Search підтверджено всі 8 значень State; у Input — 8 native variants. Візуально перевірено існуючі стенди Search і Catalog card. Їх не створювали повторно й не зараховували як нові зміни цього проходу.
+- У наборі Basket row `215:4052` додано native variant **Disabled** `265:3948`: opacity 50%, вкладений instance Inline quantity `265:3956` має State=Disabled. Збережено його зв’язок з основним компонентом і наявні Variables кольорів, spacing та radius.
+- Опис Basket row у Figma доповнено станом Disabled, контекстом збереження, правилами do/don’t та поясненням застосування Hover/Pressed до вкладеного контролу. Стан демонструє вигляд; реальне блокування введення не перевірялося.
+- Створено [стенд 28](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=265-4017) `265:4017`, 414×246, x=5290, y=4990: бібліотечний instance `265:3984` зі State=Disabled, поясненням «Кошик зберігається» і «Редагування тимчасово недоступне». Фон — neutral-50, padding — spacing/32, gap — spacing/24, усі прив’язані до Variables. Стенд перевірено візуально; після повторного відкриття він зберігся.
+- Set action `227:9247` перекривав Button/M. Його перенесено з x=1100 на x=2600 при y=32 всередині секції кнопок. Візуально перевірено розділення Button/S, Button/M, Icon button та Set action; існуючі 18 variants Set action збережено.
+- Після додавання variant прибрано зайві порожні межі Basket row через Resize to fit. Змінилися лише межі набору: x=68, y=744, 1512×406 відносно секції; компоненти всередині не перескладали.
+- На сторінці 01 візуально підтверджено блок мудбордів, два style tiles і обґрунтування B; на сторінці 02 — сітку/spacing, типографіку, палітру й таблицю контрасту. Точний підрахунок референсів та повторний розрахунок усіх пар контрасту не виконувалися.
+
+**Межі:** дев’ять розмірів екранів, глобальну кількість наборів, усі bindings і всі переходи цього разу не перевіряли повторно. Після завершення змін повторно пройдено обидва сценарії Preview, описані нижче; введення й валідацію у вебпрототипі цього разу не перевіряли. Код застосунку й визначення прототипних переходів не змінювали; npm-тести та ESLint не запускали. Тимчасовий дублікат під час вставлення прикладу скасовано; у Basket row залишилося шість variants.
+
+**До завершення комплекту:** фінальний звіт із висновком 0,5–1 сторінка й посиланнями, презентація на 5–7 хвилин, фактичне відео до 1 хвилини та перевірка введення/валідації вебпрототипу командою. Два основні маршрути Figma Preview повторно пройдено агентом після змін. Результатів користувацького тестування, погодження викладачем і відсотків внеску не додавали. Внесок: Березюк Арсеній — розділи 1 і 2; Ганущак Михайло — логіка та дизайн інтерфейсу.
+
+## Історична перевірка реалізації — 15.11.2026
+
+Наведені далі 199 instances, 1932 вузли й результати стилів/геометрії є записом попереднього етапу; 27.11 їх повністю не повторювали.
 
 - На семи основних екранах перевірено 199 instances: усі посилаються на бібліотеку SmartBasket / ЛР3.
 - На цих екранах немає текстів чи векторів поза instances. Структурні Frame є контейнерами Auto Layout.
@@ -177,6 +226,30 @@ Product row показує назву, кількість, ціну, підсу�
 демонстраційні підписи з актуальних UI-екранів. Прикладні дані й обмеження
 інтеграції залишаються описаними в технічній документації.
 
-Після змін: 35 наборів, 208 variants, 199 вкладених instances на семи основних
+Історичний результат 15.11.2026: 35 наборів, 208 variants, 199 вкладених instances на семи основних
 екранах. Перевірка кольорів, відступів, стилів тексту та зв’язків instances — без
 помилок. Окремо збережено `set-actions-audit.json` та знімки вебзастосунку/Figma.
+
+
+### Повторне проходження Preview після завершення змін
+
+1. Головна → порівняння → «Переглянути кошик» Varus → «Підтвердити кошик» → кошик 238,00 грн і «Кошик підтверджено». На перегляді видимі молоко 2 л і яйця 10; сума збережена.
+2. Мої набори → Новий набір → Скасувати → список → Новий набір → Створити → «Набір створено» і картка нового набору.
+
+Обидва маршрути пройдено агентом у поточному inline Preview після редагування компонентів і компонування. Це проходження готової Figma-форми з наперед заданими даними; введення, збереження даних і валідацію вебзастосунку воно не перевіряє. На головному фреймі 215:4906 повторно підтверджено 430×884 та сітку на 4 колонки. Вісім інших розмірів не перевіряли повторно.
+
+
+## 27.11.2026 — окрема секція всіх станів (уточнення користувача)
+
+За запитом «створи окрему секцію з різними елементами всіх станів» у Figma фактично створено [29 · 3.3 Стани компонентів](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=273-4046), 2000×1500 px, x=19997 / y=93. Це окрема секція на сторінці 03, віддалена від наявних екранів.
+
+| Колонка | Native instances | Стани |
+|---|---:|---|
+| Search | 8 | Default, Hover, Pressed, Focus, Disabled, Error, Loading, Empty |
+| Input | 8 | Default, Hover, Pressed, Focus, Disabled, Error, Loading, Empty |
+| Quantity stepper | 8 | Default, Hover, Pressed, Focus, Disabled, Error, Loading, Empty |
+| Button/M | 6 | Default, Hover, Pressed, Focus, Disabled, Loading |
+
+Разом 30 instances із наявної бібліотеки. Error/Empty для кнопки не вигадували: ці стани показані іншими елементами секції. Додано видимі назви станів, заголовок і легенду всіх восьми станів. Loading кнопки показує спінер. Секція має фон white з Variables; заголовок — стиль H1, легенда та назви колонок — Body; їхній текст прив’язаний до neutral-900. Колонки — вертикальні Auto Layout frames. Копіювання наявного Search-стенда та Swap instance використано лише для створення окремих прикладів; попередні стенди залишені на місці.
+
+Перевірено панелі станів і візуальний вигляд; після перезавантаження макета секція збереглася. Це виконана зміна в Figma, не підготовлений скрипт. Кількість main components/variants не збільшувалась, попередній обліковий підсумок 37/238 збережено. Переходи прототипу й код застосунку цього разу не змінювали; тестів вебзастосунку не запускали.

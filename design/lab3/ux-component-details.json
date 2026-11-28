@@ -1,0 +1,919 @@
+[
+  {
+    "name": "SmartBasket / ЛР3 / Product image",
+    "tree": {
+      "id": "215:3939",
+      "name": "State=Default",
+      "type": "COMPONENT",
+      "w": 64,
+      "h": 64,
+      "layout": "HORIZONTAL",
+      "children": [
+        {
+          "id": "215:3940",
+          "name": "Icon",
+          "type": "INSTANCE",
+          "w": 24,
+          "h": 24,
+          "layout": "NONE",
+          "children": [
+            {
+              "id": "I215:3940;212:2939",
+              "name": "Frame",
+              "type": "FRAME",
+              "w": 24,
+              "h": 24,
+              "layout": "NONE",
+              "children": [
+                {
+                  "id": "I215:3940;212:2940",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "w": 18,
+                  "h": 19.995899200439453
+                },
+                {
+                  "id": "I215:3940;212:2941",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "w": 0,
+                  "h": 10
+                },
+                {
+                  "id": "I215:3940;212:2942",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "w": 17.419998168945312,
+                  "h": 5
+                },
+                {
+                  "id": "I215:3940;212:2943",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "w": 9,
+                  "h": 5.150000095367432
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "SmartBasket / ЛР3 / Summary",
+    "tree": {
+      "id": "215:4071",
+      "name": "Tone=Default",
+      "type": "COMPONENT",
+      "w": 350,
+      "h": 126,
+      "layout": "VERTICAL",
+      "children": [
+        {
+          "id": "215:4072",
+          "name": "Title",
+          "type": "TEXT",
+          "w": 316,
+          "h": 24,
+          "text": "Разом"
+        },
+        {
+          "id": "215:4073",
+          "name": "Amount",
+          "type": "TEXT",
+          "w": 316,
+          "h": 32,
+          "text": "238 грн"
+        },
+        {
+          "id": "215:4074",
+          "name": "Meta",
+          "type": "TEXT",
+          "w": 316,
+          "h": 20,
+          "text": "Усі 3 продукти є в наявності"
+        }
+      ]
+    }
+  },
+  {
+    "name": "SmartBasket / ЛР3 / Catalog card",
+    "tree": {
+      "id": "215:4084",
+      "name": "State=Default",
+      "type": "COMPONENT",
+      "w": 352,
+      "h": 98,
+      "layout": "HORIZONTAL",
+      "children": [
+        {
+          "id": "215:4085",
+          "name": "Product image",
+          "type": "INSTANCE",
+          "w": 64,
+          "h": 64,
+          "layout": "HORIZONTAL",
+          "children": [
+            {
+              "id": "I215:4085;215:3940",
+              "name": "Icon",
+              "type": "INSTANCE",
+              "w": 24,
+              "h": 24,
+              "layout": "NONE",
+              "children": [
+                {
+                  "id": "I215:4085;215:3940;212:2939",
+                  "name": "Frame",
+                  "type": "FRAME",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE",
+                  "children": [
+                    {
+                      "id": "I215:4085;215:3940;212:2940",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 18,
+                      "h": 19.995899200439453
+                    },
+                    {
+                      "id": "I215:4085;215:3940;212:2941",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 0,
+                      "h": 10
+                    },
+                    {
+                      "id": "I215:4085;215:3940;212:2942",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 17.419998168945312,
+                      "h": 5
+                    },
+                    {
+                      "id": "I215:4085;215:3940;212:2943",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 9,
+                      "h": 5.150000095367432
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:4092",
+          "name": "Layout",
+          "type": "FRAME",
+          "w": 186,
+          "h": 48,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "215:4093",
+              "name": "Title",
+              "type": "TEXT",
+              "w": 186,
+              "h": 24,
+              "text": "Рис довгозернистий"
+            },
+            {
+              "id": "215:4094",
+              "name": "Meta",
+              "type": "TEXT",
+              "w": 186,
+              "h": 20,
+              "text": "1 кг · від 54 грн"
+            }
+          ]
+        },
+        {
+          "id": "215:4095",
+          "name": "Icon button",
+          "type": "INSTANCE",
+          "w": 44,
+          "h": 44,
+          "layout": "HORIZONTAL",
+          "children": [
+            {
+              "id": "I215:4095;212:3071",
+              "name": "Icon",
+              "type": "INSTANCE",
+              "w": 24,
+              "h": 24,
+              "layout": "NONE",
+              "children": [
+                {
+                  "id": "I215:4095;212:3071;212:2893",
+                  "name": "Frame",
+                  "type": "FRAME",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE",
+                  "children": [
+                    {
+                      "id": "I215:4095;212:3071;212:2894",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 14,
+                      "h": 0
+                    },
+                    {
+                      "id": "I215:4095;212:3071;212:2895",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 0,
+                      "h": 14
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "SmartBasket / ЛР3 / Basket row",
+    "tree": {
+      "id": "215:3990",
+      "name": "State=Default",
+      "type": "COMPONENT",
+      "w": 350,
+      "h": 134,
+      "layout": "VERTICAL",
+      "children": [
+        {
+          "id": "215:3991",
+          "name": "Layout",
+          "type": "FRAME",
+          "w": 316,
+          "h": 48,
+          "layout": "HORIZONTAL",
+          "children": [
+            {
+              "id": "215:3992",
+              "name": "Product image",
+              "type": "INSTANCE",
+              "w": 48,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:3992;215:3940",
+                  "name": "Icon",
+                  "type": "INSTANCE",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE",
+                  "children": [
+                    {
+                      "id": "I215:3992;215:3940;212:2939",
+                      "name": "Frame",
+                      "type": "FRAME",
+                      "w": 24,
+                      "h": 24,
+                      "layout": "NONE"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "215:3999",
+              "name": "Layout",
+              "type": "FRAME",
+              "w": 256,
+              "h": 48,
+              "layout": "VERTICAL",
+              "children": [
+                {
+                  "id": "215:4000",
+                  "name": "Title",
+                  "type": "TEXT",
+                  "w": 256,
+                  "h": 24,
+                  "text": "Вівсяні пластівці"
+                },
+                {
+                  "id": "215:4001",
+                  "name": "Meta",
+                  "type": "TEXT",
+                  "w": 256,
+                  "h": 20,
+                  "text": "3 × 500 г · 28 грн / уп."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:4002",
+          "name": "Layout",
+          "type": "FRAME",
+          "w": 316,
+          "h": 44,
+          "layout": "HORIZONTAL",
+          "children": [
+            {
+              "id": "215:4003",
+              "name": "Unit label",
+              "type": "TEXT",
+              "w": 128,
+              "h": 20,
+              "text": "Кількість, кг"
+            },
+            {
+              "id": "215:4004",
+              "name": "Inline quantity",
+              "type": "INSTANCE",
+              "w": 88,
+              "h": 44,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:4004;215:3958",
+                  "name": "Value",
+                  "type": "TEXT",
+                  "w": 21,
+                  "h": 24,
+                  "text": "1,5"
+                }
+              ]
+            },
+            {
+              "id": "215:4006",
+              "name": "Amount",
+              "type": "TEXT",
+              "w": 84,
+              "h": 24,
+              "text": "84 грн"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "SmartBasket / ЛР3 / Header",
+    "tree": {
+      "id": "212:3740",
+      "name": "Mode=List",
+      "type": "COMPONENT",
+      "w": 161,
+      "h": 72,
+      "layout": "HORIZONTAL",
+      "children": [
+        {
+          "id": "212:3741",
+          "name": "Title",
+          "type": "TEXT",
+          "w": 113,
+          "h": 28,
+          "text": "Мої набори"
+        }
+      ]
+    }
+  },
+  {
+    "name": "SmartBasket / ЛР3 / Bottom navigation",
+    "tree": {
+      "id": "212:3884",
+      "name": "Active=Home",
+      "type": "COMPONENT",
+      "w": 430,
+      "h": 80,
+      "layout": "HORIZONTAL",
+      "children": [
+        {
+          "id": "212:3885",
+          "name": "Nav item",
+          "type": "INSTANCE",
+          "w": 79.5999984741211,
+          "h": 64,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "I212:3885;212:3834",
+              "name": "Icon",
+              "type": "INSTANCE",
+              "w": 24,
+              "h": 24,
+              "layout": "NONE",
+              "children": [
+                {
+                  "id": "I212:3885;212:3834;215:3859",
+                  "name": "Frame",
+                  "type": "FRAME",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE",
+                  "children": [
+                    {
+                      "id": "I212:3885;212:3834;215:3860",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 6,
+                      "h": 9
+                    },
+                    {
+                      "id": "I212:3885;212:3834;215:3861",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 18,
+                      "h": 19.000478744506836
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I212:3885;212:3842",
+              "name": "Label",
+              "type": "TEXT",
+              "w": 48,
+              "h": 16,
+              "text": "Головна"
+            }
+          ]
+        },
+        {
+          "id": "212:3895",
+          "name": "Nav item",
+          "type": "INSTANCE",
+          "w": 79.5999984741211,
+          "h": 64,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "I212:3895;212:3784",
+              "name": "Icon",
+              "type": "INSTANCE",
+              "w": 24,
+              "h": 24,
+              "layout": "NONE",
+              "children": [
+                {
+                  "id": "I212:3895;212:3784;212:2906",
+                  "name": "Frame",
+                  "type": "FRAME",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE",
+                  "children": [
+                    {
+                      "id": "I212:3895;212:3784;212:2907",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 0.009999990463256836,
+                      "h": 0
+                    },
+                    {
+                      "id": "I212:3895;212:3784;212:2908",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 0.009999990463256836,
+                      "h": 0
+                    },
+                    {
+                      "id": "I212:3895;212:3784;212:2909",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 0.009999990463256836,
+                      "h": 0
+                    },
+                    {
+                      "id": "I212:3895;212:3784;212:2910",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 13,
+                      "h": 0
+                    },
+                    {
+                      "id": "I212:3895;212:3784;212:2911",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 13,
+                      "h": 0
+                    },
+                    {
+                      "id": "I212:3895;212:3784;212:2912",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 13,
+                      "h": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I212:3895;212:3792",
+              "name": "Label",
+              "type": "TEXT",
+              "w": 45,
+              "h": 16,
+              "text": "Набори"
+            }
+          ]
+        },
+        {
+          "id": "212:3905",
+          "name": "Nav item",
+          "type": "INSTANCE",
+          "w": 79.5999984741211,
+          "h": 64,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "I212:3905;212:3784",
+              "name": "Icon",
+              "type": "INSTANCE",
+              "w": 24,
+              "h": 24,
+              "layout": "NONE",
+              "children": [
+                {
+                  "id": "I212:3905;212:3784;212:2945",
+                  "name": "Frame",
+                  "type": "FRAME",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE",
+                  "children": [
+                    {
+                      "id": "I212:3905;212:3784;212:2946",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 6,
+                      "h": 6
+                    },
+                    {
+                      "id": "I212:3905;212:3784;212:2947",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 20.004480361938477,
+                      "h": 9.00382137298584
+                    },
+                    {
+                      "id": "I212:3905;212:3784;212:2948",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 16,
+                      "h": 10.050000190734863
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I212:3905;212:3792",
+              "name": "Label",
+              "type": "TEXT",
+              "w": 27,
+              "h": 16,
+              "text": "Ціни"
+            }
+          ]
+        },
+        {
+          "id": "212:3915",
+          "name": "Nav item",
+          "type": "INSTANCE",
+          "w": 79.59999084472656,
+          "h": 64,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "I212:3915;212:3784",
+              "name": "Icon",
+              "type": "INSTANCE",
+              "w": 24,
+              "h": 24,
+              "layout": "NONE",
+              "children": [
+                {
+                  "id": "I212:3915;212:3784;212:2900",
+                  "name": "Frame",
+                  "type": "FRAME",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE",
+                  "children": [
+                    {
+                      "id": "I212:3915;212:3784;212:2901",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 15.949999809265137,
+                      "h": 15.978318214416504
+                    },
+                    {
+                      "id": "I212:3915;212:3784;212:2902",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 17.437028884887695,
+                      "h": 9.000357627868652
+                    },
+                    {
+                      "id": "I212:3915;212:3784;212:2903",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 4,
+                      "h": 4
+                    },
+                    {
+                      "id": "I212:3915;212:3784;212:2904",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 4,
+                      "h": 4
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I212:3915;212:3792",
+              "name": "Label",
+              "type": "TEXT",
+              "w": 38,
+              "h": 16,
+              "text": "Кошик"
+            }
+          ]
+        },
+        {
+          "id": "212:3925",
+          "name": "Nav item",
+          "type": "INSTANCE",
+          "w": 79.59999084472656,
+          "h": 64,
+          "layout": "VERTICAL",
+          "children": [
+            {
+              "id": "I212:3925;212:3784",
+              "name": "Icon",
+              "type": "INSTANCE",
+              "w": 24,
+              "h": 24,
+              "layout": "NONE",
+              "children": [
+                {
+                  "id": "I212:3925;212:3784;212:2914",
+                  "name": "Frame",
+                  "type": "FRAME",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE",
+                  "children": [
+                    {
+                      "id": "I212:3925;212:3784;212:2915",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 17.9127197265625,
+                      "h": 19.96414566040039
+                    },
+                    {
+                      "id": "I212:3925;212:3784;212:2916",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "w": 6,
+                      "h": 6
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I212:3925;212:3792",
+              "name": "Label",
+              "type": "TEXT",
+              "w": 30,
+              "h": 16,
+              "text": "Опції"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "SmartBasket / ЛР3 / Product row",
+    "tree": {
+      "id": "212:3508",
+      "name": "State=Default",
+      "type": "COMPONENT",
+      "w": 350,
+      "h": 114,
+      "layout": "VERTICAL",
+      "children": [
+        {
+          "id": "215:4669",
+          "name": "Layout",
+          "type": "FRAME",
+          "w": 316,
+          "h": 48,
+          "layout": "HORIZONTAL",
+          "children": [
+            {
+              "id": "215:4670",
+              "name": "Product image",
+              "type": "INSTANCE",
+              "w": 48,
+              "h": 48,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:4670;215:3940",
+                  "name": "Icon",
+                  "type": "INSTANCE",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE",
+                  "children": [
+                    {
+                      "id": "I215:4670;215:3940;212:2939",
+                      "name": "Frame",
+                      "type": "FRAME",
+                      "w": 24,
+                      "h": 24,
+                      "layout": "NONE"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "215:4677",
+              "name": "Title",
+              "type": "TEXT",
+              "w": 200,
+              "h": 24,
+              "text": "Вівсяні пластівці"
+            },
+            {
+              "id": "215:4678",
+              "name": "More actions",
+              "type": "INSTANCE",
+              "w": 44,
+              "h": 44,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:4678;212:3071",
+                  "name": "Icon",
+                  "type": "INSTANCE",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE",
+                  "children": [
+                    {
+                      "id": "I215:4678;212:3071;215:3863",
+                      "name": "Frame",
+                      "type": "FRAME",
+                      "w": 24,
+                      "h": 24,
+                      "layout": "NONE"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:4683",
+          "name": "Layout",
+          "type": "FRAME",
+          "w": 316,
+          "h": 24,
+          "layout": "HORIZONTAL",
+          "children": [
+            {
+              "id": "215:4684",
+              "name": "Meta",
+              "type": "TEXT",
+              "w": 216,
+              "h": 20,
+              "text": "1,5 кг · 60 грн / кг"
+            },
+            {
+              "id": "215:4685",
+              "name": "Amount",
+              "type": "TEXT",
+              "w": 92,
+              "h": 24,
+              "text": "90 грн"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "SmartBasket / ЛР3 / Store card",
+    "tree": {
+      "id": "212:3618",
+      "name": "State=Complete",
+      "type": "COMPONENT",
+      "w": 350,
+      "h": 194,
+      "layout": "VERTICAL",
+      "children": [
+        {
+          "id": "215:4722",
+          "name": "Layout",
+          "type": "FRAME",
+          "w": 316,
+          "h": 40,
+          "layout": "HORIZONTAL",
+          "children": [
+            {
+              "id": "215:4723",
+              "name": "Title",
+              "type": "TEXT",
+              "w": 158,
+              "h": 24,
+              "text": "Varus"
+            },
+            {
+              "id": "215:4724",
+              "name": "Best badge",
+              "type": "INSTANCE",
+              "w": 150,
+              "h": 40,
+              "layout": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "I215:4724;212:3278",
+                  "name": "Icon",
+                  "type": "INSTANCE",
+                  "w": 24,
+                  "h": 24,
+                  "layout": "NONE",
+                  "children": [
+                    {
+                      "id": "I215:4724;212:3278;212:2972",
+                      "name": "Frame",
+                      "type": "FRAME",
+                      "w": 24,
+                      "h": 24,
+                      "layout": "NONE"
+                    }
+                  ]
+                },
+                {
+                  "id": "I215:4724;212:3282",
+                  "name": "Text / Найвигідніше",
+                  "type": "TEXT",
+                  "w": 93,
+                  "h": 20,
+                  "text": "Найвигідніше"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "215:4730",
+          "name": "Amount",
+          "type": "TEXT",
+          "w": 318,
+          "h": 32,
+          "text": "238 грн"
+        },
+        {
+          "id": "215:4731",
+          "name": "Meta",
+          "type": "TEXT",
+          "w": 318,
+          "h": 20,
+          "text": "3 із 3 продуктів у наявності"
+        },
+        {
+          "id": "215:4732",
+          "name": "Button/S",
+          "type": "INSTANCE",
+          "w": 318,
+          "h": 44,
+          "layout": "HORIZONTAL",
+          "children": [
+            {
+              "id": "I215:4732;212:2979",
+              "name": "Label",
+              "type": "TEXT",
+              "w": 159,
+              "h": 24,
+              "text": "Переглянути кошик"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

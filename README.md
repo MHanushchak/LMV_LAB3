@@ -97,9 +97,11 @@ round each line before summing. Editing an item previews its subtotal and the
 new set total immediately; Save item persists the change.
 
 Deleting removes the set/item from the visible list and creates a persisted undo
-record. Notifications remain above the tab bar across navigation and reloads.
-Undo restores the record; Dismiss makes removal permanent. There is no time limit
-on recovery. Restoring an item whose parent set is also deleted updates the
+record. Popup notifications remain available across navigation. Undo restores the
+record; closing a notification does not discard recovery data. Recovery notices
+reappear after a reload. Success and information notices close after eight seconds
+and pause while hovered or focused; errors and loading notices remain until
+dismissed or resolved. There is no time limit on recovery. Restoring an item whose parent set is also deleted updates the
 parent's recovery record. Set-name collisions on restore receive a numeric suffix
 instead of overwriting a newer set.
 
@@ -232,9 +234,14 @@ name-only cards; item editing happens on the detail page. Comparison's empty-set
 recovery opens that exact set. Primary button hover/pressed states darken using
 the existing neutral token overlay, matching the Figma library.
 
-Current design: [seven component-based screens](https://www.figma.com/design/K9H9c4FOZBzi3KgMQGYYMT/LMV_lab3?node-id=215-4644).
+Current Figma design: seven core screens plus quantity and new-set screens, with
+two prototype flows. The component library's latest recorded inventory is 37
+sets, 238 variants, and 25 active icon components; the full global count was not
+repeated in the latest pass. A dedicated section shows the eight relevant states
+for Search, Input, and Quantity stepper, plus six Button/M states.
 [Component inventory and UI patterns for the report](design/lab3/COMPONENTS_REPORT_UK.md)
-include 35 component sets, 207 variants, 26 icons, and three patterns. Earlier
+and [prototype behavior and verification limits](design/lab3/PROTOTYPE_REPORT_UK.md)
+document the current Figma and web implementation. Earlier
 `design/figma-import` snapshots and the original Scripter launcher are historical
 handoff artifacts; they are not the current screen source. Documentation is kept
 in the repository/report rather than on the Figma component canvas.
@@ -249,10 +256,12 @@ Manual acceptance flows:
    milk → confirm the adjusted basket. Search for a missing product and reset
    filters to verify the alternative empty-search path.
 
-Pushing this branch does not merge it into `main` or update the production URL.
-A Vercel preview is available only if branch deployments are configured for the
-repository. Full Present-mode Figma prototype verification remains separate from
-the working web prototype.
+The Figma audit recorded two successful Preview paths on November 27: confirming
+the complete Varus basket and creating/cancelling a set. The Figma forms use
+prepared content, so free text entry and validation are represented by the web
+prototype. A full audit of every Figma transition and user testing are still
+outstanding. The web data remains demonstrative; live retailer prices, checkout,
+payment, and delivery are not connected.
 
 
 ### Set action menu
