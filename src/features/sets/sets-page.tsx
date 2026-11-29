@@ -86,8 +86,11 @@ export function SetsPage({ setId }: { setId?: string } = {}) {
       {error && <ErrorState title={t("Storage unavailable")} description={error} onRetry={retryStorage} />}
       {drafts.error && <ErrorState description={drafts.error} onRetry={retryDrafts} />}
       {unavailableEditor ? <EmptyState title={t("Draft item is unavailable")} description={t("The original set or item was removed. You can discard this draft.")} action={{ label: t("Discard draft"), onClick: close }} /> : <>
-        {editor?.kind === "set" && <SetForm draft={editor} onChange={draft => putEditor(editorContext, draft)} set={editingSet} onClose={close} onSaved={message => toast.success(message)} />}
-        {editor?.kind === "item" && editingSet && <ItemForm draft={editor} onChange={draft => putEditor(editorContext, draft)} set={editingSet} item={editingItem} onClose={close} onSaved={message => toast.success(message)} />}
+        {editor?.kind === "set" && <SetForm draft={editor} onChange={draft => putEditor(editorContext, draft)} set={editingSet} onClose={close} onSaved={(message, newSetId) => {
+          toast.success(message);
+          if (newSetId) router.push(`/sets/${encodeURIComponent(newSetId)}`);
+        }} />}
+        {editor?.kind === "item" && editingSet && <ItemForm draft={editor} onChange={draft => putEditor(editorContext, draft)} set={editingSet} item={editingItem} onClose={close} onSaved={message => toast.success(message)} onAddAnother={() => open({ kind: "item", setId: editingSet.id })} />}
       </>}
       {!editor && <>
       {!setId && legacyItemDraft && <section className={panelStyles}>
@@ -121,16 +124,21 @@ export function SetsPage({ setId }: { setId?: string } = {}) {
                   <Button variant="text" className="h-11 px-2" aria-label={t("Delete item {name}", { name: itemName(item) })} disabled={!!error || busy} loading={pending === `item:${item.id}`} onClick={() => run(`item:${item.id}`, () => { updateSets(current => deleteItem(current, selectedSet.id, item.id, crypto.randomUUID())); })}><Trash2 className="h-5 w-5" aria-hidden="true" /></Button>
               </div>
             </li>)}
-          </ul> : <p className="text-body-sm text-neutral-600">{t("No items yet. Add your first grocery below.")}</p>}
+          </ul> : <div className="flex flex-col gap-3">
+            <p className="text-body-sm text-neutral-600">{t("Add groceries to this set before comparing store prices.")}</p>
+            <Button className="self-start" disabled={!!error || busy} onClick={() => open({ kind: "item", setId: selectedSet.id })}>
+              <Plus className="h-5 w-5" aria-hidden="true" />{t("Add first product")}
+            </Button>
+          </div>}
 
         </article>
       )}
       {selectedSet && <Button className="self-start text-status-error" variant="text" loading={pending === "delete"} disabled={!!error || busy} onClick={() => removeSet(selectedSet.id)}>
         <Trash2 className="h-5 w-5" aria-hidden="true" />{t("Delete set")}
       </Button>}
-      {!!selectedSet && <ActionBar>
+      {!!selectedSet?.items.length && <ActionBar>
         {!!selectedSet.items.length && <div className="flex w-full min-w-0 flex-wrap items-center justify-between gap-2"><span className="text-body-sm text-neutral-600">{t("Estimated total")}</span><output className="text-h4">{money(setTotal(selectedSet))}</output></div>}
-        <Button className="flex-1" variant={selectedSet.items.length ? "secondary" : "primary"} disabled={!!error || busy} onClick={() => open({ kind: "item", setId: selectedSet.id })} aria-label={t("Add item to {name}", { name: selectedSet.name })}><Plus className="h-5 w-5" aria-hidden="true" />{t(selectedSet.items.length ? "Add" : "Add item")}</Button>
+        <Button className="flex-1" variant="secondary" disabled={!!error || busy} onClick={() => open({ kind: "item", setId: selectedSet.id })} aria-label={t("Add item to {name}", { name: selectedSet.name })}><Plus className="h-5 w-5" aria-hidden="true" />{t("Add item")}</Button>
         {!!selectedSet.items.length && (pending ? <Button className="flex-1" disabled>{t("Compare prices")}</Button> : <ButtonLink className="flex-1" href={`/compare?set=${encodeURIComponent(selectedSet.id)}`}>{t("Compare prices")}</ButtonLink>)}
       </ActionBar>}
       </>}

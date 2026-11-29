@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import { toast } from "../notifications/store";
-import { Input } from "@/src/components/ui";
+import { QuantityInput } from "@/src/components/ui/quantity-input";
 import { useLocale } from "@/src/i18n/locale";
 import { putQuantity, useDrafts } from "../drafts/store";
 import type { BasketLine } from "../compare/model";
@@ -33,10 +33,7 @@ export function CartQuantity({ cart, line }: { cart: DemoCart; line: BasketLine 
   }, [quantity, line.item.quantity, line.item.id, drafts.loaded, savedCart.error, identity, key]);
   return (
     <div className="flex min-w-0 flex-col gap-2">
-      <Input label={t("{name} quantity ({unit})", { name, unit: t(line.item.unit) })} inputMode="decimal" value={raw} disabled={!drafts.loaded || !!savedCart.error} onChange={event => {
-        const value = event.target.value;
-        putQuantity(key, value);
-      }} onBlur={() => { if (quantity !== null && quantity === line.item.quantity) putQuantity(key, null); }} error={quantity === null ? t("Enter a quantity above 0, up to 1,000,000, with at most 3 decimal places.") : undefined} />
+      <QuantityInput label={t("{name} quantity ({unit})", { name, unit: t(line.item.unit) })} unit={line.item.unit} value={raw} disabled={!drafts.loaded || !!savedCart.error} onValueChange={value => putQuantity(key, value)} onBlur={() => { if (quantity !== null && quantity === line.item.quantity) putQuantity(key, null); }} error={quantity === null ? t("Enter a quantity above 0, up to 1,000,000, with at most 3 decimal places.") : undefined} />
     </div>
   );
 }

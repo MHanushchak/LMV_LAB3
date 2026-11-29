@@ -11,7 +11,7 @@ import { validateSetName, type MealSet } from "./model";
 import { updateSets, useSets } from "./store";
 import type { SetDraft } from "../drafts/model";
 
-type Props = { draft: SetDraft; onChange: (draft: SetDraft) => void; set?: MealSet; onClose: () => void; onSaved: (message: string) => void };
+type Props = { draft: SetDraft; onChange: (draft: SetDraft) => void; set?: MealSet; onClose: () => void; onSaved: (message: string, newSetId?: string) => void };
 export function SetForm({ draft, onChange, set, onClose, onSaved }: Props) {
   const { t } = useLocale();
   const { data, error: storageError } = useSets();
@@ -33,15 +33,16 @@ export function SetForm({ draft, onChange, set, onClose, onSaved }: Props) {
       return;
     }
     toast.dismiss("set-validation");
+    const newSetId = set ? undefined : crypto.randomUUID();
     run("save", () => {
       const saved = updateSets(current => {
         if (validateSetName(name, current.sets, set?.id)) throw new Error("Duplicate set name.");
         if (set) return { ...current, sets: current.sets.map(existing => existing.id === set.id ? { ...existing, name: name.trim() } : existing) };
-        return { ...current, sets: [...current.sets, { id: crypto.randomUUID(), name: name.trim(), items: [] }] };
+        return { ...current, sets: [...current.sets, { id: newSetId!, name: name.trim(), items: [] }] };
       });
       if (saved) {
-        onSaved(set ? "Set name updated." : "Set created.");
         onClose();
+        onSaved(set ? "Set name updated." : "Set created.", newSetId);
       }
     });
   }

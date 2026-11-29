@@ -16,8 +16,8 @@ import { usePreferences } from "../settings/store";
 import { BasketLines } from "./basket-lines";
 import { buildBasket, type Choices } from "./model";
 
-type Props = { source: MealSet; storeId: StoreId; onClose: () => void };
-export function BasketDialog({ source, storeId, onClose }: Props) {
+type Props = { source: MealSet; originalSource?: MealSet; storeId: StoreId; focusItemId?: string; onClose: () => void };
+export function BasketDialog({ source, originalSource, storeId, focusItemId, onClose }: Props) {
   const { t, money, itemName, productName, number } = useLocale();
   const { pending, run } = useSimulatedRequest();
   const [choices, setChoices] = useState<Choices>({});
@@ -36,17 +36,20 @@ export function BasketDialog({ source, storeId, onClose }: Props) {
     const dialog = dialogRef.current;
     const previousFocus = document.activeElement;
     dialog?.showModal();
-    dialog?.querySelector<HTMLElement>("[data-dialog-title]")?.focus();
+    const field = [...(dialog?.querySelectorAll("fieldset") ?? [])].find(element => element.dataset.itemId === focusItemId);
+    if (field) field.focus();
+    else dialog?.querySelector<HTMLElement>("[data-dialog-title]")?.focus();
     return () => {
       dialog?.close();
       if (previousFocus instanceof HTMLElement && previousFocus.isConnected) previousFocus.focus();
     };
-  }, []);
+  }, [focusItemId]);
+  const comparisonExclusions = originalSource?.items.filter(item => !source.items.some(kept => kept.id === item.id)).length ?? 0;
   function confirm() {
     if (pending || !storeEligible || !cart.loaded || cart.error || basket.missingCount || !basket.availableCount) return;
     setCartChanged(false);
     run("confirm", () => {
-      const result = saveCart({ version: 1, id: crypto.randomUUID(), city: preferences.value.city, source, storeId, choices }, cart.value);
+      const result = saveCart({ version: 1, id: crypto.randomUUID(), city: preferences.value.city, source, originalSource, storeId, choices }, cart.value);
       if (result === "saved") {
         onClose();
         router.push("/cart");
@@ -62,22 +65,23 @@ export function BasketDialog({ source, storeId, onClose }: Props) {
           <Button variant="text" aria-label={t("Close basket review")} disabled={!!pending} onClick={onClose}><X className="h-6 w-6" aria-hidden="true" /></Button>
         </header>
         <p id={descriptionId} className="text-body-sm text-neutral-600">{t("Basket for {name}.", { name: source.name })}</p>
+        {!!comparisonExclusions && <p className="text-body-sm text-neutral-600">{t("{count} items excluded from the comparison.", { count: comparisonExclusions })}</p>}
         {!!unresolved.length && <>
           <p className="flex items-start gap-2 text-body-sm text-status-error"><CircleAlert className="h-6 w-6 shrink-0" aria-hidden="true" />{t("Resolve each missing item. Substitutions may have different ingredients; review the product name before choosing.")}</p>
           {unresolved.map(line => {
             const item = line.item;
             const excluded = buildBasket(source, storeId, { ...choices, [item.id]: "exclude" });
             const options = [...alternatives(item, storeId), null];
-            return <fieldset key={item.id} disabled={!!pending} className="flex min-w-0 flex-col gap-2">
+            return <fieldset key={item.id} data-item-id={item.id} tabIndex={-1} disabled={!!pending} className="flex min-w-0 flex-col gap-2">
               <legend className="mb-2 break-words text-h6">{itemName(item)} · {number(item.quantity)} {t(item.unit)}</legend>
               {options.map(product => {
                 const value = product?.id ?? "exclude";
                 const preview = product ? buildBasket(source, storeId, { ...choices, [item.id]: value }) : excluded;
                 const checked = choices[item.id] === value;
-                return <label key={value} className={`flex min-h-11 min-w-0 cursor-pointer items-start gap-3 rounded-xl border p-3 has-disabled:cursor-not-allowed has-disabled:opacity-70 ${checked ? "border-primary-700 bg-primary-100" : "border-neutral-500 bg-white hover:bg-neutral-50"}`}>
+                return <label key={value} className={`flex min-h-11 min-w-0 cursor-pointer items-start gap-3 rounded-xl border p-3 has-disabled:cursor-not-allowed has-disabled:opacity-70 ${checked ? "border-primary-700 bg-primary-100" : product ? "border-neutral-500 bg-white hover:bg-neutral-50" : "border-primary-700 bg-primary-100/40 text-primary-700 hover:bg-primary-100"}`}>
                   <input type="radio" name={`${titleId}-${item.id}`} value={value} checked={checked} onChange={() => setChoices(current => ({ ...current, [item.id]: value }))} className={`mt-1 h-5 w-5 shrink-0 accent-primary-700 ${focusRing}`} />
                   <span className="flex min-w-0 flex-col gap-1 break-words">
-                    <span className="font-semibold">{product ? t("Replace with {name}", { name: productName(product) }) : t("Exclude this item")}</span>
+                    <span className="font-semibold">{product ? t("Replace with {name} · {quantity} {unit}", { name: productName(product), quantity: number(item.quantity), unit: t(item.unit) }) : t("Exclude this item")}</span>
                     {product && <span className="text-body-sm text-neutral-600">{t(product.packLabel)} · {money(product.offers[storeId].packPriceCents)} / {t("pack")}</span>}
                     <span className="text-body-sm">{t(preview.missingCount ? "Available subtotal after choice: {amount}" : "Basket after choice: {amount}", { amount: money(preview.totalCents) })}</span>
                     {product && <span className="text-caption text-neutral-600">{t("+{amount} compared with excluding this item", { amount: money(preview.totalCents - excluded.totalCents) })}</span>}

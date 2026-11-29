@@ -11,12 +11,13 @@ import { updateSets, useSets } from "./store";
 import type { ItemDraft } from "../drafts/model";
 import { toast } from "../notifications/store";
 import { ActionBar } from "@/components/layout/action-bar";
+import { QuantityInput } from "@/src/components/ui/quantity-input";
 import { ProductImage } from "@/src/components/ui/product-image";
 import { CatalogSearch } from "../catalog/catalog-search";
 import { findProduct, type CatalogProduct } from "../catalog/catalog";
 
-type Props = { draft: ItemDraft; onChange: (draft: ItemDraft) => void; set: MealSet; item?: SetItem; onClose: () => void; onSaved: (message: string) => void };
-export function ItemForm({ draft, onChange, set, item, onClose, onSaved }: Props) {
+type Props = { draft: ItemDraft; onChange: (draft: ItemDraft) => void; set: MealSet; item?: SetItem; onClose: () => void; onSaved: (message: string) => void; onAddAnother: () => void };
+export function ItemForm({ draft, onChange, set, item, onClose, onSaved, onAddAnother }: Props) {
   const { t, money, productName } = useLocale();
   const { error: storageError } = useSets();
   const { name, quantity, unit, price, mode } = draft;
@@ -32,7 +33,7 @@ export function ItemForm({ draft, onChange, set, item, onClose, onSaved }: Props
   const unitId = useId();
   const formId = useId();
   useLayoutEffect(() => { document.getElementById("main-content")?.scrollTo({ top: 0 }); }, []);
-  const numericQuantity = Number(quantity);
+  const numericQuantity = Number(quantity.replace(",", "."));
   const numericPrice = Number(price);
   const errors = {
     name: name.trim().length === 0 || name.trim().length > 120 ? "Enter an item name of 1–120 characters." : undefined,
@@ -53,14 +54,25 @@ export function ItemForm({ draft, onChange, set, item, onClose, onSaved }: Props
       return;
     }
     toast.dismiss("item-validation");
+    const submitter = (event.nativeEvent as SubmitEvent).submitter;
+    const addAnother = !item && submitter?.getAttribute("value") === "another";
     const nextItem: SetItem = { catalogId: selected?.id ?? null, id: item?.id ?? crypto.randomUUID(), name: name.trim(), quantity: numericQuantity, unit, unitPriceCents: Math.round(numericPrice * 100) };
-    run("save", () => {
+    run(addAnother ? "another" : "save", () => {
       const saved = updateSets(current => {
         const parent = current.sets.find(existing => existing.id === set.id);
         if (!parent || (item && !parent.items.some(existing => existing.id === item.id))) throw new Error("This item or set is no longer available.");
         return { ...current, sets: current.sets.map(existing => existing.id !== set.id ? existing : { ...existing, items: item ? existing.items.map(value => value.id === item.id ? nextItem : value) : [...existing.items, nextItem] }) };
       });
-      if (saved) { onSaved(item ? "Item updated." : "Item added."); onClose(); }
+      if (saved) {
+        onSaved(item ? "Item updated." : "Item added.");
+        if (addAnother) {
+          setTouched({});
+          setSubmitted(false);
+          onAddAnother();
+        } else {
+          onClose();
+        }
+      }
     });
   }
   function chooseProduct(product: CatalogProduct) {
@@ -90,7 +102,9 @@ export function ItemForm({ draft, onChange, set, item, onClose, onSaved }: Props
       {selected && <p className="rounded-[10px] bg-primary-100 p-3 text-body-sm">{t(selected.packLabel)} · {t("Catalog matched. Store comparison uses whole-pack prices.")}</p>}
       {showFields && <fieldset disabled={!!pending} className="flex min-w-0 flex-col gap-4">
       <Input readOnly={!!selected} label={t("Item name")} name="itemName" value={selected ? productName(selected) : name} onChange={event => { setName(event.target.value); setTouched(current => ({ ...current, name: true })); }} error={showError("name")} required autoFocus={!selected && mode === "manual"} />
-      <Input label={t("Quantity")} name="quantity" type="number" inputMode="decimal" min="0.001" max="1000000" step="0.001" value={quantity} onChange={event => { setQuantity(event.target.value); setTouched(current => ({ ...current, quantity: true })); }} helperText={t("Exact amounts, up to 3 decimal places.")} error={showError("quantity")} required />
+      <QuantityInput label={t("Quantity ({unit})", { unit: t(unit) })} name="quantity" unit={unit} value={quantity}
+        onValueChange={value => { setQuantity(value); setTouched(current => ({ ...current, quantity: true })); }}
+        helperText={t(unit === "pcs" ? "Use + or − to change by one piece." : "Exact amounts, up to 3 decimal places.")} error={showError("quantity")} required />
       <div className="flex min-w-0 flex-col gap-2">
         <label htmlFor={unitId} className="text-h6">{t("Unit")}</label>
         <select id={unitId} name="unit" disabled={!!selected} value={unit} onChange={event => setUnit(event.target.value as Unit)} className={fieldStyles}>{units.map(value => <option key={value} value={value}>{t(value)}</option>)}</select>
@@ -104,7 +118,10 @@ export function ItemForm({ draft, onChange, set, item, onClose, onSaved }: Props
       <p className="text-caption text-neutral-600">{t("Draft saved automatically. Cancel discards it.")}</p>
       {showFields && <ActionBar>
         <div className="flex flex-col"><span className="text-caption text-neutral-600">{t("Item total")}</span><output className="text-h4">{preview === null ? "—" : money(preview)}</output></div>
-        <Button type="submit" loading={!!pending} form={formId} disabled={!!storageError}>{t("Save item")}</Button>
+        <div className="flex w-full flex-wrap gap-2">
+          <Button className="flex-1" type="submit" loading={pending === "save"} form={formId} disabled={!!storageError || !!pending}>{t("Save item")}</Button>
+          {!item && <Button className="flex-1" variant="secondary" type="submit" value="another" loading={pending === "another"} form={formId} disabled={!!storageError || !!pending}>{t("Save and add another")}</Button>}
+        </div>
       </ActionBar>}
     </form>
   );
