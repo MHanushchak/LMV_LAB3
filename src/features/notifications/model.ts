@@ -15,7 +15,7 @@ export function createToastQueue() {
     push(kind: ToastKind, message: string, options: ToastOptions = {}) {
       const currentRevision = ++revision;
       const id = options.id ?? `toast-${currentRevision}`;
-      const duration = options.duration !== undefined ? options.duration : kind === "error" || kind === "loading" ? null : 8000;
+      const duration = options.duration !== undefined ? options.duration : kind === "loading" ? null : kind === "error" ? 6000 : options.action ? 8000 : 4000;
       notices = [...notices.filter(notice => notice.id !== id), { ...options, id, kind, message, duration, revision: currentRevision }].slice(-3);
       publish();
       return id;

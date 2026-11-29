@@ -10,13 +10,14 @@ test('a repeated operation updates one notice and refreshes its expiry revision'
   assert.equal(queue.getSnapshot().length, 1);
   assert.equal(queue.getSnapshot()[0].kind, 'success');
   assert(queue.getSnapshot()[0].revision > before);
-  assert.equal(queue.getSnapshot()[0].duration, 8000);
+  assert.equal(queue.getSnapshot()[0].duration, 4000);
 });
-test('errors and active loading do not expire automatically; notices remain bounded', () => {
+test('errors expire while active loading stays visible; notices remain bounded', () => {
   const queue = createToastQueue();
   queue.push('error', 'Failed');
   queue.push('loading', 'Loading');
-  assert(queue.getSnapshot().every(notice => notice.duration === null));
+  assert.equal(queue.getSnapshot()[0].duration, 6000);
+  assert.equal(queue.getSnapshot()[1].duration, null);
   queue.push('info', 'Info');
   queue.push('success', 'Done');
   assert.equal(queue.getSnapshot().length, 3);
@@ -33,4 +34,14 @@ test('Undo actions survive other notifications and dismissal only removes its ta
   const snapshot = queue.getSnapshot();
   queue.dismiss('already-gone');
   assert.equal(queue.getSnapshot(), snapshot);
+});
+
+test('action notices allow more time and explicit duration overrides are respected', () => {
+  const queue = createToastQueue();
+  queue.push('info', 'Removed', { action: { label: 'Undo', onClick() {} } });
+  assert.equal(queue.getSnapshot()[0].duration, 8000);
+  queue.push('info', 'Custom', { duration: 1200 });
+  assert.equal(queue.getSnapshot()[1].duration, 1200);
+  queue.push('error', 'Persistent', { duration: null });
+  assert.equal(queue.getSnapshot()[2].duration, null);
 });
