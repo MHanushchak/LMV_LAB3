@@ -1,5 +1,7 @@
 "use client";
 
+import { useSimulatedRead } from "@/src/lib/use-simulated-request";
+
 import { useLocale } from "@/src/i18n/locale";
 import { retryStorage, useSets } from "@/src/features/sets/store";
 import { setTotal } from "@/src/features/sets/model";
@@ -14,6 +16,7 @@ import { ArrowRight, ListChecks } from "lucide-react";
 
 export default function Home() {
   const { t, money } = useLocale();
+  const loadingPage = useSimulatedRead("home");
   const { data, loaded, error } = useSets();
   const recentSet = data.sets[0];
   const drafts = useDrafts();
@@ -30,7 +33,7 @@ export default function Home() {
         <p className="text-body text-neutral-600">
           {t("Save a set. Compare stores. Shop for less.")}</p>
       </header>
-      {!loaded ? <Loading /> : error ? <ErrorState description={error} onRetry={retryStorage} /> : <article className="flex flex-col gap-3 rounded-2xl border border-neutral-300 bg-white p-4">
+      {!loaded || loadingPage ? <Loading /> : error ? <ErrorState description={error} onRetry={retryStorage} /> : <article className="flex flex-col gap-3 rounded-2xl border border-neutral-300 bg-white p-4">
         <ListChecks className="h-6 w-6 text-primary-700" strokeWidth={2} aria-hidden="true" />
         <h2 className="break-words text-h4">{recentSet?.name ?? t("Start with your sets")}</h2>
         <p className="text-body text-neutral-600">

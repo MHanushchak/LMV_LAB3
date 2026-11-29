@@ -1,5 +1,7 @@
 "use client";
 
+import { useSimulatedRead } from "@/src/lib/use-simulated-request";
+
 import { useLocale } from "@/src/i18n/locale";
 
 import { CircleAlert, ShoppingCart } from "lucide-react";
@@ -19,11 +21,12 @@ import { retryCart, useCart } from "./store";
 
 export function CartPage() {
   const { t, money } = useLocale();
+  const loadingPage = useSimulatedRead("cart");
   const cart = useCart();
   const sets = useSets();
   const drafts = useDrafts();
   const preferences = usePreferences();
-  if (!cart.loaded) return <Loading />;
+  if (!cart.loaded || loadingPage) return <Loading />;
   const basket = cart.value ? buildBasket(cart.value.source, cart.value.storeId, cart.value.choices) : null;
   const currentSet = sets.data.sets.find(set => set.id === cart.value?.source.id);
   const changed = cart.value && sets.loaded && (sets.error || JSON.stringify(currentSet) !== JSON.stringify(cart.value.originalSource ?? cart.value.source));

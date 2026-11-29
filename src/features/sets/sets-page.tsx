@@ -1,5 +1,7 @@
 "use client";
 
+import { useSimulatedRead } from "@/src/lib/use-simulated-request";
+
 import { useRouter } from "next/navigation";
 import { Copy, Pencil, Plus, Trash2 } from "lucide-react";
 import { useSimulatedRequest } from "@/src/lib/use-simulated-request";
@@ -27,15 +29,16 @@ export function SetsPage({ setId }: { setId?: string } = {}) {
   const router = useRouter();
   const { pending, run } = useSimulatedRequest();
   const context = setId ? `/sets/${setId}` : "/sets";
+  const loadingPage = useSimulatedRead(context);
   const pageDraft = drafts.value.editors[context];
   const legacyItemDraft = drafts.value.editors["/sets"]?.kind === "item" ? drafts.value.editors["/sets"] : undefined;
   const inheritedDraft = setId && !pageDraft && legacyItemDraft?.setId === setId ? legacyItemDraft : undefined;
   const editor = setId ? pageDraft ?? inheritedDraft : pageDraft?.kind === "set" ? pageDraft : undefined;
   const editorContext = inheritedDraft ? "/sets" : context;
   const busy = !!pending || !!editor || (!setId && !!legacyItemDraft);
-  if (!loaded || !drafts.loaded) return <Loading />;
+  if (!loaded || !drafts.loaded || loadingPage) return <Loading />;
   const selectedSet = setId ? data.sets.find(set => set.id === setId) : undefined;
-  if (setId && !selectedSet) return <EmptyState title={t("Set not found")} description={t("This set was removed or is not saved on this device.")} action={{ label: t("Back to My Sets"), href: "/sets" }} />;
+  if (setId && !selectedSet) return <EmptyState title={t("Set not found")} description={t("This set was removed or is unavailable.")} action={{ label: t("Back to My Sets"), href: "/sets" }} />;
   const editingSet = editor?.setId ? data.sets.find(set => set.id === editor.setId) : undefined;
   const editingItem = editor?.kind === "item" ? editingSet?.items.find(item => item.id === editor.itemId) : undefined;
   const unavailableEditor = !!editor?.setId && (!editingSet || (editor.kind === "item" && !!editor.itemId && !editingItem));
@@ -77,7 +80,7 @@ export function SetsPage({ setId }: { setId?: string } = {}) {
             <Button variant="text" className="h-11 px-2 text-body-sm" disabled={!!error || busy} onClick={() => open({ kind: "set", setId: selectedSet.id })}><Pencil className="h-4 w-4" aria-hidden="true" />{t("Rename")}</Button>
             <Button variant="text" className="h-11 px-2 text-body-sm" loading={pending === "copy"} disabled={!!error || busy} onClick={() => copy(selectedSet.id)}><Copy className="h-4 w-4" aria-hidden="true" />{t("Copy")}</Button>
           </div>
-        ) : <p className="text-body-sm text-neutral-600">{t("Your routine, ready for the next shop. Saved on this device.")}</p>}
+        ) : <p className="text-body-sm text-neutral-600">{t("Your sets, ready for your next shop.")}</p>}
       </header>}
       {pending && <p role="status" className="text-body-sm text-neutral-600">{t(pending.startsWith("item:") ? "Removing item…" : "Updating set…")}</p>}
       {error && <ErrorState title={t("Storage unavailable")} description={error} onRetry={retryStorage} />}

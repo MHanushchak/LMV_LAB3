@@ -2,7 +2,7 @@
 
 import { createLocalStore } from "@/src/lib/local-store";
 import { DRAFTS_KEY, emptyDrafts, parseDrafts, type EditorDraft } from "./model";
-const store = createLocalStore(DRAFTS_KEY, emptyDrafts(), parseDrafts, { memoryFallback: true, readError: "Drafts could not be read. Your saved sets are unchanged.", writeError: "Drafts are kept for this session only. Check browser storage and retry to save them." });
+const store = createLocalStore(DRAFTS_KEY, emptyDrafts(), parseDrafts, { memoryFallback: true, readError: "Drafts could not be read. Your saved sets are unchanged.", writeError: "Could not save your draft. Keep this page open and retry." });
 export const useDrafts = store.useStore;
 export const retryDrafts = store.retry;
 export function putEditor(context: string, draft: EditorDraft | null) {

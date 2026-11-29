@@ -98,7 +98,7 @@ export function BasketDialog({ source, storeId, onClose }: Props) {
         </div>
         {!basket.availableCount && !basket.missingCount && <p className="text-body-sm text-status-error">{t("Keep at least one available item to continue.")}</p>}
         {cartChanged && <p role="alert" className="text-body-sm text-status-warning">{t("The saved basket changed. Review and try again.")}</p>}
-        {cart.value && <p id={`${titleId}-replace`} className="text-body-sm text-status-warning">{t("Saving replaces the basket on this device.")}</p>}
+        {cart.value && <p id={`${titleId}-replace`} className="text-body-sm text-status-warning">{t("Saving replaces your current basket.")}</p>}
         <Button aria-describedby={cart.value ? `${titleId}-replace` : undefined} loading={!!pending} disabled={!storeEligible || !cart.loaded || !!cart.error || basket.missingCount > 0 || basket.availableCount === 0} onClick={confirm}>{cart.value ? "Replace saved basket" : "Save basket"}</Button>
         </footer>
         <Button variant="text" disabled={!!pending} onClick={onClose}>{t("Back to comparison")}</Button>

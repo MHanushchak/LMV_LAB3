@@ -24,9 +24,9 @@ export function DemoPage() {
     <header className="flex flex-col gap-2">
       <h1 id="demo-title" className="text-h1">{t("Demo scenarios")}</h1>
       <p className="text-body text-neutral-600">{t("Try the main flows with prepared data. Your saved sets and basket stay unchanged.")}</p>
-      <p className="text-body-sm text-neutral-600">{t("Scenario data stays in this tab after reload. Exit the scenario to return to your data.")}</p>
+      <p className="text-body-sm text-neutral-600">{t("You are using a separate demo workspace. Exit the scenario to return to your data.")}</p>
     </header>
-    {error && <ErrorState description={t("Could not start the scenario. Allow browser session storage and try again.")} onRetry={() => setError(false)} />}
+    {error && <ErrorState description={t("Could not start the scenario. Please try again.")} onRetry={() => setError(false)} />}
     {scenarios.map((scenario, index) => <article key={scenario.id} className={panelStyles}>
       <p className="text-caption text-neutral-600">{t("Scenario {number}", { number: index + 1 })}</p>
       <h2 className="text-h4">{t(scenario.title)}</h2>

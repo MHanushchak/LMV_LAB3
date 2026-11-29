@@ -19,7 +19,7 @@ export function saveCart(value: DemoCart, expected: DemoCart | null) {
   });
   if (!saved) return "error";
   if (changed) return "changed";
-  toast.success("Basket saved on this device.", { id: "cart-saved" });
+  toast.success("Basket saved.", { id: "cart-saved" });
   return "saved";
 }
 export const retryCart = store.retry;

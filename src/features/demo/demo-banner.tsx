@@ -29,7 +29,7 @@ export function DemoBanner() {
       <div className="flex flex-col gap-3 pb-3">
         {scenario && <ol className="flex list-decimal flex-col gap-2 pl-6 text-body-sm">{scenario.steps.map(step => <li key={step}>{t(step)}</li>)}</ol>}
         {scenario && <p className="text-body-sm">{t(scenario.expected)}</p>}
-        {error && <p role="alert" className="text-body-sm text-status-error">{t("Session storage is unavailable. Check browser access and try again.")}</p>}
+        {error && <p role="alert" className="text-body-sm text-status-error">{t("Could not complete the action. Please try again.")}</p>}
         <div className="flex flex-wrap gap-2">
           <Button variant="secondary" onClick={exit}>{t("Exit scenario")}</Button>
           {scenario && <Button variant="text" onClick={() => { try { startScenario(scenario.id); } catch { setError(true); } }}>{t("Restart")}</Button>}

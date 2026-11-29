@@ -18,7 +18,7 @@ function load() {
     if (raw === null) appStorage().setItem(STORAGE_KEY, JSON.stringify(data));
     snapshot = { loaded: true, data, error: null };
   } catch {
-    snapshot = { ...snapshot, loaded: true, error: "Saved sets could not be read. Check browser storage access and retry. Existing saved data has not been replaced." };
+    snapshot = { ...snapshot, loaded: true, error: "Could not load your sets. Please try again." };
   }
   emit();
 }
@@ -51,7 +51,7 @@ export function updateSets(updater: (data: SetsData) => SetsData): boolean {
     emit();
     return true;
   } catch {
-    snapshot = { ...snapshot, error: "Changes could not be saved. Check browser storage access, then Retry before trying your change again." };
+    snapshot = { ...snapshot, error: "Could not save your changes. Please retry before making another change." };
     emit();
     return false;
   }

@@ -13,7 +13,7 @@ import { retryPreferences, updatePreferences, usePreferences } from "./store";
 export function SettingsPage() {
   const { t, locale, setLocale } = useLocale();
   const preferences = usePreferences();
-  const { pending, run } = useSimulatedRequest();
+  const { pending, run } = useSimulatedRequest("Saving preferences…");
   const cityId = useId();
   const city = cities.find(city => city.id === preferences.value.city)!;
   return (
@@ -23,8 +23,8 @@ export function SettingsPage() {
         <legend className="px-2 text-h4">{t("Interface language")}</legend>
         <Languages aria-hidden="true" className="h-6 w-6 text-primary-700" strokeWidth={2} />
         <div className="flex flex-col gap-3">
-          <Button lang="uk" variant={locale === "uk" ? "primary" : "secondary"} aria-pressed={locale === "uk"} onClick={() => setLocale("uk")}>Українська</Button>
-          <Button lang="en" variant={locale === "en" ? "primary" : "secondary"} aria-pressed={locale === "en"} onClick={() => setLocale("en")}>English</Button>
+          <Button lang="uk" variant={locale === "uk" ? "primary" : "secondary"} aria-pressed={locale === "uk"} disabled={!!pending} loading={pending === "language:uk"} onClick={() => run("language:uk", () => setLocale("uk"))}>Українська</Button>
+          <Button lang="en" variant={locale === "en" ? "primary" : "secondary"} aria-pressed={locale === "en"} disabled={!!pending} loading={pending === "language:en"} onClick={() => run("language:en", () => setLocale("en"))}>English</Button>
         </div>
       </fieldset>
       {preferences.error && <ErrorState description={preferences.error} onRetry={retryPreferences} />}
@@ -52,7 +52,7 @@ export function SettingsPage() {
             </label>;
           })}
         </fieldset>
-        <p role="status" className="text-caption text-neutral-600">{t(pending ? "Saving preferences…" : "Preferences save automatically and filter store comparison.")}</p>
+        <p role="status" className="text-caption text-neutral-600">{t("Preferences save automatically and filter store comparison.")}</p>
         {pending ? <Button variant="secondary" disabled>{t("Compare stores")}</Button> : <ButtonLink href="/compare" variant="secondary">{t("Compare stores")}</ButtonLink>}
       </section>
       <ButtonLink href="/credits" variant="text">{t("Image credits")}</ButtonLink>
